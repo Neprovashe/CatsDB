@@ -2,45 +2,53 @@ import json
 import re
 from bs4 import BeautifulSoup
 
+INPUT = "mewgenics_mutations.json"
+OUTPUT = "mewgenics_mutations_clean.json"
+
 
 def clean_text(text):
     if not text:
         return ""
 
-    # Убираем HTML
+    # Convert MediaWiki HTML to text
     text = BeautifulSoup(text, "html.parser").get_text(" ", strip=True)
 
-    # Убираем MediaWiki изображения целиком
-    text = re.sub(r"\[\[File:[^\]]*\]\]", "", text, flags=re.IGNORECASE)
+    # Remove MediaWiki links: [[Something|Displayed text]]
+    text = re.sub(r"\[\[[^|\]]*\|([^\]]+)\]\]", r"\1", text)
 
-    # [[Page|Text]] -> Text
-    text = re.sub(r"\[\[[^|\]]+\|([^\]]+)\]\]", r"\1", text)
-
-    # [[Page]] -> Page
+    # Remove simple MediaWiki links: [[Something]]
     text = re.sub(r"\[\[([^\]]+)\]\]", r"\1", text)
 
-    # Убираем оставшиеся параметры вида link=..., alt=...
-    text = re.sub(r"\b(?:link|alt|class|middle|x\d+|size)\s*=[^| ]*\|?", "", text)
+    # Remove remaining HTML entities
+    text = text.replace("\xa0", " ")
 
-    # Лишние пробелы
-    text = re.sub(r"\s+", " ", text)
+    # Clean whitespace
+    text = re.sub(r"\s+", " ", text).strip()
 
-    return text.strip()
+    return text
 
 
-with open("mewgenics_mutations.json", "r", encoding="utf-8") as f:
+with open(INPUT, "r", encoding="utf-8") as f:
     data = json.load(f)
 
+for item in data:
+    mutation = item["title"]
 
-for row in data:
-    mutation = row["title"]
-
-    for field in ["Description", "Buffs", "Debuffs", "Effects"]:
+    for field in [
+        "Identifier",
+        "Title",
+        "Description",
+        "Tag",
+        "Buffs",
+        "Debuffs",
+        "Effects",
+        "Type",
+        "BodyPart"
+    ]:
         mutation[field] = clean_text(mutation.get(field, ""))
 
-
-with open("mutations_clean.json", "w", encoding="utf-8") as f:
+with open(OUTPUT, "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=2)
 
-
-print(f"Готово! Обработано мутаций: {len(data)}")
+print(f"Cleaned {len(data)} mutations")
+print(f"Saved to {OUTPUT}")

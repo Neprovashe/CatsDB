@@ -78,8 +78,14 @@ CREATE TABLE IF NOT EXISTS CatDisorders (
 
 CREATE TABLE IF NOT EXISTS Passives (
     PassiveID INTEGER PRIMARY KEY AUTOINCREMENT,
+    ID TEXT UNIQUE NOT NULL,
     Name TEXT,
-    Description TEXT
+    Class TEXT,
+    Description TEXT,
+    UpgradeDescription TEXT,
+    Tags TEXT,
+    StatusEffects TEXT,
+    UpgradeStatusEffects TEXT
 );
 
 CREATE TABLE IF NOT EXISTS CatPassives (
@@ -89,12 +95,17 @@ CREATE TABLE IF NOT EXISTS CatPassives (
 
     PRIMARY KEY (CatID, Slot)
 );
-
 CREATE TABLE IF NOT EXISTS Mutations (
     MutationID INTEGER PRIMARY KEY AUTOINCREMENT,
-    Name TEXT,
-    Positive BOOLEAN,
-    Description TEXT
+    Identifier TEXT UNIQUE NOT NULL,
+    Name TEXT NOT NULL,
+    Description TEXT,
+    Tag TEXT,
+    Buffs TEXT,
+    Debuffs TEXT,
+    Effects TEXT,
+    Type TEXT NOT NULL,
+    BodyPart TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS BodyParts (
