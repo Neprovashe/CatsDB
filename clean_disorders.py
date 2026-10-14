@@ -62,7 +62,7 @@ for disorder in disorders:
     )
 
 # Save cleaned JSON separately
-with open("mewgenics_disorders_cleaned.json", "w", encoding="utf-8") as f:
+with open("mewgenics_clean_disorders.json", "w", encoding="utf-8") as f:
     json.dump(disorders, f, ensure_ascii=False, indent=2)
 
 print(f"Cleaned {len(disorders)} disorders")

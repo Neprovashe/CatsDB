@@ -1,0 +1,3722 @@
+[
+  {
+    "Name": "180",
+    "ID": "OneEighty",
+    "Class": "Collarless",
+    "Description": "When you use your basic attack, turn around and use it again.",
+    "UpgradeDescription": "When you use your basic attack, turn around and use it again.<br>Your basic attack inflicts {{St|Confusion|noicon=y}} 1.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Confusion"
+  },
+  {
+    "Name": "After Image",
+    "ID": "AfterImage",
+    "Class": "Thief",
+    "Description": "When you move, spawn a shadow where you moved from. The shadow mimics your basic action but fades away at the end of your turn.",
+    "UpgradeDescription": "When you move, spawn a shadow where you moved from. The shadow mimics your basic action.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Agile",
+    "ID": "Agile}}",
+    "Class": "Thief",
+    "Description": "+2 Movement Range. If you move fewer tiles than your full movement range, you can move a 2nd time for the rest of your movement range.",
+    "UpgradeDescription": "+4 Movement Range. If you move fewer tiles than your full movement range, you can move a 2nd, 3rd and 4th time for the rest of your movement range.",
+    "Tags": "Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Alms for the Poor",
+    "ID": "AlmsForThePoor",
+    "Class": "Cleric",
+    "Description": "When you gain coins, all allies heal +1 HP and gain {{icon|LCK|nolabel=y|#=+1}}.",
+    "UpgradeDescription": "When you gain coins, you gain +1 {{icon|Holy Shield|nolabel=y}} and all allies heal HP and gain {{icon|lck|nolabel=y}} equal to the number of coins gained.",
+    "Tags": "Pickups",
+    "StatusEffects": "Luck Up",
+    "UpgradeStatusEffects": "Luck Up, Holy Shield"
+  },
+  {
+    "Name": "Amped",
+    "ID": "Amped",
+    "Class": "Collarless",
+    "Description": "Gain {{Stat|SPD|+1|nolabel=y}} at the end of your turn.",
+    "UpgradeDescription": "Gain {{Stat|SPD|+1|nolabel=y}} at the end of your turn.<br>You can move an extra time each turn.",
+    "Tags": "Mobility",
+    "StatusEffects": "Speed Up=1",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Amplify",
+    "ID": "Amplify",
+    "Class": "Collarless",
+    "Description": "+1 Magic Damage.",
+    "UpgradeDescription": "+1 Magic Damage for every 3 {{stat|cha|nolabel=y}} you have.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Angelic Inspiration",
+    "ID": "AngelicInspiration",
+    "Class": "Cleric",
+    "Description": "When you heal an ally, they also gain +2 mana.",
+    "UpgradeDescription": "{{stat|cha|+1|nolabel=y}},{{stat|int|+1|nolabel=y}}<br>When you heal an ally, they also gain mana equal to half the amount healed.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Animal Control",
+    "ID": "AnimalControl}}",
+    "Class": "Hunter",
+    "Description": "Your basic attack causes units to immediately attack an enemy in range.",
+    "UpgradeDescription": "Your basic attack causes units to immediately attack an enemy in range. Your basic attack can heal allies.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Animal Handler",
+    "ID": "AnimalHandler",
+    "Class": "Collarless",
+    "Description": "You start each battle with a random vermin familiar with boosted damage and health.",
+    "UpgradeDescription": "You start each battle with 3 random vermin familiars with boosted damage and health.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Animalistic",
+    "ID": "Animalistic",
+    "Class": "Druid",
+    "Description": "Familiars you spawn gain +2 Damage.<br>When you shapeshift, gain +1 Damage.",
+    "UpgradeDescription": "Familiars you spawn gain +2 Damage and a Bonus Attack.<br>When you shapeshift, gain +1 Damage and refresh your basic attack.",
+    "Tags": "",
+    "StatusEffects": "Damage Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Antigravity",
+    "ID": "Flying",
+    "Class": "Psychic",
+    "Description": "You have Flying Movement. When you use a Gravity element ability gain {{Stat|SPD|+1|nolabel=y}}.<br>Gravity element spells cost -1 mana.",
+    "UpgradeDescription": "You have Flying Movement. When you use a Gravity element ability gain {{Stat|SPD|+2|nolabel=y}}.<br>Gravity element spells cost -2 mana.<br>",
+    "Tags": "Mobility, Discount",
+    "StatusEffects": "Flying, Speed Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Armor Specialist",
+    "ID": "ArmorSpecialist",
+    "Class": "Tinkerer",
+    "Description": "Your equipment passive effects are doubled.",
+    "UpgradeDescription": "Your equipment passive and active effects are doubled.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Armored Plating",
+    "ID": "ArmoredPlating",
+    "Class": "Tinkerer",
+    "Description": "Robots you spawn gain the stats and {{icon|Shield|nolabel=y}} of your equipped armor.",
+    "UpgradeDescription": "Robots you spawn gain the stats, {{icon|Shield|nolabel=y}} and passive effects of your equipped armor.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Avenger",
+    "ID": "Avenger",
+    "Class": "Fighter",
+    "Description": "When an allied cat is downed, gain [[Status Effects#All Stats Up|All Stats Up]] 2 and heal 8.",
+    "UpgradeDescription": "When an allied cat is downed, gain [[Status Effects#All Stats Up|All Stats Up]] 2, heal 50% of your max HP, and take an extra turn.",
+    "Tags": "",
+    "StatusEffects": "All Stats Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Backstabber",
+    "ID": "Backstabber",
+    "Class": "Thief",
+    "Description": "Your backstabs are always critical.",
+    "UpgradeDescription": "Your backstabs are always critical.<br>When you land a critical hit, gain a random stat up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Random Stat Up"
+  },
+  {
+    "Name": "Barbed",
+    "ID": "Barbed",
+    "Class": "Butcher",
+    "Description": "Your hook deals +1 damage and inflicts Bleed.",
+    "UpgradeDescription": "Your hook deals +5 damage and inflicts Bleed.",
+    "Tags": "Weapon Modifier",
+    "StatusEffects": "Bleed",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Bare Minimum",
+    "ID": "BareMinimum}}",
+    "Class": "Collarless",
+    "Description": "Your stats can't go below 5.",
+    "UpgradeDescription": "Your stats can't go below 7.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Bark Skin",
+    "ID": "BarkSkin",
+    "Class": "Druid",
+    "Description": "+1 Brace.<br>When you take damage, you get +1 temporary Brace until the start of your next turn.",
+    "UpgradeDescription": "+1 Brace.<br>When you take damage, gain +2 temporary Brace and +2 temporary Thorns until the start of your next turn.",
+    "Tags": "",
+    "StatusEffects": "Brace",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Beckon",
+    "ID": "Beckon}}",
+    "Class": "Psychic",
+    "Description": "Your basic attack has +4 Knockback.",
+    "UpgradeDescription": "Your basic attack has +4 Knockback and Chain Knockback.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Bed Bugs",
+    "ID": "BedBugs}}",
+    "Class": "Necromancer",
+    "Description": "You start battles with 2 [[beefy leech]] familiars.",
+    "UpgradeDescription": "You start battles with 4 [[beefy leech]] familiars.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Blacksmith",
+    "ID": "Blacksmith",
+    "Class": "Tinkerer",
+    "Description": "If you have a weapon, your basic attack becomes [[Hone]].",
+    "UpgradeDescription": "If you have a weapon, your basic attack becomes [[Hone]].",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Blessed",
+    "ID": "Blessed",
+    "Class": "Cleric",
+    "Description": "Gain +1 to 2 random stats at the start of each turn.",
+    "UpgradeDescription": "+3 Health Regeneration Gain +1 to 3 random stats at the start of each turn.",
+    "Tags": "",
+    "StatusEffects": "Random Stat Up",
+    "UpgradeStatusEffects": "Random Stat Up, Health Regen"
+  },
+  {
+    "Name": "Blessing of Holy Fire",
+    "ID": "BlessingOfHolyFire",
+    "Class": "Cleric",
+    "Description": "Holy-element spells deal double damage to enemies instead of healing and inflict Burn 2. <br>This blessing is lost when you kill a unit.",
+    "UpgradeDescription": "Holy-element spells deal triple damage to enemies instead of healing and inflict Burn 3. <br>This blessing is lost when you kill a unit.",
+    "Tags": "",
+    "StatusEffects": "Burn=2",
+    "UpgradeStatusEffects": "Burn=3"
+  },
+  {
+    "Name": "Blessing of Spirit",
+    "ID": "BlessingOfSpirit",
+    "Class": "Cleric",
+    "Description": "When you end your turn, you and all allies heal 2 HP and gain 2 mana. This blessing is lost when you cast a spell.",
+    "UpgradeDescription": "When you end your turn, you and all allies heal 3 HP, gain 3 mana and gain +1 to 3 random stats. This blessing is lost when you cast a spell.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Random Stat Up"
+  },
+  {
+    "Name": "Blink",
+    "ID": "Blink}}",
+    "Class": "Psychic",
+    "Description": "33% chance to teleport to a random tile when targeted by an enemy.",
+    "UpgradeDescription": "50% chance to teleport to a random tile when targeted by an enemy.",
+    "Tags": "Evasion",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Blood-Blooded",
+    "ID": "BloodBlooded",
+    "Class": "Collarless",
+    "Description": "Bleed you inflict is increased by 1.",
+    "UpgradeDescription": "Bleed you inflict is increased by 2.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Boned",
+    "ID": "Boned}}",
+    "Class": "Fighter",
+    "Description": "When you kill a unit, if you don't have a weapon, gain a Bone Club.",
+    "UpgradeDescription": "When you kill a unit, if you don't have a weapon, gain a Bone Club.<br>Bonus Ability: [[Throw Weapon (Bonus)|Throw Weapon]].",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Booby Trap",
+    "ID": "BoobyTrap",
+    "Class": "Tinkerer",
+    "Description": "When an item you have equipped breaks, it explodes!",
+    "UpgradeDescription": "When an item you have equipped breaks, it explodes with bonus damage!",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Bouncer",
+    "ID": "Bouncer}}",
+    "Class": "Tank",
+    "Description": "When an ally takes damage, move 3 tiles toward the source of the damage and attack it if you can.",
+    "UpgradeDescription": "When an ally takes damage, full move toward the source of the damage and attack it if you can.",
+    "Tags": "Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Bounty Hunter (Ability)",
+    "ID": "BountyHunter",
+    "Class": "Thief",
+    "Description": "During your turn, one random enemy has a Bounty.",
+    "UpgradeDescription": "During your turn, 2 random enemies have a large Bounty.",
+    "Tags": "",
+    "StatusEffects": "Bounty=1",
+    "UpgradeStatusEffects": "Bounty=3"
+  },
+  {
+    "Name": "Bouquet",
+    "ID": "Bouquet}}",
+    "Class": "Druid",
+    "Description": "Spawn a tall flower tile under you at the end of your turn.",
+    "UpgradeDescription": "Spawn tall flower tiles under and around you at the end of your turn.",
+    "Tags": "Terrain",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Bowling Ball",
+    "ID": "BowlingBall}}",
+    "Class": "Butcher",
+    "Description": "Adjacent and diagonal allied cats get the bonus ability [[Bowl]].",
+    "UpgradeDescription": "Adjacent and diagonal allied cats get the bonus ability [[Bowl|Bowl+]].",
+    "Tags": "Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Braingeyser",
+    "ID": "Radiation",
+    "Class": "Psychic",
+    "Description": "When you gain excess mana, emit that many Sparkles.",
+    "UpgradeDescription": "When you gain excess mana, emit that many Sparkles and remove all your debuffs.",
+    "Tags": "",
+    "StatusEffects": "Sparkle",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Breath of Life",
+    "ID": "BreathOfLife",
+    "Class": "Cleric",
+    "Description": "When you heal a downed unit, revive it.",
+    "UpgradeDescription": "When you heal a downed unit, revive it and heal it for 3 times the number you healed.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Brick Skin",
+    "ID": "BrickSkin",
+    "Class": "Monk",
+    "Description": "Any {{icon|Shield|nolabel=y}} you gain is increased by 2.",
+    "UpgradeDescription": "+8 {{icon|Shield|nolabel=y}}<br> Any {{icon|Shield|nolabel=y}} you gain is increased by 2.<br>",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Shield=8"
+  },
+  {
+    "Name": "Brood Mother",
+    "ID": "BroodMother",
+    "Class": "Hunter",
+    "Description": "Your familiars and units you charm gain +2 Damage and +5 HP.",
+    "UpgradeDescription": "Your familiars and units you charm gain +3 Damage, +10 HP, and inflict Poison.",
+    "Tags": "",
+    "StatusEffects": "Damage Up",
+    "UpgradeStatusEffects": "Damage Up, Poison"
+  },
+  {
+    "Name": "Buddy System",
+    "ID": "BuddySystem",
+    "Class": "Druid",
+    "Description": "{{Icon|Holy Shield|#=+1|nolabel=y}}<br>When you lose {{Icon|Holy Shield|nolabel=y}}, your crow gains {{Icon|Holy Shield|#=+1|nolabel=y}}. When your crow loses {{Icon|Holy Shield|nolabel=y}}, gain {{Icon|Holy Shield|#=+1|nolabel=y}}.",
+    "UpgradeDescription": "{{Icon|Holy Shield|#=+1|nolabel=y}}<br>When you lose {{Icon|Holy Shield|nolabel=y}}, all your familiars gain {{Icon|Holy Shield|#=+1|nolabel=y}}. When your crow loses {{Icon|Holy Shield|nolabel=y}}, gain {{Icon|Holy Shield|#=+1|nolabel=y}}.",
+    "Tags": "",
+    "StatusEffects": "Holy Shield",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Bullseye (Ability)",
+    "ID": "HawkEye",
+    "Class": "Hunter",
+    "Description": "Your ranged attacks never miss.<br>+25% critical hit chance.",
+    "UpgradeDescription": "Your ranged attacks never miss.<br>+25% critical hit chance.<br>Gain {{Stat|LCK|+1|nolabel=y}} each time you make a critical hit.",
+    "Tags": "",
+    "StatusEffects": "Crit Chance Up=25, Luck Up=1",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Burgle",
+    "ID": "Burgle",
+    "Class": "Thief",
+    "Description": "Your basic attack gains you 1 coin when it deals damage.",
+    "UpgradeDescription": "Your basic attack gains you 1 coin and spawns a coin pickup when it deals damage.",
+    "Tags": "Basic Attack Modifier, Pickups",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Burning Paws",
+    "ID": "BurningPaws",
+    "Class": "Mage",
+    "Description": "Your basic action inflicts Burn 2.",
+    "UpgradeDescription": "Your basic action inflicts Burn 5.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Burn=2",
+    "UpgradeStatusEffects": "Burn=5"
+  },
+  {
+    "Name": "Butcher's Soul",
+    "ID": "ButchersSoul",
+    "Class": "Collarless",
+    "Description": "{{Stat|con|+3|nolabel=y}},{{Stat|str|+2|nolabel=y}},{{Stat|spd|-2|nolabel=y}}<br>Butcher abilities are offered when you level up.",
+    "UpgradeDescription": "{{Stat|con|+6|nolabel=y}},{{Stat|str|+4|nolabel=y}},{{Stat|spd|-4|nolabel=y}}<br>Butcher abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Cambion Conception (Ability)",
+    "ID": "CambionConception",
+    "Class": "Necromancer",
+    "Description": "When you're downed, spawn a demon kitten familiar.",
+    "UpgradeDescription": "When you're downed, spawn 2 demon kitten familiars.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Careful",
+    "ID": "Careful}}",
+    "Class": "Collarless",
+    "Description": "Damage you deal to other allies is reduced to 0.",
+    "UpgradeDescription": "Damage you deal to other allies is reduced to 0. You cannot inflict debuffs on other allies.<br>You are careful in many other ways too.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Caretaker",
+    "ID": "Caretaker}}",
+    "Class": "Cleric",
+    "Description": "When you heal another unit, heal yourself for half that amount.",
+    "UpgradeDescription": "When you heal another unit, heal yourself for the same amount.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Cat-A-Pult",
+    "ID": "CatAPult",
+    "Class": "Tank",
+    "Description": "You can throw adjacent allies up to 4 tiles on their turns without using their movement action.",
+    "UpgradeDescription": "You can throw adjacent allies to any tile on their turns without using their movement action.",
+    "Tags": "Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Catch Projectiles",
+    "ID": "CatchProjectiles",
+    "Class": "Hunter",
+    "Description": "33% chance to block enemy projectiles and a 100% chance to block allied projectiles. If you block a projectile, gain +1 Bonus Attack.",
+    "UpgradeDescription": "50% chance to block enemy projectiles and a 100% chance to block allied projectiles. If you block a projectile, gain +1 Bonus Attack and +1 All Stats Up.",
+    "Tags": "Evasion",
+    "StatusEffects": "Bonus Attack",
+    "UpgradeStatusEffects": "Bonus Attack, All Stats Up"
+  },
+  {
+    "Name": "Chain Knockback",
+    "ID": "ChainKnockback}}",
+    "Class": "Tank",
+    "Description": "Your basic attack gains +1 Knockback.<br>Units you knockback will Knockback other units.",
+    "UpgradeDescription": "Your basic attack gains +1 Knockback.<br>All knockback you deal is increased by 2 and deals +1 extra damage.<br>Units you knockback will Knockback other units further.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Chains of Guilt",
+    "ID": "ChainsOfGuilt",
+    "Class": "Necromancer",
+    "Description": "When an enemy downs you and it wasn't a boss, it joins your party permanently.",
+    "UpgradeDescription": "When an enemy downs you and it wasn't a boss, it joins your party permanently. If it was a boss, inflict {{St|Stun|noicon=y}} 3 on it.",
+    "Tags": "",
+    "StatusEffects": "Captured Familiar, Charmed",
+    "UpgradeStatusEffects": "Captured Familiar, Charmed, Stun"
+  },
+  {
+    "Name": "Charge Up",
+    "ID": "ChargeUp",
+    "Class": "Mage",
+    "Description": "If you end your turn with 0 mana, the next spell you cast is free",
+    "UpgradeDescription": "If you end your turn with 0 mana, gain +1 Magic Damage and the next spell you cast is free.",
+    "Tags": "Discount",
+    "StatusEffects": "Free Spell",
+    "UpgradeStatusEffects": "Free Spell, Magic Damage Up"
+  },
+  {
+    "Name": "Charming",
+    "ID": "Charming",
+    "Class": "Collarless",
+    "Description": "{{stat|cha|+1|nolabel=y}}<br>You have a 25% chance to inflict Charmed on units that damage you.",
+    "UpgradeDescription": "{{stat|cha|+2|nolabel=y}}<br>You have a 40% chance to inflict Charmed on units that damage you.",
+    "Tags": "",
+    "StatusEffects": "Charmed",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Cleric's Soul",
+    "ID": "ClericsSoul}}",
+    "Class": "Collarless",
+    "Description": "{{stat|CON|+2|nolabel=y}}, {{stat|CHA|+2|nolabel=y}}, {{stat|DEX|-1|nolabel=y}}, {{stat|SPD|-1|nolabel=y}}<br>Cleric abilities are offered when you level up.",
+    "UpgradeDescription": "{{stat|CON|+4|nolabel=y}}, {{stat|CHA|+4|nolabel=y}}, {{stat|DEX|-2|nolabel=y}}, {{stat|SPD|-2|nolabel=y}}<br>Cleric abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Cobra Style",
+    "ID": "CobraStyle}}",
+    "Class": "Monk",
+    "Description": "When an enemy moves into an adjacent tile, perform a weak melee attack on it.",
+    "UpgradeDescription": "When an enemy moves into an adjacent tile, perform a weak melee attack on it, twice!",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Conductor (Passive)",
+    "ID": "Conductor",
+    "Class": "Tinkerer",
+    "Description": "Electric damage you deal is increased by 2 for each piece of metal armor you have equipped.",
+    "UpgradeDescription": "Electric damage you deal is increased by 2 for each piece of metal armor you have equipped. You have +2 Mana Regeneration for each piece of metal armor.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Confrontational",
+    "ID": "Confrontational",
+    "Class": "Butcher",
+    "Description": "When you take damage, trample one tile towards the source of damage.",
+    "UpgradeDescription": "When you take damage, trample all the way to the source of damage.",
+    "Tags": "Mobility",
+    "StatusEffects": "Trample <!--Kind of not really-->",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Corpse Connoisseur",
+    "ID": "CorpseConnoisseur",
+    "Class": "Necromancer",
+    "Description": "Start each battle with 2-3 corpses near you.<br>When you destroy a corpse, heal 2 HP and spawn a food pickup.",
+    "UpgradeDescription": "Start each battle with 3-4 corpses near you.<br>When you destroy a corpse, heal 8 HP and spawn a food pickup.",
+    "Tags": "Pickups",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Counter Barrage",
+    "ID": "CounterBarrage",
+    "Class": "Monk",
+    "Description": "When you take damage from an enemy attack, gain +1 Bonus Attack.",
+    "UpgradeDescription": "When you take damage from an enemy attack, gain +1 Bonus Attack and +1 Bonus Move.",
+    "Tags": "",
+    "StatusEffects": "Bonus Attack",
+    "UpgradeStatusEffects": "Bonus Attack, Bonus Move"
+  },
+  {
+    "Name": "Cripple",
+    "ID": "Cripple",
+    "Class": "Thief",
+    "Description": "Your critical hits inflict Immobilize and Weakness 2.",
+    "UpgradeDescription": "Your critical hits inflict Stun and Weakness 2.",
+    "Tags": "",
+    "StatusEffects": "Weakness, Immobile",
+    "UpgradeStatusEffects": "Weakness, Stun"
+  },
+  {
+    "Name": "Critical",
+    "ID": "Critical",
+    "Class": "Thief",
+    "Description": "Your critical hits deal +100% more damage. Gain {{Stat|LCK|+1|nolabel=y}} whenever you make a critical hit.",
+    "UpgradeDescription": "Your critical hits deal +100% more damage and inflict {{St|Bleed|noicon=y}} and {{St|Weakness|noicon=y}} 1.  Gain {{Stat|LCK|+1|nolabel=y}} whenever you make a critical hit.",
+    "Tags": "",
+    "StatusEffects": "Luck Up",
+    "UpgradeStatusEffects": "Luck Up, Bleed, Weakness"
+  },
+  {
+    "Name": "Dancing Lights",
+    "ID": "DancingLights",
+    "Class": "Monk",
+    "Description": "When you switch stances, for each empty armor slot, emit a Sparkle. If all slots are empty gain +1 to a random stat.",
+    "UpgradeDescription": "When you switch stances, for each empty armor slot, emit a Sparkle. If all slots are empty gain +1 to a random stat.<br>While all armor slots are empty, you have +1 Magic Damage.",
+    "Tags": "",
+    "StatusEffects": "Sparkle, Random Stat Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Dark Priest",
+    "ID": "DarkPriest",
+    "Class": "Necromancer",
+    "Description": "At the start of each battle, if you don't have a weapon, gain a temporary [[Soul Dagger]] weapon.",
+    "UpgradeDescription": "At the start of each battle, if you don't have a weapon, gain a temporary [[Soul Dagger]] weapon. You can use your weapon action an extra time each turn.",
+    "Tags": "",
+    "StatusEffects": "Temporary Item",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Daunt",
+    "ID": "Daunt",
+    "Class": "Collarless",
+    "Description": "Small enemies won't attack you.",
+    "UpgradeDescription": "Small enemies won't attack you.<br>Inflict {{St|Fear|noicon=y}} 1 on units that contact or attack you.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Fear=1"
+  },
+  {
+    "Name": "Dealer",
+    "ID": "Dealer}}",
+    "Class": "Collarless",
+    "Description": "You can use consumables on other units.",
+    "UpgradeDescription": "You can use consumables on other units.<br>Consumables you use have double the effect.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Death Boon",
+    "ID": "DeathBoon",
+    "Class": "Collarless",
+    "Description": "When you're downed, all allies gain All Stats Up.",
+    "UpgradeDescription": "When you're downed, all allies gain All Stats Up 2.",
+    "Tags": "",
+    "StatusEffects": "All Stats Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Death Chill",
+    "ID": "DeathChill",
+    "Class": "Mage",
+    "Description": "When downed, Freeze all enemies and the rest of the map.",
+    "UpgradeDescription": "When downed, Freeze all enemies and the rest of the map, and full heal all allies.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Death's Door",
+    "ID": "DeathsDoor",
+    "Class": "Collarless",
+    "Description": "While you're at 1 HP, your spells cost 1 mana, but can only be cast once per turn.",
+    "UpgradeDescription": "While you're at 5 or fewer HP, your spells cost 1 mana, but can only be cast once per turn.",
+    "Tags": "Discount",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Deathless",
+    "ID": "Deathless",
+    "Class": "Collarless",
+    "Description": "+3 Corpse HP",
+    "UpgradeDescription": "",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Deathproof",
+    "ID": "DeathProof",
+    "Class": "Collarless",
+    "Description": "While downed, you have a 25% chance to revive with 1 HP at the end of each round.",
+    "UpgradeDescription": "While downed, you have a 33% chance to revive with 10 HP and {{St|All Stats Up|noicon=y}} at the end of each round.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "All Stats Up"
+  },
+  {
+    "Name": "Demo Man",
+    "ID": "DemoMan",
+    "Class": "Tinkerer",
+    "Description": "Always craft a bomb at Tech 1 or less.<br> +2 Blast Resistance.",
+    "UpgradeDescription": "Always craft a bomb at Tech 1 or less. You can use your basic action an additional time on each of your turns.<br>+3 Blast Resistance.",
+    "Tags": "",
+    "StatusEffects": "Blast Resistance",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Dirty Claws",
+    "ID": "DirtyClaws",
+    "Class": "Collarless",
+    "Description": "Your physical attacks on Poisoned or Bleeding enemies inflict +1 Poison and/or Bleed.",
+    "UpgradeDescription": "Your basic attack inflicts Poison 1 and Bleed 1. <br>Your physical attacks on Poisoned or Bleeding enemies inflict +1 Poison and/or Bleed.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Poison, Bleed <!--Ingame only on + cuz it technically doesnt innately apply-->",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Double Throw",
+    "ID": "DoubleThrow",
+    "Class": "Thief",
+    "Description": "Your basic attack hits twice for half damage.",
+    "UpgradeDescription": "Your basic attack hits thrice for 1/3rd damage.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Drag",
+    "ID": "Drag}}",
+    "Class": "Psychic",
+    "Description": "Units that you knockback take 1 damage for each tile they pass through.",
+    "UpgradeDescription": "Units that you knockback take 2 damage for each tile they pass through.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Druid's Soul",
+    "ID": "DruidsSoul}}",
+    "Class": "Collarless",
+    "Description": "{{Stat|cha|+3|nolabel=y}},{{Stat|lck|+1|nolabel=y}},{{Stat|con|-2|nolabel=y}}<br>Druid abilities are offered when you level up.",
+    "UpgradeDescription": "{{Stat|cha|+6|nolabel=y}},{{Stat|lck|+2|nolabel=y}},{{Stat|con|-4|nolabel=y}}<br>Druid abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Dual Wield",
+    "ID": "DualWield",
+    "Class": "Fighter",
+    "Description": "When you use your weapon, automatically use it again for free.",
+    "UpgradeDescription": "When you use your weapon, automatically use it again for free, and then again! for free!",
+    "Tags": "Weapon Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Duct Tape",
+    "ID": "DuctTape}}",
+    "Class": "Tinkerer",
+    "Description": "Items you craft stay with you between battles, but become cursed.",
+    "UpgradeDescription": "Items you craft stay with you between battles.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Duke of Flies",
+    "ID": "DukeOfFlies",
+    "Class": "Butcher",
+    "Description": "At the end of the battle, all food pickups become allied flies.<br>Allied flies stay with you between battles.",
+    "UpgradeDescription": "At the end of the battle, all food pickups become allied flies.<br>Allied flies stay with you between battles.<br>Your basic attack spawns flies.",
+    "Tags": "Summon, Pickups",
+    "StatusEffects": "Captured Familiar",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Dumb Muscle",
+    "ID": "DumbMuscle",
+    "Class": "Fighter",
+    "Description": "Lose 1 {{Stat|Int|nolabel=y}} each time you take damage.<br>If you have 4 or less {{Stat|Int|nolabel=y}}, gain {{Stat|STR|+2|nolabel=y}} and your basic attack inflicts Bruise. At 0 {{Stat|Int|nolabel=y}}, gain +100% critical hit chance.",
+    "UpgradeDescription": "Lose 2 {{Stat|Int|nolabel=y}} each time you take damage.<br>If you have 4 or less {{Stat|Int|nolabel=y}}, gain {{Stat|STR|+2|nolabel=y}} and your basic attack inflicts Bruise. At 0 {{Stat|Int|nolabel=y}}, gain +100% critical hit chance. At {{Stat|INT|-10|nolabel=y}}, you can use your basic move and attack an additional time each turn.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Intelligence Down, Strength Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "E-Tank",
+    "ID": "ETank}}",
+    "Class": "Collarless",
+    "Description": "Start each battle with +20 unfilled max health.",
+    "UpgradeDescription": "Start each battle with +50 unfilled max health.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Eldritch Visage",
+    "ID": "EldritchVisage",
+    "Class": "Psychic",
+    "Description": "At the start of your turn, inflict Magic Weakness 1 on all enemies in your line of sight.",
+    "UpgradeDescription": "At the start of your turn, inflict Magic Weakness 1 and Marked on all enemies in your line of sight.",
+    "Tags": "",
+    "StatusEffects": "Magic Weakness",
+    "UpgradeStatusEffects": "Magic Weakness, Marked"
+  },
+  {
+    "Name": "Elemental Attunement",
+    "ID": "ElementalAttunement",
+    "Class": "Mage",
+    "Description": "Casting elemental spells imbues your basic attack with those elements and relevant effects for the rest of the battle.",
+    "UpgradeDescription": "Casting elemental spells imbues your basic attack with those elements and relevant effects for the rest of the battle.<br>Elemental spells cost -2 mana.",
+    "Tags": "Basic Attack Modifier, Discount",
+    "StatusEffects": "Burn, Slow, Stun, Poison, Weakness",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "EMP",
+    "ID": "EMP",
+    "Class": "Tinkerer",
+    "Description": "Your explosions are Electric element and deal +2 damage.<br>Instead of knockback, explosions have a chance to inflict Stun.<br>+2 Blast Resistance.",
+    "UpgradeDescription": "Your explosions are Electric element and deal +4 damage.<br>Instead of knockback, explosions have a chance to inflict Stun. Your explosions don't affect allies.<br>+4 Blast Resistance.",
+    "Tags": "",
+    "StatusEffects": "Stun, Blast Resistance",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Empty Vessels",
+    "ID": "EmptyVessels",
+    "Class": "Druid",
+    "Description": "Familiars you spawn have +3 Health Regeneration and +10 max health.",
+    "UpgradeDescription": "Familiars you spawn have +3 Health Regeneration and uncapped HP.",
+    "Tags": "",
+    "StatusEffects": "Health Regen",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Enchanted Relic",
+    "ID": "EnchantedRelic",
+    "Class": "Cleric",
+    "Description": "Your trinket's passive and active effects are doubled.",
+    "UpgradeDescription": "Your trinket's passive and active effects are tripled.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Encore",
+    "ID": "Encore}}",
+    "Class": "Druid",
+    "Description": "When you use a musical ability, refresh your basic action.",
+    "UpgradeDescription": "{{stat|cha|+2|nolabel=y}}<br>Your musical spells cost 1 less mana. When you use a musical ability, refresh your basic action.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Energizer",
+    "ID": "Energizer}}",
+    "Class": "Tinkerer",
+    "Description": "When you cast a spell, your weapon gets +1 Damage.",
+    "UpgradeDescription": "When you cast a spell, your weapon gets +1 Damage.<br>Every third spell you cast, repair 1 use to your weapon.",
+    "Tags": "Weapon Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Energy Fists",
+    "ID": "EnergyFists",
+    "Class": "Monk",
+    "Description": "Emit a Sparkle when you use your basic attack.",
+    "UpgradeDescription": "Emit two Sparkles when you use your basic attack.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Sparkle",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Enlightened",
+    "ID": "Enlightened",
+    "Class": "Psychic",
+    "Description": "While at full mana, the first spell you cast each turn is free.",
+    "UpgradeDescription": "While at full mana, all of your spells are free to cast once a turn.",
+    "Tags": "Discount",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Epiphany",
+    "ID": "Recharged}}",
+    "Class": "Mage",
+    "Description": "+5 starting mana. +5 Mana Regeneration.<br> Lose all unspent mana at the end of each of your turns.",
+    "UpgradeDescription": "+20 starting mana. +5 Mana Regeneration.<br> Lose all unspent mana at the end of each of your turns.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Escape Sequence",
+    "ID": "EscapeSequence}}",
+    "Class": "Tinkerer",
+    "Description": "When you take damage, explode and get launched to a random tile. This explosion doesn't damage you.",
+    "UpgradeDescription": "When you take damage, explode with a large blast radius and get launched to a random tile. This explosion doesn't damage you.",
+    "Tags": "Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Eternal",
+    "ID": "Eternal",
+    "Class": "Cleric",
+    "Description": "When you are downed for the 1st time each battle, take no injuries and revive with half HP.",
+    "UpgradeDescription": "When you are downed for the 1st time each battle, take no injuries and revive with half HP, {{St|All Stats Up|noicon=y}} 2, and immediately take an extra turn.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "All Stats Up"
+  },
+  {
+    "Name": "Eternal Health",
+    "ID": "EternalHealth",
+    "Class": "Necromancer",
+    "Description": "Suffer only Jinxed when downed. When your party wins a battle, if you were downed, heal to full.",
+    "UpgradeDescription": "Suffer only Jinxed when downed. When your party wins a battle, if you were downed, heal to full. Your body is indestructible. When you're downed, allies get {{Stat|LCK|+1|nolabel=y}} for each Jinxed injury you have.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Luck Up"
+  },
+  {
+    "Name": "Evil Patron",
+    "ID": "EvilPatron",
+    "Class": "Cleric",
+    "Description": "Your healing abilities deal damage to enemies.<br>Gain +2 range on tile-targeted healing spells.",
+    "UpgradeDescription": "Your healing abilities deal damage to enemies.<br>Holy element damage you deal is doubled.<br>Gain +2 range on tile-targeted healing spells.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Eye Catchin'",
+    "ID": "EyeCatchin",
+    "Class": "Tank",
+    "Description": "taunt while at full health",
+    "UpgradeDescription": "taunt always",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Fast Footsies",
+    "ID": "FastFooted}}",
+    "Class": "Collarless",
+    "Description": "{{stat|spd|+1|nolabel=y}}<br>You are immune to negative tile effects.",
+    "UpgradeDescription": "{{stat|spd|+3|nolabel=y}}<br>You are immune to negative tile effects.<br>You can move through units and objects.",
+    "Tags": "Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Feral",
+    "ID": "Feral}}",
+    "Class": "Druid",
+    "Description": "{{stat|str|+3|nolabel=y}},{{stat|con|+1|nolabel=y}}<br>Your bonus ability is [[Feral Attack]].",
+    "UpgradeDescription": "{{stat|str|+4|nolabel=y}},{{stat|con|+2|nolabel=y}},{{stat|spd|+2|nolabel=y}}<br>Your bonus ability is [[Feral Attack]].",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Fervor",
+    "ID": "KillsHeal}}",
+    "Class": "Fighter",
+    "Description": "When you down a unit, you heal 5 HP.",
+    "UpgradeDescription": "When you down a unit, you heal 50% of your HP.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Fighter's Soul",
+    "ID": "FightersSoul}}",
+    "Class": "Collarless",
+    "Description": "{{Stat|str|+2|nolabel=y}},{{Stat|spd|+1|nolabel=y}},{{Stat|int|-1|nolabel=y}}<br>Fighter abilities are offered when you level up.",
+    "UpgradeDescription": "{{Stat|str|+4|nolabel=y}},{{Stat|spd|+2|nolabel=y}},{{Stat|int|-2|nolabel=y}}<br>Fighter abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Fire Aspect",
+    "ID": "FireArmor",
+    "Class": "Mage",
+    "Description": "Fire immunity.<br>Inflict Burn 1 on units that contact you.<br>Your Fire element damage is increased by 1 and inflicts +1 Burn.",
+    "UpgradeDescription": "Fire immunity.<br>Inflict Burn 3 on units that contact you.<br>Your Fire element damage is increased by 2 and inflicts +3 Burn.",
+    "Tags": "",
+    "StatusEffects": "Burn=1",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "First Impression",
+    "ID": "FirstImpression}}",
+    "Class": "Collarless",
+    "Description": "Start each battle with +1 Bonus Attack.",
+    "UpgradeDescription": "Start each battle with +2 Bonus Attacks and +2 Bonus Moves.",
+    "Tags": "",
+    "StatusEffects": "Bonus Attack=1",
+    "UpgradeStatusEffects": "Bonus Attack=2, Bonus Move=2"
+  },
+  {
+    "Name": "First Strike",
+    "ID": "AlphaStrike}}",
+    "Class": "Thief",
+    "Description": "Gain an extra turn at the start of the battle.",
+    "UpgradeDescription": "Gain an extra turn at the start of the battle. Damage you deal on this turn is always critical.",
+    "Tags": "Extra Turn",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Five",
+    "ID": "Five",
+    "Class": "Mage",
+    "Description": "When you end your turn with exactly 5 mana or HP, gain +5 {{icon|Shield|nolabel=y}} and temporarily gain +5 Kinetic Spikes until the end of your next turn .",
+    "UpgradeDescription": "When you end your turn with exactly 5 mana or HP, gain +5 {{icon|Shield|nolabel=y}}, heal 5 HP and temporarily gain +5 Kinetic Spikes and +5 Damage until the end of your next turn.",
+    "Tags": "",
+    "StatusEffects": "Shield=5, Kinetic Spikes=5",
+    "UpgradeStatusEffects": "Shield=5, Kinetic Spikes=5, Damage Up=5"
+  },
+  {
+    "Name": "Fleabag",
+    "ID": "Fleabag}}",
+    "Class": "Hunter",
+    "Description": "At the end of your turn, spawn Flea familiars equal to the number of enemies you've killed this battle.",
+    "UpgradeDescription": "At the end of your turn, spawn Flea familiars equal to the number of enemies you've killed this battle plus two.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Flip a Coin",
+    "ID": "FlipACoin",
+    "Class": "Thief",
+    "Description": "When you gain a coin, you have a 50% chance to spawn a coin on a random tile and a 50% chance to gain {{Stat|SPD|+2|nolabel=y}} and {{Stat|LCK|+2|nolabel=y}}.",
+    "UpgradeDescription": "When you gain a coin, you have a 50% chance to spawn 2 coins on random tiles and a 50% chance to gain {{Stat|SPD|+2|nolabel=y}}, {{Stat|LCK|+2|nolabel=y}} and {{Stat|DEX|+2|nolabel=y}}.",
+    "Tags": "Pickups, Mobility",
+    "StatusEffects": "Speed Up, Luck Up",
+    "UpgradeStatusEffects": "Speed Up, Luck Up, Dexterity Up"
+  },
+  {
+    "Name": "Flourish",
+    "ID": "Flourish",
+    "Class": "Psychic",
+    "Description": "Gravity element abilities do not harm allies. Gravity element abilities give a random positive status effect when used on allies. When you inflict a positive status effect, inflict +1 of that status effect.",
+    "UpgradeDescription": "Gravity element abilities do not harm allies. Gravity element abilities give a random positive status effect when used on allies. When you inflict a positive status effect, inflict +2 of that status effect.",
+    "Tags": "",
+    "StatusEffects": "Bonus Attack, Bonus Move, Thorns, Brace, Shield, Holy Shield, Bleed Thorns, Kinetic Spikes, Reflect, Health Regen (Diminishing), Charge, All Stats Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Flow State",
+    "ID": "FlowState",
+    "Class": "Monk",
+    "Description": "When you deal damage to another unit, gain {{Stat|STR|+1|nolabel=y}} and {{Stat|DEX|+2|nolabel=y}} until the end of the turn.",
+    "UpgradeDescription": "When you deal damage to another unit, gain {{Stat|STR|+2|nolabel=y}}, {{Stat|DEX|+2|nolabel=y}}, and {{Stat|LCK|+2|nolabel=y}} until the end of the turn.",
+    "Tags": "",
+    "StatusEffects": "Strength Up=1, Dexterity Up=2",
+    "UpgradeStatusEffects": "Strength Up=2, Dexterity Up=2, Luck Up=2"
+  },
+  {
+    "Name": "Flower Power",
+    "ID": "FlowerPower",
+    "Class": "Druid",
+    "Description": "Units on flower tiles have {{Stat|STR|+2|nolabel=y}} and +2 Brace. When you move, plant flowers on the tile you moved from.",
+    "UpgradeDescription": "Units on flower tiles have {{Stat|STR|+2|nolabel=y}} and +2 Brace. When you move, plant flowers on all tiles you move through.",
+    "Tags": "Terrain",
+    "StatusEffects": "Brace=2, Strength Up=2",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Follow Up",
+    "ID": "FollowUp}}",
+    "Class": "Tank",
+    "Description": "After you use your basic attack, dash forward as far as you can.",
+    "UpgradeDescription": "After you use your basic attack, dash forward as far as you can and do a melee attack.",
+    "Tags": "Mobility, Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Force Field",
+    "ID": "HolyMantel",
+    "Class": "Mage",
+    "Description": "+1 {{icon|Holy Shield|nolabel=y}}<br>At the start of every third turn, gain +1 {{icon|Holy Shield|nolabel=y}}.",
+    "UpgradeDescription": "+1 {{icon|Holy Shield|nolabel=y}}<br>At the start of every other turn, gain +1 {{icon|Holy Shield|nolabel=y}}.",
+    "Tags": "",
+    "StatusEffects": "Holy Shield",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Four",
+    "ID": "Four",
+    "Class": "Mage",
+    "Description": "When you end your turn, if you have exactly 4 mana or HP, gain {{Stat|INT|+1|nolabel=y}} and +1 Magic Damage.",
+    "UpgradeDescription": "When you end your turn, if you have exactly 4 mana or HP, gain {{Stat|INT|+1|nolabel=y}}, +1 Magic Damage, +1 {{St|Kinetic Spikes|noicon=y}}, and +1 {{St|Holy Shield|noicon=y}}.",
+    "Tags": "",
+    "StatusEffects": "Intelligence Up, Magic Damage Up",
+    "UpgradeStatusEffects": "Intelligence Up, Magic Damage Up, Kinetic Spikes, Holy Shield"
+  },
+  {
+    "Name": "Frenzy",
+    "ID": "BloodLust",
+    "Class": "Fighter",
+    "Description": "When you down a unit, gain {{Stat|STR|+2|nolabel=y}}.",
+    "UpgradeDescription": "When you down a unit, gain {{Stat|STR|+2|nolabel=y}} and {{Stat|SPD|+2|nolabel=y}}.",
+    "Tags": "",
+    "StatusEffects": "Strength Up",
+    "UpgradeStatusEffects": "Strength Up, Speed Up"
+  },
+  {
+    "Name": "Fresh Meat",
+    "ID": "FreshMeat",
+    "Class": "Butcher",
+    "Description": "When you eat food, gain {{Stat|STR|+1|nolabel=y}}.",
+    "UpgradeDescription": "When you eat food, gain {{Stat|STR|+1|nolabel=y}} and +1 to a random stat.",
+    "Tags": "Pickups",
+    "StatusEffects": "Strength Up",
+    "UpgradeStatusEffects": "Strength Up, Random Stat Up"
+  },
+  {
+    "Name": "Full Power",
+    "ID": "FullPower",
+    "Class": "Psychic",
+    "Description": "While at full mana, your basic attack deals triple damage and has +3 Knockback.",
+    "UpgradeDescription": "While at full mana, your basic attack deals triple damage and has +3 Knockback.<br>Bonus Ability: Grow Head.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Furious",
+    "ID": "Furious",
+    "Class": "Collarless",
+    "Description": "Gain +1 Damage each time you land a critical hit.<br>+5% critical hit chance.",
+    "UpgradeDescription": "Gain +1 Damage and +5% critical hit chance each time you land a critical hit.<br>+5% critical hit chance.",
+    "Tags": "",
+    "StatusEffects": "Damage Up, Crit Chance Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Fuzzy Feet",
+    "ID": "FuzzyFeet",
+    "Class": "Tinkerer",
+    "Description": "When you end your movement, deal 1 Electric Damage to all adjacent units for each tile you moved.",
+    "UpgradeDescription": "When you end your movement, deal 1 Electric Damage to all adjacent units for each tile you moved. This damage has a chance to inflict {{St|Stun|noicon=y}}.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Stun"
+  },
+  {
+    "Name": "Gassy (Ability)",
+    "ID": "Gassy",
+    "Class": "Collarless",
+    "Description": "Whenever you take damage, knock back all adjacent units.",
+    "UpgradeDescription": "Whenever you take damage, {{St|Poison|noicon=y}} all adjacent units and knock them back 10 tiles.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Poison"
+  },
+  {
+    "Name": "Glow",
+    "ID": "Glow",
+    "Class": "Psychic",
+    "Description": "Your basic attack inflicts Blind.",
+    "UpgradeDescription": "All damage you deal inflicts Blind.",
+    "Tags": "Basic Attack Effect",
+    "StatusEffects": "Blind=1",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Glutton",
+    "ID": "Glutton",
+    "Class": "Butcher",
+    "Description": "When a food pickup spawns within 2 tiles of you, move to it.",
+    "UpgradeDescription": "When a food pickup spawns within 2 tiles of you, move to it with {{St|Trample|noicon=y}}.",
+    "Tags": "Mobility, Pickups",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Trample"
+  },
+  {
+    "Name": "God Warrior",
+    "ID": "GodWarrior",
+    "Class": "Cleric",
+    "Description": "When you kill an enemy, gain +1 {{icon|Holy Shield|nolabel=y}}.",
+    "UpgradeDescription": "{{stat|str|+2|nolabel=y}}<br>When you kill an enemy, gain +1 {{icon|Holy Shield|nolabel=y}} and refresh your movement action.",
+    "Tags": "",
+    "StatusEffects": "Holy Shield",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Godspeed",
+    "ID": "Godspeed",
+    "Class": "Cleric",
+    "Description": "When you heal something, gain {{Stat|SPD|+2|nolabel=y}}.",
+    "UpgradeDescription": "When you heal something, gain {{Stat|SPD|+4|nolabel=y}} and +1 to a random stat.",
+    "Tags": "Mobility",
+    "StatusEffects": "Speed Up",
+    "UpgradeStatusEffects": "Speed Up, Random Stat Up"
+  },
+  {
+    "Name": "Golden Claws",
+    "ID": "GoldenClaws",
+    "Class": "Thief",
+    "Description": "Gain +1 Damage for each coin you collect.",
+    "UpgradeDescription": "Gain +2 Damage for each coin you collect.",
+    "Tags": "Pickups",
+    "StatusEffects": "Damage Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Good Vibrations",
+    "ID": "GoodVibrations",
+    "Class": "Druid",
+    "Description": "Allies have +1 Health Regen and +1 Mana Regeneration.",
+    "UpgradeDescription": "Allies have +2 Health Regen and +2 Mana Regeneration.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Goofball",
+    "ID": "Goofball",
+    "Class": "Jester",
+    "Description": "Take an extra turn at the start of each round.",
+    "UpgradeDescription": "Take 2 extra turns at the start of each round.",
+    "Tags": "Extra Turn",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Grappling Hook (Ability)",
+    "ID": "GrapplingHook}}",
+    "Class": "Butcher",
+    "Description": "Your hook pulls you toward knockback-immune objects.",
+    "UpgradeDescription": "Your hook pulls you toward knockback-immune objects. Refresh your movement action when you use your hook.",
+    "Tags": "Mobility, Weapon Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Gravity Falls",
+    "ID": "GravityFalls",
+    "Class": "Hunter",
+    "Description": "Your basic attack deals +1 damage for each tile you shoot beyond range 3.",
+    "UpgradeDescription": "+2 range.<br>Your basic attack deals +1 damage for each tile you shoot beyond range 3.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Gravity Well",
+    "ID": "GravityWell",
+    "Class": "Psychic",
+    "Description": "When a unit is knocked through a tile adjacent to you, stop it and inflict {{St|Stun|noicon=y}}.",
+    "UpgradeDescription": "When a unit is knocked through a tile adjacent to you, stop it, inflict {{St|Stun|noicon=y}} and deal 5 damage to it.",
+    "Tags": "",
+    "StatusEffects": "Stun",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Gurgitator",
+    "ID": "Gurgitator",
+    "Class": "Butcher",
+    "Description": "Whenever you heal over your max HP, gain {{Stat|STR|+1|nolabel=y}}.",
+    "UpgradeDescription": "Whenever you heal over your max HP, gain {{Stat|STR|+1|nolabel=y}} and +1 Weapon Damage.",
+    "Tags": "",
+    "StatusEffects": "Strength Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Hack",
+    "ID": "Hack}}",
+    "Class": "Butcher",
+    "Description": "Your basic attack is always critical against enemies with {{icon|Shield|nolabel=y}}.<br>Your basic attack's critical hits remove buffs from units.",
+    "UpgradeDescription": "Your basic attack is always critical against enemies with {{icon|Shield|nolabel=y}}.<br>Your basic attack's critical hits remove buffs from units.<br>Your critical hits deal +100% damage.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Hamster Style",
+    "ID": "HamsterStyle",
+    "Class": "Fighter",
+    "Description": "{{stat|str|-1|nolabel=y}}, {{stat|con|-1|nolabel=y}}, {{stat|int|+1|nolabel=y}}<br>+1 Health Regeneration.<br>Start with 2 Bonus Moves.",
+    "UpgradeDescription": "{{stat|str|-1|nolabel=y}}, {{stat|con|-1|nolabel=y}}, {{stat|int|+1|nolabel=y}}<br>+2 Health Regeneration.<br>Start with 2 Bonus Moves.<br>Your basic attack has a chance to attack multiple times.",
+    "Tags": "",
+    "StatusEffects": "Health Regen=1, Bonus Move=2",
+    "UpgradeStatusEffects": "Health Regen=2, Bonus Move=2"
+  },
+  {
+    "Name": "Hard Head",
+    "ID": "HardHead",
+    "Class": "Tank",
+    "Description": "You block attacks from the front.",
+    "UpgradeDescription": "You block attacks from the front. Your basic attack inflicts {{St|Bruise|noicon=y}}.",
+    "Tags": "Evasion",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Bruise"
+  },
+  {
+    "Name": "Harden",
+    "ID": "Harden",
+    "Class": "Monk",
+    "Description": "When you gain {{icon|Shield|nolabel=y}}, also gain temporary Brace 1.",
+    "UpgradeDescription": "When you gain {{icon|Shield|nolabel=y}}, also gain temporary Brace 1.<br>Gain +1 {{icon|Shield|nolabel=y}} when you hit a unit with your basic attack.",
+    "Tags": "Basic Attack Effect",
+    "StatusEffects": "Brace=1x?",
+    "UpgradeStatusEffects": "Brace=1x?, Shield=+1"
+  },
+  {
+    "Name": "Hardy",
+    "ID": "Hardy",
+    "Class": "Tank",
+    "Description": "Heal to full HP at the start of each battle.",
+    "UpgradeDescription": "Heal to full HP at the start of each battle. +3 {{St|Health Regen|noicon=y}}.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Health Regen"
+  },
+  {
+    "Name": "Harpooner",
+    "ID": "Harpooner}}",
+    "Class": "Butcher",
+    "Description": "When an enemy moves in range, hook it.",
+    "UpgradeDescription": "When an enemy moves in range, hook it. Your hook deals +2 Damage.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Hazardous",
+    "ID": "Hazardous}}",
+    "Class": "Hunter",
+    "Description": "Tile damage and effects are doubled.",
+    "UpgradeDescription": "Tile damage and effects are doubled.<br>Allies are immune to tile damage and effects.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Healing Aura",
+    "ID": "HealingAura}}",
+    "Class": "Cleric",
+    "Description": "+1 Health Regen<br>Your Health Regen also applies to your allies.",
+    "UpgradeDescription": "+2 Health Regen<br>Your Health Regen also applies to your allies.<br>You and your allies have uncapped HP.",
+    "Tags": "",
+    "StatusEffects": "Health Regen",
+    "UpgradeStatusEffects": "Health Regen"
+  },
+  {
+    "Name": "Heathens!",
+    "ID": "Heathens}}",
+    "Class": "Cleric",
+    "Description": "At the start of the battle, inflict Weakness 3 on all enemies.",
+    "UpgradeDescription": "At the start of the battle, inflict Weakness 4 and Magic Weakness 4 on all enemies.",
+    "Tags": "",
+    "StatusEffects": "Weakness = 3",
+    "UpgradeStatusEffects": "Weakness = 4, Magic Weakness = 4"
+  },
+  {
+    "Name": "Heave Hook",
+    "ID": "HeaveHook",
+    "Class": "Butcher",
+    "Description": "Your hook can target tiles.<br>Units pulled by your hook gain trample while being hooked.<br>{{flav|(Equips a temporary hook if you dont have one)}}",
+    "UpgradeDescription": "Your hook can target tiles.<br>Units pulled by your hook gain trample while being hooked, this trample damage is doubled.<br>{{flav|(Equips a temporary hook if you dont have one)}}",
+    "Tags": "Weapon Modifier",
+    "StatusEffects": "Temporary Item",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Heavy Handed",
+    "ID": "HeavyHanded}}",
+    "Class": "Tank",
+    "Description": "+2 Knockback Damage.",
+    "UpgradeDescription": "+3 Knockback Damage.<br>Your basic attack gains +3 Knockback.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Hit Me",
+    "ID": "HitMe",
+    "Class": "Fighter",
+    "Description": "When you take damage from an ally, uses your basic attack in the direction you're facing.<br>Damage you take from allies is reduced to 1.",
+    "UpgradeDescription": "When you take damage from an ally, basic attack in the direction you're facing.<br>Damage you take from allies is reduced to 1.<br>Whenever you take damage, gain +1 to a random stat.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Random Stat Up"
+  },
+  {
+    "Name": "Home Run",
+    "ID": "HomeRun}}",
+    "Class": "Tank",
+    "Description": "Knockback you deal is increased by 10.",
+    "UpgradeDescription": "Knockback you deal is increased by 10 and inflicts {{St|Bruise|noicon=y}} 1.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Hooked",
+    "ID": "Hooked",
+    "Class": "Butcher",
+    "Description": "You can use your hook 2 additional times on your turn.",
+    "UpgradeDescription": "You can use your hook 2 additional times on your turn.<br>Your hook deals +1 damage and has Cleave.",
+    "Tags": "Weapon Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Cleave"
+  },
+  {
+    "Name": "Host (Ability)",
+    "ID": "Host",
+    "Class": "Hunter",
+    "Description": "Start each battle with 2 tiny spider familiars. A spider egg parasite is added to your inventory. You can unequip parasites freely.",
+    "UpgradeDescription": "Start each battle with 2 tiny spider familiars. A spider webber parasite is added to your inventory. You can unequip parasites freely.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Hot-Blooded",
+    "ID": "HotBlooded}}",
+    "Class": "Collarless",
+    "Description": "Burn you inflict is increased by 1.",
+    "UpgradeDescription": "Burn you inflict is increased by 2.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Hulk Up",
+    "ID": "FasterWhenHit",
+    "Class": "Fighter",
+    "Description": "When you take damage, gain {{Stat|SPD|+2|nolabel=y}}.",
+    "UpgradeDescription": "{{stat|spd|+2|nolabel=y}}<br>When you take damage, gain {{Stat|SPD|+2|nolabel=y}} and +10% dodge. This caps at 50%.",
+    "Tags": "",
+    "StatusEffects": "Speed Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Hunter's Boon",
+    "ID": "HuntersBoon}}",
+    "Class": "Hunter",
+    "Description": "The first time you kill a unit each turn, gain 5 mana.",
+    "UpgradeDescription": "The first time you kill a unit each turn, restore all your mana.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Hunter's Soul",
+    "ID": "HuntersSoul}}",
+    "Class": "Collarless",
+    "Description": "{{Stat|dex|+3|nolabel=y}},{{Stat|lck|+2|nolabel=y}} ,{{Stat|con|-1|nolabel=y}},{{Stat|spd|-2|nolabel=y}}<br>Hunter abilities are offered when you level up.",
+    "UpgradeDescription": "{{Stat|dex|+6|nolabel=y}},{{Stat|lck|+4|nolabel=y}},{{Stat|con|-2|nolabel=y}},{{Stat|spd|-4|nolabel=y}}<br>Hunter abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Ice Aspect",
+    "ID": "IceArmor",
+    "Class": "Mage",
+    "Description": "Ice immunity. You can damage frozen units.<br>Units that contact you take 1 Ice Damage, Slow 2, and have a 5% chance to Freeze.",
+    "UpgradeDescription": "+2 Brace. Ice immunity. You can damage frozen units.<br>Units that contact you take 3 Ice Damage, Slow 2, and have a 15% chance to Freeze.",
+    "Tags": "",
+    "StatusEffects": "Slow, Freeze",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Ice Paws",
+    "ID": "IcePaws",
+    "Class": "Mage",
+    "Description": "Your basic attack deals Ice Damage, inflicts Slow 2, and has a 20% chance to Freeze. You can damage frozen units.",
+    "UpgradeDescription": "Your basic attack deals Ice Damage, inflicts Slow 5, and has a 50% chance to Freeze. You can damage frozen units.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Slow, Freeze",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Immortal Leeches",
+    "ID": "ImmortalLeeches",
+    "Class": "Necromancer",
+    "Description": "When a unit you inflicted [[Leeches (Status)|Leeches]] on dies or loses its [[Leeches (Status)|Leeches]], your next basic attack inflicts that many additional [[Leeches (Status)|Leeches]].",
+    "UpgradeDescription": "When a unit you inflicted [[Leeches (Status)|Leeches]] on dies or loses its [[Leeches (Status)|Leeches]], your next basic attack inflicts that many additional [[Leeches (Status)|Leeches]].<br>Your basic attack inflicts +1 leech.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "<!--Does not apply leeches on it's own-->",
+    "UpgradeStatusEffects": "Leeches"
+  },
+  {
+    "Name": "Incubator",
+    "ID": "Incubator",
+    "Class": "Butcher",
+    "Description": "Whenever you heal over your max HP, spawn a [[Rot Fly]].",
+    "UpgradeDescription": "Whenever you heal over your max HP, spawn a [[Rot Fly]] with HP and damage equal to the excess healing.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Indigestion",
+    "ID": "Indigestion",
+    "Class": "Butcher",
+    "Description": "Whenever you heal over your max HP, fart and inflict Poison 3 on adjacent units.",
+    "UpgradeDescription": "Whenever you heal over your max HP, fart and inflict Poison 3 and Burn 3 on adjacent units.",
+    "Tags": "",
+    "StatusEffects": "Poison",
+    "UpgradeStatusEffects": "Poison, Burn"
+  },
+  {
+    "Name": "Infected",
+    "ID": "Infected",
+    "Class": "Necromancer",
+    "Description": "When you down a unit, reanimate it with 50% HP.",
+    "UpgradeDescription": "When you down a unit, reanimate it with full HP.",
+    "Tags": "Summon",
+    "StatusEffects": "Zombie",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Infested (Ability)",
+    "ID": "Infested",
+    "Class": "Collarless",
+    "Description": "50% chance to spawn a flea familiar when you end your turn.",
+    "UpgradeDescription": "Spawn 2-3 fleas at the start of each battle.<br>50% chance to spawn a flea familiar when you end your turn.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Infinite Rebirth",
+    "ID": "InfiniteRebirth",
+    "Class": "Necromancer",
+    "Description": "At the end of each round, if there is a body on the map and you're downed, you respawn on that tile with 1 HP and +10 temporary Speed. If that body was a party member, you spawn with full HP instead.",
+    "UpgradeDescription": "At the end of each round, if there is a body on the map and you're downed, you respawn on that tile with 25% HP and +10 temporary Speed. If that body was a party member, you spawn with full HP instead.",
+    "Tags": "",
+    "StatusEffects": "Speed Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Ingenuity",
+    "ID": "Ingenuity",
+    "Class": "Tinkerer",
+    "Description": "Pickups give you +1 Tech in addition to their other effects.",
+    "UpgradeDescription": "Pickups give you +1 Tech in addition to their other effects.<br>10 extra pickups spawn at the start of each battle.",
+    "Tags": "Pickups",
+    "StatusEffects": "Tech",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Iron Skin Technique",
+    "ID": "IronSkin",
+    "Class": "Monk",
+    "Description": "Gain +2 {{icon|Shield|nolabel=y}} when you land a critical hit. +10% critical chance.",
+    "UpgradeDescription": "Gain +3 {{icon|Shield|nolabel=y}} when you land a critical hit. +25% critical chance.",
+    "Tags": "",
+    "StatusEffects": "Shield, Crit Chance Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "IT'S ALIVE!",
+    "ID": "ItsAlive",
+    "Class": "Tinkerer",
+    "Description": "Hitting a body with electric damage revives it with 1 HP. The revived corpse is charmed and takes an extra turn, then dies.",
+    "UpgradeDescription": "Hitting a body with electric damage revives it with 1 HP, {{Stat|SPD|+8|nolabel=y}}, and +2 Damage. The revived corpse is charmed and takes an extra turn, then dies.",
+    "Tags": "",
+    "StatusEffects": "Charmed, Doomed (Safe)",
+    "UpgradeStatusEffects": "Charmed, Doomed (Safe), Damage Up, Speed Up"
+  },
+  {
+    "Name": "Item Proxy",
+    "ID": "ItemProxy",
+    "Class": "Tinkerer",
+    "Description": "You need one fewer piece of equipment to get [[Sets|set bonuses]].",
+    "UpgradeDescription": "You need two fewer pieces of equipment to get [[Sets|set bonuses]].",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Jagged Edges",
+    "ID": "JaggedEdges",
+    "Class": "Monk",
+    "Description": "{{icon|Shield|nolabel=y|#=+2}}<br>When you lose {{icon|Shield|nolabel=y}}, gain +1 Thorns.",
+    "UpgradeDescription": "{{icon|Shield|nolabel=y|#=+4}}<br>When you lose {{icon|Shield|nolabel=y}}, gain that many Thorns.",
+    "Tags": "",
+    "StatusEffects": "Thorns, Shield",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Jester's Soul",
+    "ID": "JestersSoul}}",
+    "Class": "Collarless",
+    "Description": "Abilities from any class are offered when you level up.<br>You can reroll your level up options twice.",
+    "UpgradeDescription": "{{Stat|str|+2|nolabel=y}},{{Stat|dex|+2|nolabel=y}},{{Stat|con|+2|nolabel=y}},{{Stat|int|+2|nolabel=y}},{{Stat|cha|+2|nolabel=y}},{{Stat|spd|+2|nolabel=y}},{{Stat|lck|+2|nolabel=y}}<br>Abilities from any class are offered when you level up.<br>You can reroll your level up options twice.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Jet Fists",
+    "ID": "JetFists",
+    "Class": "Monk",
+    "Description": "Your melee attacks and abilities blow wind through the tiles they hit.",
+    "UpgradeDescription": "Your melee attacks and abilities blow wind through the tiles they hit in a large cone.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Last Grasp",
+    "ID": "LastGasp}}",
+    "Class": "Necromancer",
+    "Description": "When you're downed, deal 6 damage to each enemy and heal 6 HP to all allies.<br>Bonus ability: [[Seppuku]]",
+    "UpgradeDescription": "When you're downed, deal 10 damage to each enemy and heal 10 HP to all allies.<br>Bonus ability: [[Seppuku]]",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Late Bloomer",
+    "ID": "LateBloomer",
+    "Class": "Collarless",
+    "Description": "On your 5th turn, you gain All Stats Up 3.",
+    "UpgradeDescription": "On your 3rd turn, you gain All Stats Up 3.",
+    "Tags": "",
+    "StatusEffects": "Late Bloomer=5",
+    "UpgradeStatusEffects": "Late Bloomer=3"
+  },
+  {
+    "Name": "Latent Energy",
+    "ID": "LatentEnergy",
+    "Class": "Mage",
+    "Description": "When an ally spends mana, Gain +2 {{St|Magic Damage Up|Magic Damage|noicon=y}} until the next time you use magic.",
+    "UpgradeDescription": "When an ally spends mana, Gain +2 {{St|Magic Damage Up|Magic Damage|noicon=y}} until the next time you use magic, and gain +2 mana.",
+    "Tags": "",
+    "StatusEffects": "Magic Damage Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Leader",
+    "ID": "Leader",
+    "Class": "Collarless",
+    "Description": "Adjacent allies have +1 Damage and +1 Range.",
+    "UpgradeDescription": "All allies have +1 Damage and +1 Range.",
+    "Tags": "",
+    "StatusEffects": "Damage Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Learn From Me",
+    "ID": "LearnFromMe}}",
+    "Class": "Mage",
+    "Description": "When you cast a spell, all allied cats gain that spell in their bonus slot.",
+    "UpgradeDescription": "When you cast a spell, all allied cats gain the upgraded version of that spell in their bonus slot.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Leech Mother",
+    "ID": "Leechmother}}",
+    "Class": "Necromancer",
+    "Description": "Your basic attack spawns a leech familiar.",
+    "UpgradeDescription": "Your basic attack spawns a beefy leech familiar.",
+    "Tags": "Summon, Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Light Up the Stage",
+    "ID": "LightUpTheStage",
+    "Class": "Mage",
+    "Description": "At the end of your turn, emit 2 {{st|Sparkle|Sparkles|noicon=y}} for each turn you've taken.",
+    "UpgradeDescription": "At the end of your turn, emit 4 {{st|Sparkle|Sparkles|noicon=y}}  for each turn you've taken and gain +1 {{St|Kinetic Spikes|noicon=y}}.",
+    "Tags": "",
+    "StatusEffects": "Sparkle",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Lightning Aspect",
+    "ID": "LightningArmor",
+    "Class": "Mage",
+    "Description": "Electric immunity.<br>When you deal Electric Damage, gain +1 {{St|Charge|noicon=y}}.",
+    "UpgradeDescription": "Electric immunity.<br>When you deal Electric Damage, gain +1 {{St|Charge|noicon=y}} for each point of damage dealt.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "Charge",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Lightning Paws",
+    "ID": "LightningPaws",
+    "Class": "Mage",
+    "Description": "Your basic attack deals +2 Electric Damage and has a 15% chance to {{St|Stun|noicon=y}}.",
+    "UpgradeDescription": "Your basic attack deals +4 Electric Damage and has a 40% chance to {{St|Stun|noicon=y}}.",
+    "Tags": "Basic Attack Effect",
+    "StatusEffects": "Stun",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Lightning Rod",
+    "ID": "LightningRod",
+    "Class": "Tinkerer",
+    "Description": "You have Electric immunity and are conductive.<br>Electric damage you deal is increased by 1. Gain 1 Tech when you are hit with electric damage.",
+    "UpgradeDescription": "You have Electric immunity and are conductive.<br>Electric damage you deal is increased by 2. Gain 1 Tech and become Energized when you are hit with electric damage.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "Tech, Metal",
+    "UpgradeStatusEffects": "Tech, Metal, Energized"
+  },
+  {
+    "Name": "Like a Fish",
+    "ID": "LikeAFish",
+    "Class": "Druid",
+    "Description": "Water tiles don't slow you down.<br>Gain +1 Holy Shield at the end of the turn if you're wet and have no Holy Shield.<br>Familiars you spawn also have this passive.",
+    "UpgradeDescription": "Water tiles don't slow you down.<br>Gain +1 Holy Shield at the end of the turn if you're wet and have no Holy Shield.  Gain +1 Health Regeneration.<br>Familiars you spawn also have this passive.",
+    "Tags": "",
+    "StatusEffects": "Holy Shield",
+    "UpgradeStatusEffects": "Holy Shield, Health Regen"
+  },
+  {
+    "Name": "Living Battery",
+    "ID": "LivingBattery}}",
+    "Class": "Tinkerer",
+    "Description": "When an adjacent ally spends mana, gain that much mana.",
+    "UpgradeDescription": "When an adjacent ally spends mana, gain that much mana. You have no mana cap.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Long Arms",
+    "ID": "LongArms}}",
+    "Class": "Monk",
+    "Description": "+1 Range and +1 Reach.",
+    "UpgradeDescription": "{{stat|str|+2|nolabel=y}},{{stat|dex|+2|nolabel=y}}<br>+1 Range and +1 Reach.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Long Cast",
+    "ID": "LongCast",
+    "Class": "Mage",
+    "Description": "Tile-targeted spells gain +5 Range.",
+    "UpgradeDescription": "+2 Magic Damage. Tile-targeted spells gain +10 Range.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Long Stride",
+    "ID": "LongStrider",
+    "Class": "Thief",
+    "Description": "+1 movement range",
+    "UpgradeDescription": "+2 movement range.<br>10% dodge chance.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Longshot",
+    "ID": "LongShot}}",
+    "Class": "Collarless",
+    "Description": "+1 Range.",
+    "UpgradeDescription": "+2 Range.<br>Your ranged attacks have +25% critical hit chance.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Loose Meat",
+    "ID": "LooseMeat",
+    "Class": "Butcher",
+    "Description": "When you take damage, spawn a food pickup.",
+    "UpgradeDescription": "When you take damage or move, spawn a food pickup.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Loot Hoarder",
+    "ID": "LootHoarder}}",
+    "Class": "Thief",
+    "Description": "Automatically collect all pickups at the end of the battle if you're not downed.",
+    "UpgradeDescription": "Automatically destroy all enemy bodies and collect all pickups at the end of the battle if you're not downed.",
+    "Tags": "Pickups",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Lord of the Flies",
+    "ID": "LordOfTheFlies",
+    "Class": "Butcher",
+    "Description": "All flies are Charmed and get +1 Damage.<br>Whenever you inflict Rot, you inflict +1 Rot.",
+    "UpgradeDescription": "All flies are Charmed and get +4 Damage.<br>Whenever you inflict Rot, you inflict +1 Rot.",
+    "Tags": "",
+    "StatusEffects": "Charmed, Damage Up, Rot",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Love Song",
+    "ID": "SoothingSong",
+    "Class": "Druid",
+    "Description": "Your basic action has +2 area, and heals 1 additional HP.",
+    "UpgradeDescription": "Your basic action has +2 area, and heals 2 additional HP. The Damage your basic action grants lasts until the end of the battle.",
+    "Tags": "Basic Attack Effect",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Luck Drain",
+    "ID": "LuckDrain",
+    "Class": "Collarless",
+    "Description": "Gain {{Stat|LCK|+1|nolabel=y}} whenever a unit is downed.",
+    "UpgradeDescription": "Gain {{Stat|LCK|+1|nolabel=y}} whenever a unit is downed.<br>Gain an extra {{Stat|LCK|+2|nolabel=y}} whenever YOU down a unit.",
+    "Tags": "",
+    "StatusEffects": "Luck Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Luck Swing",
+    "ID": "LuckSwing",
+    "Class": "Hunter",
+    "Description": "+50% critical hit chance but +25% chance to miss.",
+    "UpgradeDescription": "{{Stat|LCK|+3|nolabel=y}}<br>+50% critical hit chance but +25% chance to miss.",
+    "Tags": "",
+    "StatusEffects": "Crit Chance Up=50%, Miss Chance=25%",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Lucky",
+    "ID": "Lucky}}",
+    "Class": "Collarless",
+    "Description": "{{stat|lck|+4|nolabel=y}}",
+    "UpgradeDescription": "{{stat|lck|+7|nolabel=y}}",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Mad Visage",
+    "ID": "MadVisage",
+    "Class": "Psychic",
+    "Description": "All injuries you get are Disfigured.<br>While at full mana, your basic action inflicts Madness.<br>While you have 0 or less {{icon|cha|nolabel=y}} you can attack an additional time each turn.",
+    "UpgradeDescription": "All injuries you get are Disfigured.<br>Units that contact or attack you get Madness.<br>While at full mana, your basic attack inflicts Madness.<br>While at 0 {{icon|cha|nolabel=y}} you can attack 2 additional times each turn.",
+    "Tags": "",
+    "StatusEffects": "Madness",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Maestro",
+    "ID": "Maestro",
+    "Class": "Druid",
+    "Description": "Your musical spells cost 50% less mana.",
+    "UpgradeDescription": "Your musical spells cost 50% less mana.<br>When you use a musical spell, heal 1 HP and gain +1 to a random stat.",
+    "Tags": "Discount",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Random Stat Up"
+  },
+  {
+    "Name": "Mage's Soul",
+    "ID": "MagesSoul}}",
+    "Class": "Collarless",
+    "Description": "{{Stat|int|+2|nolabel=y}},{{Stat|cha|+2|nolabel=y}},{{Stat|con|-1|nolabel=y}},{{Stat|str|-1|nolabel=y}}<br>Mage abilities are offered when you level up.",
+    "UpgradeDescription": "{{Stat|int|+4|nolabel=y}},{{Stat|cha|+4|nolabel=y}},{{Stat|con|-2|nolabel=y}},{{Stat|str|-2|nolabel=y}}<br>Mage abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Magic Guru",
+    "ID": "MagicGuru",
+    "Class": "Mage",
+    "Description": "Your allies have +1 Mana Regeneration. When an ally spends 7+ mana to cast a spell, they gain {{St|All Stats Up|noicon=y}}.",
+    "UpgradeDescription": "Your allies have +1 Mana Regeneration. When an ally spends 7+ mana to cast a spell, they gain {{St|All Stats Up|noicon=y}}. When you spend mana, each ally gains +1 mana.",
+    "Tags": "",
+    "StatusEffects": "All Stats Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Mange",
+    "ID": "Mange",
+    "Class": "Collarless",
+    "Description": "Inflict Poison 1 on units that contact you.",
+    "UpgradeDescription": "Inflict 1 Poison, Bleed, Bruise, Weakness, and Leech on units that contact you.",
+    "Tags": "",
+    "StatusEffects": "Poison",
+    "UpgradeStatusEffects": "Poison, Bleed, Bruise, Weakness, Leeches"
+  },
+  {
+    "Name": "Mania",
+    "ID": "Mania}}",
+    "Class": "Collarless",
+    "Description": "10% chance to restore all your mana at the start of your turn.",
+    "UpgradeDescription": "25% chance to restore all your mana at the start of your turn.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Masochist",
+    "ID": "Masochist",
+    "Class": "Butcher",
+    "Description": "When you take damage, gain {{Stat|STR|+1|nolabel=y}}, {{Stat|CON|nolabel=y}}, or {{Stat|SPD|nolabel=y}} at random.",
+    "UpgradeDescription": "When you take damage, you get {{Stat|STR|+1|nolabel=y}}, {{Stat|CON|nolabel=y}}, and {{Stat|SPD|nolabel=y}}.",
+    "Tags": "",
+    "StatusEffects": "Strength Up, Constitution Up, Speed Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Math?",
+    "ID": "HighAsYouCanCount}}",
+    "Class": "Fighter",
+    "Description": "Your spells cost 3 mana to cast, but each can be cast only once per turn.",
+    "UpgradeDescription": "Your spells cost 0 mana to cast, but each can be cast only once per turn.",
+    "Tags": "Cost Discount",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Mega Minions",
+    "ID": "MegaMinions",
+    "Class": "Druid",
+    "Description": "Every 3rd familiar you spawn is upgraded into a Champion.",
+    "UpgradeDescription": "The 1st and every 3rd familiar you spawn are upgraded into a Champion.<br>{{flav|(The first familiar you spawn is likely your Crow.)}}",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Mental Storm",
+    "ID": "MentalStorm",
+    "Class": "Psychic",
+    "Description": "Gain +1 {{St|Charge|noicon=y}} when you cast a spell.",
+    "UpgradeDescription": "Gain +2 {{St|Charge|noicon=y}} when you cast a spell.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "Charge",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Merciless",
+    "ID": "Recoil",
+    "Class": "Fighter",
+    "Description": "When you deal 10 or more damage in a single hit, gain +2 {{icon|Shield|nolabel=y}} and refresh your movement action.<br>{{flav|(This doesn't trigger during your movement action.)}}",
+    "UpgradeDescription": "When you deal 10 or more damage in a single hit, gain +2 {{icon|Shield|nolabel=y}}, {{St|All Stats Up|noicon=y}}, and refresh your movement action.<br>{{flav|(This doesn't trigger during your movement action.)}}",
+    "Tags": "Mobility",
+    "StatusEffects": "Shield",
+    "UpgradeStatusEffects": "Shield, All Stats Up"
+  },
+  {
+    "Name": "Metal Detector",
+    "ID": "MetalDetector}}",
+    "Class": "Collarless",
+    "Description": "5% chance to spawn a coin when you move over a tile.",
+    "UpgradeDescription": "10% chance to spawn a coin when you move over a tile.",
+    "Tags": "Pickups",
+    "StatusEffects": "| UpgradeStatusEffects =",
+    "UpgradeStatusEffects": "| UnlockMethod ="
+  },
+  {
+    "Name": "Might of the Meek",
+    "ID": "PressurePoints",
+    "Class": "Collarless",
+    "Description": "Damage you deal that's 2 or less is always critical.",
+    "UpgradeDescription": "Damage you deal that's 3 or less is always critical. +50% Crit Damage.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Mind Breaker",
+    "ID": "MindBreaker",
+    "Class": "Monk",
+    "Description": "Your basic attack inflicts [[Magic Weakness]] 1.",
+    "UpgradeDescription": "Your basic attack inflicts [[Magic Weakness]] 2.",
+    "Tags": "Basic Attack Effect",
+    "StatusEffects": "Magic Weakness",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Mind Tempest",
+    "ID": "MindTempest",
+    "Class": "Psychic",
+    "Description": "After every sixth spell you cast, gain {{St|All Stats Up|noicon=y}} and +1 Magic Damage.",
+    "UpgradeDescription": "After every sixth spell you cast, gain {{St|All Stats Up|noicon=y}}, +1 Magic Damage, and reduce the cost of your spells by 1 mana.",
+    "Tags": "",
+    "StatusEffects": "All Stats Up, Magic Damage Up",
+    "UpgradeStatusEffects": "All Stats Up, Magic Damage Up, Insight"
+  },
+  {
+    "Name": "Mini-Me",
+    "ID": "MiniMe",
+    "Class": "Collarless",
+    "Description": "Gain a half-sized copy of yourself that has 50% of your stats. The copy is AI controlled.",
+    "UpgradeDescription": "Gain a half-sized copy of yourself that has 50% of your stats and quarter-sized copy that has 25% of your stats. The copies are AI controlled.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Mixup",
+    "ID": "Mixup",
+    "Class": "Monk",
+    "Description": "When you switch stances, your next basic attack this turn is critical.",
+    "UpgradeDescription": "When you switch stances, your next basic attack this turn is critical.<br>Critical hits you land inflict {{St|Confusion|noicon=y}} 1.",
+    "Tags": "",
+    "StatusEffects": "| UpgradeStatusEffects = Confusion",
+    "UpgradeStatusEffects": "Confusion"
+  },
+  {
+    "Name": "Monk's Soul",
+    "ID": "MonksSoul}}",
+    "Class": "Collarless",
+    "Description": "{{Stat|int|+2|nolabel=y}},{{Stat|cha|+2|nolabel=y}},{{Stat|str|-1|nolabel=y}},{{Stat|dex|-1|nolabel=y}}<br>Monk abilities are offered when you level up.",
+    "UpgradeDescription": "{{Stat|int|+4|nolabel=y}},{{Stat|cha|+4|nolabel=y}},{{Stat|str|-2|nolabel=y}},{{Stat|dex|-2|nolabel=y}}<br>Monk abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Monkey Style",
+    "ID": "MonkeyStyle}}",
+    "Class": "Monk",
+    "Description": "15% chance to block damage and counter-attack.",
+    "UpgradeDescription": "33% chance to block damage and counter-attack.",
+    "Tags": "Evasion",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Morale Boost",
+    "ID": "MoraleBoost",
+    "Class": "Cleric",
+    "Description": "Allies gain All Stats Up whenever you kill something.",
+    "UpgradeDescription": "Allies gain All Stats Up whenever you kill something.<br>When you kill something, refresh your basic attack.",
+    "Tags": "",
+    "StatusEffects": "All Stats Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "More!",
+    "ID": "SwiftKiller}}",
+    "Class": "Thief",
+    "Description": "When you kill a unit, refresh your movement action.",
+    "UpgradeDescription": "When you kill a unit, refresh your movement and basic attack.",
+    "Tags": "Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Most Valuable Cat",
+    "ID": "MostValuableCat",
+    "Class": "Fighter",
+    "Description": "When you or an ally downs another unit, they become the Alpha.<br>If you're the Alpha, take an extra turn at the end of each round.",
+    "UpgradeDescription": "You start the battle as the Alpha.<br>Whenever you or an ally downs another unit, they become the Alpha.<br>If you're the Alpha, take an extra turn at the end of each round.",
+    "Tags": "Extra Turn",
+    "StatusEffects": "The Alpha,",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Mountain Form",
+    "ID": "MountainForm",
+    "Class": "Tank",
+    "Description": "Knockback immunity.<br>Tiles you walk over become dirt and may spawn rocks.",
+    "UpgradeDescription": "{{St|Trample|noicon=y}}. Knockback and Fire immunity.<br>Tiles you walk over become dirt and may spawn rocks.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Trample"
+  },
+  {
+    "Name": "Mr. Mega",
+    "ID": "MrMega",
+    "Class": "Tinkerer",
+    "Description": "Your explosions are larger and deal +3 damage.<br>+3 Blast Resistance.",
+    "UpgradeDescription": "Your explosions are larger and deal +6 damage.<br>You have explosion immunity.",
+    "Tags": "",
+    "StatusEffects": "Blast Resistance",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "My Leg!",
+    "ID": "MyLeg",
+    "Class": "Tank",
+    "Description": "All injuries you get are Broken Legs.<br>If you have four broken legs, gain +4 [[Thorns (Status)|Thorns]], [[Trample]], and adjacent allies have Toss as a bonus ability.",
+    "UpgradeDescription": "All injuries you get are Broken Legs.<br>If you have four broken legs, gain +4 [[Thorns (Status)|Thorns]], +4 [[Brace (Status)|Brace]], [[Trample]], and adjacent allies have Toss as a bonus ability.",
+    "Tags": "Mobility",
+    "StatusEffects": "Thorns, Trample",
+    "UpgradeStatusEffects": "Thorns, Trample, Brace"
+  },
+  {
+    "Name": "Nanobots",
+    "ID": "Nanobots}}",
+    "Class": "Tinkerer",
+    "Description": "Gain +2 Diminishing Health Regeneration every time you take damage from an attack or spell.",
+    "UpgradeDescription": "Gain +2 Diminishing Health Regeneration every time you take damage from an attack or spell and +1 Diminishing Health Regeneration each time you take damage from any other source.",
+    "Tags": "",
+    "StatusEffects": "Health Regen (Diminishing)",
+    "UpgradeStatusEffects": "Health Regen (Diminishing)"
+  },
+  {
+    "Name": "Napalm",
+    "ID": "Napalm",
+    "Class": "Tinkerer",
+    "Description": "Your explosions inflict Burn 3 and light tiles on fire.<br>+2 Blast Resistance.",
+    "UpgradeDescription": "Your explosions inflict Burn 6 and light tiles on fire.<br>+3 Blast Resistance.",
+    "Tags": "",
+    "StatusEffects": "Burn, Blast Resistance",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Natural Healer",
+    "ID": "NaturalHealer}}",
+    "Class": "Cleric",
+    "Description": "Your heals heal for 2 extra.",
+    "UpgradeDescription": "Your heals heal for 4 extra.<br>Start each battle at full HP.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Natural Healing",
+    "ID": "NaturalHealing",
+    "Class": "Collarless",
+    "Description": "You have +1 Health Regeneration.",
+    "UpgradeDescription": "You have +2 Health Regeneration.<br>Adjacent allies gain +1 Health Regeneration.",
+    "Tags": "",
+    "StatusEffects": "Health Regen=1",
+    "UpgradeStatusEffects": "Health Regen=2"
+  },
+  {
+    "Name": "Nature's Guidance",
+    "ID": "NaturesGuidance",
+    "Class": "Druid",
+    "Description": "Allied familiars are immune to damage from tiles, knockback, thorns, and trample.",
+    "UpgradeDescription": "Allied familiars are immune to damage from tiles, knockback, thorns, and trample.<br>Familiars you spawn gain +1 {{St|Holy Shield|noicon=y}}.",
+    "Tags": "Evasion",
+    "StatusEffects": "| UpgradeStatusEffects = Holy Shield",
+    "UpgradeStatusEffects": "Holy Shield"
+  },
+  {
+    "Name": "Necromancer's Soul",
+    "ID": "NecromancersSoul}}",
+    "Class": "Collarless",
+    "Description": "{{stat|CON|+2|nolabel=y}}, {{stat|CHA|+1|nolabel=y}}, {{stat|STR|-2|nolabel=y}}<br>Necromancer abilities are offered when you level up.",
+    "UpgradeDescription": "{{stat|CON|+4|nolabel=y}}, {{stat|CHA|+2|nolabel=y}}, {{stat|STR|-4|nolabel=y}}<br>Necromancer abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Never Full",
+    "ID": "NeverFull",
+    "Class": "Butcher",
+    "Description": "You can heal over your max HP.<br>Excess HP is lost between battles.",
+    "UpgradeDescription": "You can heal over your max HP.<br>Excess HP is lost between battles.<br>Gain {{Stat|STR|+1|nolabel=y}} for every 5 HP you have over max HP.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Numbing Leeches",
+    "ID": "NumbingLeeches",
+    "Class": "Necromancer",
+    "Description": "Your basic attack deals 0 damage but its status and hit effects are tripled.",
+    "UpgradeDescription": "Your basic attack deals 0 damage, but its status and hit effects are tripled.<br>Your basic attack inflicts Mana Leech.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Mana Leeches=1"
+  },
+  {
+    "Name": "Offload Pain",
+    "ID": "OffloadPain",
+    "Class": "Necromancer",
+    "Description": "When you heal, deal 1 damage to each enemy.",
+    "UpgradeDescription": "When you heal, deal 2 damage to each enemy and you gain +1 {{St|Thorns|noicon=y}}.",
+    "Tags": "",
+    "StatusEffects": "| UpgradeStatusEffects = Thorns",
+    "UpgradeStatusEffects": "Thorns"
+  },
+  {
+    "Name": "Omniscience",
+    "ID": "Omniscience",
+    "Class": "Psychic",
+    "Description": "You can see EVERYTHING. Line of sight restrictions are ignored.",
+    "UpgradeDescription": "{{stat|int|+4|nolabel=y}}<br>You can see EVERYTHING. Line of sight restrictions are ignored.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "One",
+    "ID": "One",
+    "Class": "Mage",
+    "Description": "When you end your turn, if you cast exactly 1 spell, double cast your next spell.",
+    "UpgradeDescription": "When you end your turn, if you cast exactly 1 spell, double cast your next 2 spells.",
+    "Tags": "",
+    "StatusEffects": "Double Cast",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "One With Nothing",
+    "ID": "OneWithNothing",
+    "Class": "Necromancer",
+    "Description": "If you end your turn with 0 mana, your Mana Regeneration is doubled.",
+    "UpgradeDescription": "If you end your turn with 0 mana, your Mana Regeneration is doubled.<br>Bonus ability: Slit Wrists",
+    "Tags": "Mana Gain",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Overconfident",
+    "ID": "OverConfident}}",
+    "Class": "Collarless",
+    "Description": "While at full HP, reduce the cost of your spells by 2, but take double damage. This can't reduce mana costs to less than 1.",
+    "UpgradeDescription": "While at full HP, reduce the cost of your spells by 2, but take double damage.  This can't reduce mana costs to less than 1. When you cast a spell, heal 1 HP.",
+    "Tags": "Cost Discount",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Overflow",
+    "ID": "Overflow",
+    "Class": "Psychic",
+    "Description": "While at full mana, gain +2 {{St|Brace|noicon=y}} and {{St|Flying|noicon=y}} Movement. Your mana is uncapped.",
+    "UpgradeDescription": "While at full mana, gain +2 {{St|Brace|noicon=y}} and Teleportation. Your mana is uncapped.",
+    "Tags": "Mobility",
+    "StatusEffects": "Brace,  Flying",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Overload",
+    "ID": "Overload",
+    "Class": "Mage",
+    "Description": "When you cast a spell, deal 3 random elemental damage to adjacent tiles.",
+    "UpgradeDescription": "When you cast a spell, deal 6 tri-elemental damage to adjacent tiles.",
+    "Tags": "",
+    "StatusEffects": "Burn, Freeze, Stun",
+    "UpgradeStatusEffects": "Burn, Stun"
+  },
+  {
+    "Name": "OVERPOWERED!!!",
+    "ID": "Overpowered",
+    "Class": "Fighter",
+    "Description": "Excess damage you deal to units makes them explode, dealing the excess damage to units around it, except for you.",
+    "UpgradeDescription": "Excess damage you deal to units makes them explode, dealing the excess damage to units within 2 tiles of it, except for you.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Parasitic",
+    "ID": "Parasitic}}",
+    "Class": "Necromancer",
+    "Description": "When you gain health, spawn a leech familiar.",
+    "UpgradeDescription": "When you gain health, spawn a leech familiar. 50% of the time, spawn a beefy leech instead.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Patellar Reflex",
+    "ID": "ReflexPunch",
+    "Class": "Fighter",
+    "Description": "When a unit damages you, counter-attack dealing 1 damage and inflicting {{St|Bruise|noicon=y}}.",
+    "UpgradeDescription": "When a unit damages you, counter-attack with your basic attack and inflict {{St|Bruise|noicon=y}}.",
+    "Tags": "Basic Attack Effect",
+    "StatusEffects": "Bruise",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Pathfinder",
+    "ID": "Pathfinder",
+    "Class": "Druid",
+    "Description": "Grass tiles are free to move through for you and familiars you spawn. Plant grass as you walk.",
+    "UpgradeDescription": "Grass tiles are free to move through for you and familiars you spawn. Gain +1 HP when moving through grass tiles. Plant grass as you walk.",
+    "Tags": "Terrain, Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Patience",
+    "ID": "Patience",
+    "Class": "Collarless",
+    "Description": "If you end your turn without taking any actions, gain an extra turn at the end of the round. You don't regenerate mana on your main turn if you pass it.",
+    "UpgradeDescription": "If you end your turn without taking any actions, gain an extra turn at the end of the round.",
+    "Tags": "Extra Turn",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Paw Missile",
+    "ID": "PawMissile}}",
+    "Class": "Mage",
+    "Description": "Your basic attack is Magic Missile.<br>(its damage scales with {{stat|int|nolabel=y}}).",
+    "UpgradeDescription": "Your basic attack is Magic Missile.<br>(its damage scales with {{stat|int|nolabel=y}}).<br>Emit 4 {{st|Sparkle|Sparkles|noicon=y}} when you use your basic attack.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Sparkle"
+  },
+  {
+    "Name": "Penetrate",
+    "ID": "Penetrate}}",
+    "Class": "Thief",
+    "Description": "Your basic attack passes through units and ignores shield. +1 Range.",
+    "UpgradeDescription": "Your basic attack passes through units and ignores shield. +10 Range.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Perfect Technique",
+    "ID": "PerfectTechnique",
+    "Class": "Monk",
+    "Description": "While in ranged stance, You have +1 Range and +2 Magic Damage. While in melee stance, you have +1 {{St|Brace|noicon=y}}.",
+    "UpgradeDescription": "While in ranged stance, You have +1 Range, +2 {{St|Kinetic Spikes|noicon=y}}, and +2 Magic Damage. While in melee stance, you have +2 {{St|Brace|noicon=y}} and +2 {{St|Health Regen|Health Regeneration|noicon=y}}.",
+    "Tags": "",
+    "StatusEffects": "Brace",
+    "UpgradeStatusEffects": "Kinetic Spikes, Brace, Health Regen"
+  },
+  {
+    "Name": "Pet Rocks",
+    "ID": "PetRocks}}",
+    "Class": "Tank",
+    "Description": "Rocks you spawn are alive!!<br>...and have +3 HP. Spawn a rock at the start of the battle.",
+    "UpgradeDescription": "Rocks you spawn are alive, and hot!!<br>...and have +7 HP. Spawn a boulder at the start of the battle.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Pinpoint",
+    "ID": "Pinpoint",
+    "Class": "Thief",
+    "Description": "Your critical hits inflict [[Marked (Status)|Marked]].",
+    "UpgradeDescription": "Your critical hits inflict [[Marked (Status)|Marked]].<br>Your critical hits deal 100% more damage.",
+    "Tags": "",
+    "StatusEffects": "Marked",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Plow",
+    "ID": "Plow}}",
+    "Class": "Tank",
+    "Description": "When you knock back a unit, leave a rock where that unit was.",
+    "UpgradeDescription": "When you knock back a unit, leave a rock where that unit was.<br>All damage you deal has +1 Knockback.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Poison Ivy",
+    "ID": "PoisonIvy",
+    "Class": "Druid",
+    "Description": "You and familiar you spawn are Poisonous.",
+    "UpgradeDescription": "{{stat|con|+2|nolabel=y}}<br>You and familiar you spawn have Poisonous 2.",
+    "Tags": "",
+    "StatusEffects": "Poisonous",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Poison Tips",
+    "ID": "PoisonTips",
+    "Class": "Thief",
+    "Description": "Your basic attack inflicts [[Poison]] 1.",
+    "UpgradeDescription": "Your basic attack inflicts [[Poison]] 1.<br>[[Poison]] you inflict is doubled.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Poison",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Power Up (Psychic)",
+    "ID": "PowerUp",
+    "Class": "Psychic",
+    "Description": "When you gain excess mana, gain +1 Magic Damage and +1 {{stat|int|nolabel=y}}.",
+    "UpgradeDescription": "When you gain excess mana, gain +1 Magic Damage, +1 {{stat|int|nolabel=y}}, and +1 {{icon|Holy Shield|nolabel=y}}.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "Magic Damage Up, Intelligence Up",
+    "UpgradeStatusEffects": "Magic Damage Up, Intelligence Up, Holy Shield"
+  },
+  {
+    "Name": "Priority Target",
+    "ID": "PriorityTarget",
+    "Class": "Tank",
+    "Description": "{{stat|con|+1|nolabel=y}}<br>Enemies will attack you instead of your allies if they can.",
+    "UpgradeDescription": "{{stat|con|+2|nolabel=y}}<br>+2 Thorns, +2 Brace, and +2 Health Regeneration. Enemies will attack you instead of your allies if they can.",
+    "Tags": "",
+    "StatusEffects": "| UpgradeStatusEffects = Thorns, Brace, Health Regen",
+    "UpgradeStatusEffects": "Thorns, Brace, Health Regen"
+  },
+  {
+    "Name": "Protect the Weak",
+    "ID": "ProtectTheWeak",
+    "Class": "Cleric",
+    "Description": "Allies with 5 or fewer HP gain +50% dodge chance.",
+    "UpgradeDescription": "Allies with 10 or fewer HP gain +50% dodge chance.",
+    "Tags": "Evasion",
+    "StatusEffects": "Dodge Chance",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Protection (Collarless)",
+    "ID": "Protection",
+    "Class": "Collarless",
+    "Description": "+1 {{icon|Holy Shield|nolabel=y}}",
+    "UpgradeDescription": "+3 {{icon|Holy Shield|nolabel=y}}",
+    "Tags": "",
+    "StatusEffects": "Holy Shield",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Protective",
+    "ID": "ProtectiveAura",
+    "Class": "Tank",
+    "Description": "Your allies have [[Brace (Status)|Brace]] 1.",
+    "UpgradeDescription": "Your allies have [[Brace (Status)|Brace]] 2.",
+    "Tags": "",
+    "StatusEffects": "Brace",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Psionic Repel",
+    "ID": "PsionicRepel",
+    "Class": "Psychic",
+    "Description": "Units that attack or contact you get knocked back 10 tiles.",
+    "UpgradeDescription": "Units that attack or contact you get knocked back 10 tiles and are Immobilized.",
+    "Tags": "",
+    "StatusEffects": "| UpgradeStatusEffects = Immobile",
+    "UpgradeStatusEffects": "Immobile"
+  },
+  {
+    "Name": "Psy Smack",
+    "ID": "PsySmack",
+    "Class": "Psychic",
+    "Description": "Knockback damage you and your allies deal is doubled.",
+    "UpgradeDescription": "Knockback damage and distance you and your allies deal is doubled and has Chain Knockback.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Psychic's Soul",
+    "ID": "PsychicsSoul}}",
+    "Class": "Collarless",
+    "Description": "{{Stat|int|+1|nolabel=y}},{{Stat|cha|+1|nolabel=y}},{{Stat|spd|+1|nolabel=y}},{{Stat|con|-1|nolabel=y}}<br>Psychic abilities are offered when you level up.",
+    "UpgradeDescription": "{{Stat|int|+2|nolabel=y}},{{Stat|cha|+2|nolabel=y}},{{Stat|spd|+2|nolabel=y}},{{Stat|con|-2|nolabel=y}}<br>Psychic abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Pulp",
+    "ID": "Pulp",
+    "Class": "Collarless",
+    "Description": "When you kill a unit or destroy a corpse, it becomes meat.",
+    "UpgradeDescription": "+4 Damage.<br>When you kill a unit or destroy a corpse, it becomes meat.",
+    "Tags": "Pickups",
+    "StatusEffects": "| UpgradeStatusEffects = Damage Up",
+    "UpgradeStatusEffects": "Damage Up"
+  },
+  {
+    "Name": "Punch Face",
+    "ID": "PunchFace}}",
+    "Class": "Fighter",
+    "Description": "Your basic attacks are critical if they hit the front of a unit.",
+    "UpgradeDescription": "Your physical attacks are critical if they hit the front of a unit.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Purifier",
+    "ID": "Purifier",
+    "Class": "Cleric",
+    "Description": "Your basic attack removes debuffs from allies.",
+    "UpgradeDescription": "Your basic attack removes debuffs from allies and gives them {{St|All Stats Up|noicon=y}}.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "| UpgradeStatusEffects = All Stats Up",
+    "UpgradeStatusEffects": "All Stats Up"
+  },
+  {
+    "Name": "Putrefy",
+    "ID": "Putrefy",
+    "Class": "Butcher",
+    "Description": "Your basic attack inflicts Rot 1.",
+    "UpgradeDescription": "Your basic attack inflicts permanent Rot.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Rot",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Quiver",
+    "ID": "Quiver",
+    "Class": "Hunter",
+    "Description": "Save unused basic attacks for future turns.",
+    "UpgradeDescription": "Save unused basic attacks for future turns.<br>If you haven't attacked this battle, the number you save is doubled.",
+    "Tags": "Basic Attack Effect",
+    "StatusEffects": "Bonus Attack",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Ranged Medic",
+    "ID": "RangedMedic",
+    "Class": "Cleric",
+    "Description": "{{stat|dex|+2|nolabel=y}}<br>Your basic attack is a ranged lobbed attack that heals allies and damages enemies.",
+    "UpgradeDescription": "{{stat|dex|+4|nolabel=y}}<br>+2 Range. Your basic attack is a ranged lobbed attack that heals allies and damages enemies.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Rankle",
+    "ID": "PainGain",
+    "Class": "Butcher",
+    "Description": "When you take damage, gain +2 Temp Damage.",
+    "UpgradeDescription": "When you take damage, gain +1 Damage and +1 Temp Damage.<br>",
+    "Tags": "",
+    "StatusEffects": "Damage Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Rap God",
+    "ID": "RapGod",
+    "Class": "Druid",
+    "Description": "Your basic action also gives temporary {{Stat|SPD|+4|nolabel=y}}.",
+    "UpgradeDescription": "Your basic action also gives temporary {{Stat|SPD|+4|nolabel=y}}, Enemies gain {{St|Confusion|noicon=y}} 2 instead.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Speed Up",
+    "UpgradeStatusEffects": "Speed Up, Confusion"
+  },
+  {
+    "Name": "Rapid Flow",
+    "ID": "RapidFlow",
+    "Class": "Monk",
+    "Description": "When you switch stances, do a spin attack that hits all adjacent units.",
+    "UpgradeDescription": "When you switch stances, do a double spin attack that hits all adjacent units.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Rat Style",
+    "ID": "RatStyle",
+    "Class": "Fighter",
+    "Description": "{{stat|spd|+2|nolabel=y}}<br>+10% dodge chance.",
+    "UpgradeDescription": "{{stat|spd|+4|nolabel=y}}<br>+30% dodge chance.",
+    "Tags": "Evasion",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Razor Claws",
+    "ID": "RazorClaws",
+    "Class": "Thief",
+    "Description": "Your basic attack inflicts Bleed 1.",
+    "UpgradeDescription": "All of your damaging abilities inflict Bleed 1.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Bleed",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Reactive Armor",
+    "ID": "ReactiveArmor",
+    "Class": "Tinkerer",
+    "Description": "When you take damage, craft a Tinkerer weapon or armor piece and equip it in an empty slot.",
+    "UpgradeDescription": "When you take damage, craft a Tinkerer weapon or armor piece and equip it in an empty slot and gain +1 {{icon|Shield|nolabel=y}}.",
+    "Tags": "",
+    "StatusEffects": "Temporary Item",
+    "UpgradeStatusEffects": "Temporary Item, Shield"
+  },
+  {
+    "Name": "Reality Shatter",
+    "ID": "RealityShatter",
+    "Class": "Psychic",
+    "Description": "Gravity element abilities spawn Floating Glass.",
+    "UpgradeDescription": "Gravity element abilities spawn Floating Glass and inflict {{St|Bleed|noicon=y}} 1.",
+    "Tags": "Terrain",
+    "StatusEffects": "| UpgradeStatusEffects = Bleed",
+    "UpgradeStatusEffects": "Bleed"
+  },
+  {
+    "Name": "Relentless Dead",
+    "ID": "RelentlessDead}}",
+    "Class": "Necromancer",
+    "Description": "At the end of each round, spawn a [[Zombie Kitten|zombie kitten]] familiar onto a random tile.",
+    "UpgradeDescription": "At the end of each round, spawn 2 [[Zombie Kitten|zombie kitten]] familiars onto random tiles.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Repressed Memories",
+    "ID": "RepressedMemories",
+    "Class": "Psychic",
+    "Description": "When you spend mana, cast a random Psychic spell that costs less than the mana spent.",
+    "UpgradeDescription": "When you spend mana, cast a random spell from any class that costs less than the mana spent.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Resonance",
+    "ID": "Resonance",
+    "Class": "Mage",
+    "Description": "When you cast a spell gain +1 Magic Damage for the rest of the turn.",
+    "UpgradeDescription": "When you cast a spell gain +1 Magic Damage and +1 Damage for the rest of the turn.",
+    "Tags": "",
+    "StatusEffects": "Magic Damage Up",
+    "UpgradeStatusEffects": "Magic Damage Up, Damage Up"
+  },
+  {
+    "Name": "Robot Arms",
+    "ID": "RobotArms",
+    "Class": "Tinkerer",
+    "Description": "You can use your weapon an additional time each turn.",
+    "UpgradeDescription": "You can use your weapon and trinket an additional time each turn.<br>Whenever you equip a new item during battle it gains +1 use.",
+    "Tags": "Weapon Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Rock Aspect",
+    "ID": "RockAspect",
+    "Class": "Tank",
+    "Description": "{{icon|Shield|#=+4|nolabel=y}}<br>Units that attack or contact you have a 10% chance to get Petrified.",
+    "UpgradeDescription": "{{icon|Shield|#=+8|nolabel=y}}<br>Units that attack or contact you have a 20% chance to get Petrified.",
+    "Tags": "",
+    "StatusEffects": "Shield, Petrify",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Rockin'",
+    "ID": "Rockin}}",
+    "Class": "Collarless",
+    "Description": "Spawn 4 small rocks at the start of each battle.",
+    "UpgradeDescription": "Spawn 4 small rocks and 4 boulders at the start of each battle.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Rubber Arrows",
+    "ID": "RubberArrows}}",
+    "Class": "Hunter",
+    "Description": "Your projectiles bounce to another enemy within 3 tiles.",
+    "UpgradeDescription": "Your projectiles bounce to another enemy within 4 tiles, twice!",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Running Jab",
+    "ID": "RunningJab}}",
+    "Class": "Monk",
+    "Description": "When you end your movement, automatically use your basic attack if an enemy is in range.",
+    "UpgradeDescription": "When you end your movement, automatically use your basic attack if an enemy is in range. You can move an extra time each turn.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Sacrificial Lamb",
+    "ID": "SacrificialLamb",
+    "Class": "Necromancer",
+    "Description": "When you're downed, allies gain {{St|All Stats Up|noicon=y}} and take an extra turn.",
+    "UpgradeDescription": "When you're downed, allies gain {{St|All Stats Up|noicon=y}} and take an extra turn.<br>You can't get injuries.",
+    "Tags": "Extra Turn",
+    "StatusEffects": "All Stats Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Safe Switching",
+    "ID": "SafeSwitching",
+    "Class": "Monk",
+    "Description": "When you switch stances, gain {{Icon|Shield|#=+2|nolabel=y}}.",
+    "UpgradeDescription": "When you switch stances, gain {{Icon|Shield|#=+3|nolabel=y}} and cleanse one stack of a random debuff.",
+    "Tags": "",
+    "StatusEffects": "Shield",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Santa Sangre",
+    "ID": "SantaSangre",
+    "Class": "Collarless",
+    "Description": "When you're downed, allies heal 12 HP. Excess healing is converted to Shield.",
+    "UpgradeDescription": "When you're downed, allies heal 20 HP. Excess healing is converted to Shield.",
+    "Tags": "",
+    "StatusEffects": "Shield",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Scabs",
+    "ID": "Scabs",
+    "Class": "Tank",
+    "Description": "Gain +2 Shield when you take damage from an ability.",
+    "UpgradeDescription": "Gain +2 Shield when you take damage from any source.",
+    "Tags": "",
+    "StatusEffects": "Shield=+2",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Scars",
+    "ID": "Scars",
+    "Class": "Fighter",
+    "Description": "+1 Brace.",
+    "UpgradeDescription": "+3 Brace.",
+    "Tags": "",
+    "StatusEffects": "Brace=1",
+    "UpgradeStatusEffects": "Brace=3"
+  },
+  {
+    "Name": "Scavenger",
+    "ID": "Scavenger",
+    "Class": "Collarless",
+    "Description": "If your trinket slot is empty, equip a small consumable food item at the start of each battle.",
+    "UpgradeDescription": "If your trinket slot is empty, equip a big consumable food item at the start of each battle.",
+    "Tags": "",
+    "StatusEffects": "Temporary Item",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Schadenfreude",
+    "ID": "Schadenfreude",
+    "Class": "Butcher",
+    "Description": "Your {{stat|str|nolabel=y}} and {{stat|con|nolabel=y}} are increased by 2 for each disorder your party has.",
+    "UpgradeDescription": "All of your stats are increased by 2 for each disorder your party has.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Scrapper",
+    "ID": "Scrapper}}",
+    "Class": "Tinkerer",
+    "Description": "Find an extra consumable item at the end of each battle.<br>When you use up a consumable or trinket, equip a new consumable from your inventory if you have any.",
+    "UpgradeDescription": "Find an extra item at the end of each battle.<br>When you use up a consumable or trinket, equip a new consumable from your inventory if you have any.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Self-Assured",
+    "ID": "SelfAssured",
+    "Class": "Collarless",
+    "Description": "Gain a random stat up whenever you down a unit.",
+    "UpgradeDescription": "Gain {{St|All Stats Up|noicon=y}} whenever you down a unit.",
+    "Tags": "",
+    "StatusEffects": "Random Stat Up",
+    "UpgradeStatusEffects": "All Stats Up"
+  },
+  {
+    "Name": "Serial Killer",
+    "ID": "SerialKiller",
+    "Class": "Collarless",
+    "Description": "After you kill 3 units, gain {{Stat|SPD|+6|nolabel=y}} and backstabs have 100% crit chance.",
+    "UpgradeDescription": "After you kill 3 units, gain {{Stat|SPD|+6|nolabel=y}}, backstabs have 100% crit chance, and gain an extra basic attack each turn.",
+    "Tags": "",
+    "StatusEffects": "Speed Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Servus Mortem",
+    "ID": "DeathIncarnate}}",
+    "Class": "Necromancer",
+    "Description": "Destroy a random non-boss enemy at the start of each battle.",
+    "UpgradeDescription": "Destroy a random enemy at the start of each battle. If this hits a boss, deal 50 damage instead.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Shake Down",
+    "ID": "ShakeDown",
+    "Class": "Thief",
+    "Description": "Your critical hits spawn a coin and a random pickup.",
+    "UpgradeDescription": "+25% critical hit chance. Your critical hits spawn a coin and two random pickups.",
+    "Tags": "Pickups",
+    "StatusEffects": "| UpgradeStatusEffects = Crit Chance Up",
+    "UpgradeStatusEffects": "Crit Chance Up"
+  },
+  {
+    "Name": "Shank (Passive)",
+    "ID": "Shank",
+    "Class": "Thief",
+    "Description": "When behind and adjacent to an enemy, your basic attack is a melee attack that hits twice.",
+    "UpgradeDescription": "When behind and adjacent to an enemy, your basic attack is a melee attack that hits thrice!",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Sharing is Caring",
+    "ID": "SharingIsCaring",
+    "Class": "Cleric",
+    "Description": "{{stat|spd|+2|nolabel=y}}<br>When you pick up a non-coin pickup, allies gain the same effects.",
+    "UpgradeDescription": "{{stat|spd|+4|nolabel=y}}<br>When you pick up a non-coin pickup, allies gain the same effects.<br>Start each battle with pickups nearby.",
+    "Tags": "Pickups",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Shiv",
+    "ID": "Shiv",
+    "Class": "Thief",
+    "Description": "Your basic attack has +2 damage, +25% critical chance, and inflicts [[Bleed]] 1 when attacking a unit in melee range.",
+    "UpgradeDescription": "Your basic attack has +2 damage, +50% critical chance, and inflicts [[Bleed]] 2 when attacking a unit in melee range.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Bleed",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Shoulder Check",
+    "ID": "ShoulderCheck}}",
+    "Class": "Fighter",
+    "Description": "If you're facing a unit after you move, automatically attack it at 33% damage.",
+    "UpgradeDescription": "If you're facing a unit after you move, automatically attack the unit.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Shoving Match",
+    "ID": "ShovingMatch",
+    "Class": "Tank",
+    "Description": "When you knock a unit into an ally, or knock an ally into an enemy, that ally uses their basic attack on the other unit.<br>Your basic attack has +1 Knockback.",
+    "UpgradeDescription": "When you knock a unit into an ally, or knock an ally into an enemy, that ally uses their basic attack on the other unit.<br>Your basic attack has +2 Knockback. You deal no damage to allies.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Shrapnel",
+    "ID": "Shrapnel_Tinkerer",
+    "Class": "Tinkerer",
+    "Description": "When you break an item, gain +1 Thorns.",
+    "UpgradeDescription": "When you break an item, gain +2 Thorns and +3 {{icon|Shield|nolabel=y}}.",
+    "Tags": "",
+    "StatusEffects": "Thorns",
+    "UpgradeStatusEffects": "Thorns, Shield"
+  },
+  {
+    "Name": "Skill Share",
+    "ID": "SkillShare}}",
+    "Class": "Collarless",
+    "Description": "Your other passive ability is shared with the other cats in your party at the start of each battle.",
+    "UpgradeDescription": "Your other passive ability is shared with the other cats in your party at the start of each battle. When breeding, your children will always inherit your other passive.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Skullcrack",
+    "ID": "SkullSmash",
+    "Class": "Fighter",
+    "Description": "Your basic attack inflicts {{St|Bruise|noicon=y}}.",
+    "UpgradeDescription": "Your basic attack inflicts {{St|Bruise|noicon=y}} 2.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Bruise",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Slack Off",
+    "ID": "SlackOff",
+    "Class": "Tank",
+    "Description": "If you end your turn with unused movement actions, gain 8 HP.",
+    "UpgradeDescription": "If you end your turn with unused movement actions, gain {{Stat|CON|+2|nolabel=y}}, 8 HP and 5 mana.",
+    "Tags": "",
+    "StatusEffects": "| UpgradeStatusEffects = Constitution Up",
+    "UpgradeStatusEffects": "Constitution Up"
+  },
+  {
+    "Name": "Sleep Darts",
+    "ID": "SleepDarts",
+    "Class": "Hunter",
+    "Description": "At the start of each battle, you and all allies that don't have weapons gains a temporary [[Sleep Dart]].",
+    "UpgradeDescription": "At the start of each battle, you and all allies that don't have weapons gains a temporary [[Sleep Dart]] with 2 uses.",
+    "Tags": "",
+    "StatusEffects": "Temporary Item",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Slow and Steady",
+    "ID": "SlowAndSteady",
+    "Class": "Tank",
+    "Description": "Gain {{Stat|SPD|-2|nolabel=y}} and +1 Range at the end of each turn. If your {{Stat|SPD|nolabel=y}} is 0, you can attack an extra time each turn.",
+    "UpgradeDescription": "Gain {{Stat|SPD|-2|nolabel=y}}, +1 Range, {{Stat|STR|+1|nolabel=y}}, and {{Stat|INT|+1|nolabel=y}} at the end of each turn. If your {{Stat|SPD|nolabel=y}} is 0, you can attack an extra time each turn.",
+    "Tags": "Basic Attack Effect",
+    "StatusEffects": "Speed Down, Range Up",
+    "UpgradeStatusEffects": "Speed Down, Range Up, Strength Up, Intelligence Up"
+  },
+  {
+    "Name": "Slugger",
+    "ID": "Slugger",
+    "Class": "Collarless",
+    "Description": "+1 Damage.",
+    "UpgradeDescription": "+3 Damage.",
+    "Tags": "",
+    "StatusEffects": "Damage Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Smash!",
+    "ID": "Smash}}",
+    "Class": "Fighter",
+    "Description": "Your weapons deals triple damage, but they always break when you use them.<br>Three Sticks are added to your inventory.",
+    "UpgradeDescription": "Your weapons deals triple damage, but they have a 50% chance to break when you use them.<br>Three more Sticks are added to your inventory.",
+    "Tags": "Weapon Effect",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Sneak Attack",
+    "ID": "SneakAttack",
+    "Class": "Druid",
+    "Description": "Your spells that spawn familiars cost -3 mana.<br>Familiars spawned by your spells gain +2 Damage and +2 Movement, but die after their first turn.",
+    "UpgradeDescription": "Your spells that spawn familiars cost -3 mana.<br>Familiars spawned by your spells gain +4 Damage and +4 Movement, but die after their first turn.",
+    "Tags": "",
+    "StatusEffects": "Damage Up=2, Movement Up=2, Doomed=1",
+    "UpgradeStatusEffects": "Damage Up=4, Movement Up=4, Doomed=1"
+  },
+  {
+    "Name": "Sniper",
+    "ID": "Sniper",
+    "Class": "Hunter",
+    "Description": "Critical hits deal +100% more damage and have a 25% chance to inflict {{St|Stun|noicon=y}}.",
+    "UpgradeDescription": "Critical hits deal +200% more damage and have a 33% chance to inflict {{St|Stun|noicon=y}}.",
+    "Tags": "",
+    "StatusEffects": "Stun",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Soul Bond",
+    "ID": "SoulBound",
+    "Class": "Necromancer",
+    "Description": "Your basic attack inflicts [[Soul Link (Status)|Soul Link]].",
+    "UpgradeDescription": "Your basic attack inflicts [[Soul Link (Status)|Soul Link]]. Inflict Soul Link on a random enemy at the start of the battle.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Soul Link",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Soul Shatter",
+    "ID": "SoulShatter}}",
+    "Class": "Psychic",
+    "Description": "When you kill a unit, deal 1 damage to all enemies.",
+    "UpgradeDescription": "When you kill a unit, deal 2 damage to all enemies.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Spin to Win",
+    "ID": "WideSwing}}",
+    "Class": "Butcher",
+    "Description": "Your basic attack is a 3x3 tile spin attack with Cleave.",
+    "UpgradeDescription": "Your basic attack is a 3x3 tile double spin attack with Cleave.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Splash Damage",
+    "ID": "Shrapnel",
+    "Class": "Mage",
+    "Description": "Your basic attack deals 2 Magic splash damage.",
+    "UpgradeDescription": "+2 Range. Your basic attack deals 2 Magic splash damage in a wide area.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Split Shot",
+    "ID": "SplitShot}}",
+    "Class": "Hunter",
+    "Description": "Your basic attack has +1 area but deals 50% less damage.",
+    "UpgradeDescription": "Your basic attack has +2 area but deals 50% less damage.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Spotters",
+    "ID": "Spotters",
+    "Class": "Hunter",
+    "Description": "Your basic attack can target tiles adjacent to allies.",
+    "UpgradeDescription": "Your basic attack and spells can target tiles adjacent to allies.",
+    "Tags": "Basic Attack Effect",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Spread Sorrow",
+    "ID": "SpreadSorrow",
+    "Class": "Necromancer",
+    "Description": "When you inflict a debuff to an enemy, inflict that same debuff on another random enemy.",
+    "UpgradeDescription": "When you inflict a debuff to an enemy, inflict that same debuff on 2 other random enemies.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Spread the Pain",
+    "ID": "SpreadThePain}}",
+    "Class": "Monk",
+    "Description": "Deal 2 extra damage the first time you damage each unit each turn.",
+    "UpgradeDescription": "Deal 2 extra damage with 100% crit chance the first time you damage each unit each turn.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Stealthed",
+    "ID": "Shadow",
+    "Class": "Thief",
+    "Description": "Start each battle with [[Stealth]].",
+    "UpgradeDescription": "Start each battle with [[Stealth]]. Gain Stealth when you get a kill.",
+    "Tags": "Evasion",
+    "StatusEffects": "Stealth=1",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Stoic",
+    "ID": "Stoic",
+    "Class": "Tank",
+    "Description": "If you end your turn with unused movement actions, gain +2 Bonus Moves.",
+    "UpgradeDescription": "If you end your turn with unused movement actions, gain +2 Bonus Moves, +2 {{icon|Shield|nolabel=y}} and +1 {{St|Brace|noicon=y}}.",
+    "Tags": "Mobility",
+    "StatusEffects": "Bonus Move",
+    "UpgradeStatusEffects": "Bonus Move, Shield, Brace"
+  },
+  {
+    "Name": "Stompy!",
+    "ID": "Stompy",
+    "Class": "Butcher",
+    "Description": "You have Trample.<br>Trample damage you deal has Cleave.",
+    "UpgradeDescription": "You have Trample and +2 Bonus Moves.<br>Trample damage you deal has Cleave.",
+    "Tags": "",
+    "StatusEffects": "Trample=3, Cleave",
+    "UpgradeStatusEffects": "Trample=3, Cleave, Bonus Move=2"
+  },
+  {
+    "Name": "Strength in Numbers",
+    "ID": "StrengthInNumbers",
+    "Class": "Collarless",
+    "Description": "Your familiars have +1 Damage for each other familiar you have.",
+    "UpgradeDescription": "You and your familiars have +1 Damage for each other familiar you have.",
+    "Tags": "",
+    "StatusEffects": "Damage Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Study",
+    "ID": "Study",
+    "Class": "Collarless",
+    "Description": "Gain {{Stat|INT|+1|nolabel=y}} whenever you hit a new type of unit with an attack or ability.",
+    "UpgradeDescription": "Gain {{Stat|INT|+1|nolabel=y}} whenever you hit a new type of unit with an attack or ability. All enemies of that type become {{St|Marked|noicon=y}}.",
+    "Tags": "",
+    "StatusEffects": "Intelligence Up",
+    "UpgradeStatusEffects": "Intelligence Up, Marked"
+  },
+  {
+    "Name": "Suicide Squad",
+    "ID": "SuicideSquad",
+    "Class": "Druid",
+    "Description": "Your controllable familiars gain [[Self-destruct|Self Destruct]] as their bonus ability.",
+    "UpgradeDescription": "Your controllable familiars gain [[Self-destruct|Self Destruct+]] as their bonus ability.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Super Crow!",
+    "ID": "SuperCrow",
+    "Class": "Druid",
+    "Description": "Your crow has its abilities upgraded.",
+    "UpgradeDescription": "Your crow has its abilities upgraded… Twice!",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Super Friends",
+    "ID": "SpecialFriends",
+    "Class": "Druid",
+    "Description": "Familiars spawned by spells gain All Stats Up 2, but that spell gets disabled until the spawned familiars die.",
+    "UpgradeDescription": "Familiars spawned by spells gain All Stats Up 2, but that spell gets disabled until the spawned familiars die.<br>Your spawning spells cost 50% less mana.",
+    "Tags": "",
+    "StatusEffects": "All Stats Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Super Luck",
+    "ID": "SuperLuck}}",
+    "Class": "Jester",
+    "Description": "+21 {{stat|lck|nolabel=y}}",
+    "UpgradeDescription": "+77 {{stat|lck|nolabel=y}}",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Supersize Me!",
+    "ID": "MainCourse}}",
+    "Class": "Butcher",
+    "Description": "Food and scrap pickups you spawn are bigger.",
+    "UpgradeDescription": "Food and scrap pickups you spawn are max size.",
+    "Tags": "Pickups",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Superstition",
+    "ID": "Superstition",
+    "Class": "Necromancer",
+    "Description": "Your basic attack inflicts {{Stat|LCK|-1|nolabel=y}}. <br>When a unit damages you, inflict {{Stat|LCK|-1|nolabel=y}} on it.",
+    "UpgradeDescription": "Your basic attack inflicts {{Stat|LCK|-1|nolabel=y}} and has a 15% chance to inflict {{St|Fear|noicon=y}}.<br>When a unit damages you, inflict {{Stat|LCK|-1|nolabel=y}} and a 15% to {{St|Fear|noicon=y}} on it.",
+    "Tags": "",
+    "StatusEffects": "Luck Down=-1",
+    "UpgradeStatusEffects": "Luck Down=-1, Fear=-1"
+  },
+  {
+    "Name": "Survivalist",
+    "ID": "Survivalist}}",
+    "Class": "Hunter",
+    "Description": "6 healing consumables and a full water bottle are added to your inventory.<br>You can use consumables on allies.<br>Store +2 food at the end of each battle.",
+    "UpgradeDescription": "4 large healing consumables are added to your inventory.<br>You can use consumables on allies.<br>Store +20 food at the end of each battle.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Sweetspot",
+    "ID": "SweetSpot}}",
+    "Class": "Thief",
+    "Description": "+1 Range. Your basic attack deals more damage the farther away you are from the target.",
+    "UpgradeDescription": "+6 Range. Your basic attack deals more damage the farther away you are from the target.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Swift Looter",
+    "ID": "Looter",
+    "Class": "Thief",
+    "Description": "When you collect a coin pickup, refresh your movement action.<br>1-2 extra coins spawn in each battle.",
+    "UpgradeDescription": "When you collect a coin pickup, refresh your movement action and gain {{Stat|DEX|+1|nolabel=y}} and {{Stat|SPD|+1|nolabel=y}}.<br>2-3 extra coins spawn in each battle.",
+    "Tags": "Pickups, Mobility",
+    "StatusEffects": "| UpgradeStatusEffects = Dexterity Up, Speed Up",
+    "UpgradeStatusEffects": "Dexterity Up, Speed Up"
+  },
+  {
+    "Name": "Synthesize (Mage)",
+    "ID": "Micronaps",
+    "Class": "Mage",
+    "Description": "Gain {{Stat|INT|+1|nolabel=y}} at the start of each turn.",
+    "UpgradeDescription": "Gain {{Stat|INT|+1|nolabel=y}} at the start of each turn.<br>Your spells cost 25% less mana.",
+    "Tags": "Mana Gain",
+    "StatusEffects": "Intelligence Up = 1",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Tainted Mother",
+    "ID": "TaintedMother",
+    "Class": "Hunter",
+    "Description": "Your familiars and units you charm gain {{Stat|SPD|+4|nolabel=y}} and inflict {{St|Poison|noicon=y}} and {{St|Bleed|noicon=y}}.",
+    "UpgradeDescription": "Your familiars and units you charm gain {{Stat|SPD|+4|nolabel=y}} and inflict {{St|Poison|noicon=y}} and {{St|Bleed|noicon=y}}.<br>Start each battle with 4 fly familiars.",
+    "Tags": "",
+    "StatusEffects": "Poison, Bleed",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Take Aim",
+    "ID": "TakeAim}}",
+    "Class": "Hunter",
+    "Description": "Gain +1 range and damage at the start of each turn. You lose this when you move.",
+    "UpgradeDescription": "Gain +2 range and damage at the start of each turn. You lose this when you move.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Talk to Animals",
+    "ID": "TalkToAnimals",
+    "Class": "Hunter",
+    "Description": "Your basic attack inflicts {{St|Charmed|Charm|noicon=y}} 5 the first time you use it each battle.",
+    "UpgradeDescription": "Your basic attack inflicts {{St|Charmed|Charm|noicon=y}} 5 the first time you use it each battle.<br>Your basic attack has a 25% chance to inflict {{St|Charmed|Charm}} 1.",
+    "Tags": "Basic Attack Effect",
+    "StatusEffects": "Charmed",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Tank's Soul",
+    "ID": "TanksSoul}}",
+    "Class": "Collarless",
+    "Description": "{{Stat|con|+4|nolabel=y}},{{Stat|dex|-1|nolabel=y}},{{Stat|int|-1|nolabel=y}}<br>Tank abilities are offered when you level up.",
+    "UpgradeDescription": "{{Stat|con|+8|nolabel=y}} {{Stat|dex|-2|nolabel=y}},{{Stat|int|-2|nolabel=y}}<br>Tank abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Teamwork",
+    "ID": "Teamwork",
+    "Class": "Druid",
+    "Description": "When one of your familiars kills something, all allies get +1 Damage.",
+    "UpgradeDescription": "When one of your familiars kills something, all allies get +1 Damage and heal 5 health.",
+    "Tags": "",
+    "StatusEffects": "Damage Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Tenderize",
+    "ID": "Tenderize",
+    "Class": "Monk",
+    "Description": "Your basic melee attacks inflict {{St|Bruise|noicon=y}} 1.",
+    "UpgradeDescription": "Your basic melee attacks inflict {{St|Bruise|noicon=y}} 1 and have a 15% chance to inflict {{St|Stun|noicon=y}} 1.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Bruise",
+    "UpgradeStatusEffects": "Bruise, Confusion=1, Stun=15%"
+  },
+  {
+    "Name": "Testy",
+    "ID": "Testy",
+    "Class": "Butcher",
+    "Description": "When you take damage, gain +1 movement range until the end of your turn.",
+    "UpgradeDescription": "When you take damage, gain +1 movement range.",
+    "Tags": "Mobility",
+    "StatusEffects": "Movement Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Thick Skull",
+    "ID": "ThickSkull",
+    "Class": "Fighter",
+    "Description": "All injuries you get are Concussions.<br>You get +3 {{icon|Shield|nolabel=y|+3}} for each concussion you have. This caps at 30 {{icon|Shield|nolabel=y}}.",
+    "UpgradeDescription": "All injuries you get are Concussions.<br>You get +3 {{icon|Shield|nolabel=y}} and {{icon|STR|#=+1|nolabel=y}} for each concussion you have. This caps at 30 {{icon|Shield|nolabel=y}} and 10 {{icon|str|nolabel=y}}.",
+    "Tags": "",
+    "StatusEffects": "Shield",
+    "UpgradeStatusEffects": "Shield, Strength Up"
+  },
+  {
+    "Name": "Thief's Soul",
+    "ID": "ThiefsSoul}}",
+    "Class": "Collarless",
+    "Description": "{{Stat|spd|+4|nolabel=y}},{{Stat|lck|+1|nolabel=y}},{{Stat|str|-1|nolabel=y}},{{Stat|con|-1|nolabel=y}}<br>Thief abilities are offered when you level up.",
+    "UpgradeDescription": "{{Stat|spd|+8|nolabel=y}},{{Stat|lck|+2|nolabel=y}},{{Stat|str|-2|nolabel=y}},{{Stat|con|-2|nolabel=y}}<br>Thief abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Thorn Arrows",
+    "ID": "ThornArrows}}",
+    "Class": "Hunter",
+    "Description": "Your basic attack spawns brambles.",
+    "UpgradeDescription": "Your basic attack spawns brambles in an area.",
+    "Tags": "Terrain, Basic Attack Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Thorns (Ability)",
+    "ID": "Thorns",
+    "Class": "Tank",
+    "Description": "{{st|Thorns|noicon=y}} 2.",
+    "UpgradeDescription": "{{st|Thorns|noicon=y}} 4.<br>Gain +1 Thorns when you take damage.",
+    "Tags": "",
+    "StatusEffects": "Thorns",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Thou Shalt Not Covet",
+    "ID": "ThouShaltNotCovet",
+    "Class": "Cleric",
+    "Description": "When an enemy takes damage from an ability, it drops a random pickup.",
+    "UpgradeDescription": "When an enemy takes damage from an ability, it drops 2 random pickups.",
+    "Tags": "Pickups",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Thou Shalt Not Kill",
+    "ID": "ThouShaltNotKill",
+    "Class": "Cleric",
+    "Description": "When an enemy downs another unit, they take 10 holy damage.",
+    "UpgradeDescription": "When an enemy downs another unit, they take 10 holy damage and become Stunned.",
+    "Tags": "",
+    "StatusEffects": "| UpgradeStatusEffects = Stun",
+    "UpgradeStatusEffects": "Stun"
+  },
+  {
+    "Name": "Thou Shalt Obey",
+    "ID": "ThouShaltObey",
+    "Class": "Cleric",
+    "Description": "At the end of each round, inflict Charmed on a random adjacent enemy.",
+    "UpgradeDescription": "At the end of each round, inflict Charmed on the closest enemy.",
+    "Tags": "",
+    "StatusEffects": "Charmed",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Three",
+    "ID": "EnergyStorm",
+    "Class": "Mage",
+    "Description": "Every 3rd spell you cast in a turn is cast twice.",
+    "UpgradeDescription": "The first spell and every 3rd spell you cast is cast twice.",
+    "Tags": "",
+    "StatusEffects": "Double Cast (This Turn)=1",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Thrill of the Hunt",
+    "ID": "ThrillOfTheHunt",
+    "Class": "Hunter",
+    "Description": "At the end of each battle, if you killed at least 3 enemies, gain {{Stat|DEX|+1|nolabel=y}} permanently and find a random consumable item.",
+    "UpgradeDescription": "At the end of each battle, if you killed at least 3 enemies, gain {{Stat|DEX|+1|nolabel=y}} permanently and find a random consumable item. +1 Range and Health Regen for every {{Stat|DEX|5|nolabel=y}} you have.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Thunder Thighs",
+    "ID": "ThunderThighs",
+    "Class": "Tank",
+    "Description": "Trample.",
+    "UpgradeDescription": "{{stat|con|+1|nolabel=y}}<br>Trample 9.",
+    "Tags": "",
+    "StatusEffects": "Trample=3",
+    "UpgradeStatusEffects": "Trample=9"
+  },
+  {
+    "Name": "Tinkerer's Soul",
+    "ID": "TinkerersSoul}}",
+    "Class": "Collarless",
+    "Description": "{{Stat|int|+4|nolabel=y}},{{Stat|cha|-1|nolabel=y}},{{Stat|lck|-1|nolabel=y}}<br>Tinkerer abilities are offered when you level up.",
+    "UpgradeDescription": "{{Stat|int|+8|nolabel=y}},{{Stat|cha|-2|nolabel=y}},{{Stat|lck|-2|nolabel=y}}<br>Tinkerer abilities are offered when you level up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Toad Style",
+    "ID": "ToadStyle}}",
+    "Class": "Tank",
+    "Description": "{{stat|spd|+4|nolabel=y}}<br>Your movement action is a jump. Landing on a unit deals damage and displaces it.",
+    "UpgradeDescription": "{{stat|spd|+8|nolabel=y}}<br>Your movement action is a jump. Landing on a unit deals damage and displaces it.",
+    "Tags": "Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Top Off",
+    "ID": "TopOff",
+    "Class": "Cleric",
+    "Description": "When you heal another unit over their max HP, you both gain +1 {{icon|Shield|nolabel=y}}.",
+    "UpgradeDescription": "When you heal another unit over their max HP, you both gain +2 {{icon|Shield|nolabel=y}}.",
+    "Tags": "",
+    "StatusEffects": "Shield",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Torpor",
+    "ID": "Torpor",
+    "Class": "Necromancer",
+    "Description": "While you're downed, your basic attack is [[Haunt]]. Your body gains +6 corpse HP.",
+    "UpgradeDescription": "While you're downed, your basic attack is [[Haunt]] and your spells are [[Spook]]. Your body gains +6 corpse HP.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Tower Defense",
+    "ID": "TowerDefense",
+    "Class": "Hunter",
+    "Description": "When an enemy comes within range, shoot them for 1 damage.",
+    "UpgradeDescription": "When an enemy comes within range, use your basic attack on them.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Toxic-Blooded",
+    "ID": "ToxicBlooded",
+    "Class": "Collarless",
+    "Description": "Poison you inflict is increased by 1.",
+    "UpgradeDescription": "Poison you inflict is increased by 2.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Traps (Ability)",
+    "ID": "Traps",
+    "Class": "Hunter",
+    "Description": "Your basic attack spawns a bear trap if you shoot an empty tile.<br>Whenever one of your traps triggers, gain {{Stat|DEX|+2|nolabel=y}}.",
+    "UpgradeDescription": "Your basic attack spawns a bear trap if you shoot an empty tile.<br>Whenever one of your traps triggers, gain {{Stat|DEX|+2|nolabel=y}} and +1 {{St|Bonus Attack|noicon=y}}.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Dexterity Up",
+    "UpgradeStatusEffects": "Dexterity Up, Bonus Attack"
+  },
+  {
+    "Name": "Tricky Traps",
+    "ID": "TrickyTraps}}",
+    "Class": "Hunter",
+    "Description": "Damage and effects from your traps are doubled.",
+    "UpgradeDescription": "Damage and effects from your traps are doubled.<br>Allies don't trigger your traps.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "True Sight",
+    "ID": "TrueSight}}",
+    "Class": "Psychic",
+    "Description": "You and your allies can't miss enemies within your line of sight.",
+    "UpgradeDescription": "You and your allies can't miss enemies within your line of sight. Allied physical attacks gain +50% critical hit chance against those enemies.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Turnabout",
+    "ID": "Turnabout",
+    "Class": "Monk",
+    "Description": "Your basic melee attacks inflict {{St|Confusion|noicon=y}} 1 and make units face away from you.",
+    "UpgradeDescription": "Your basic melee attacks inflict {{St|Confusion|noicon=y}} 1, make units face away from you, and have a 20% chance to inflict {{St|Stun|noicon=y}} 1.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Confusion",
+    "UpgradeStatusEffects": "Confusion, Stun"
+  },
+  {
+    "Name": "Turtle Style",
+    "ID": "TurtleStyle",
+    "Class": "Fighter",
+    "Description": "+4 {{icon|Shield|nolabel=y}}, {{stat|con|+2|nolabel=y}}, {{stat|speed|-1|nolabel=y}}",
+    "UpgradeDescription": "+4 {{icon|Shield|nolabel=y}}, {{stat|con|+2|nolabel=y}}, {{stat|speed|-1|nolabel=y}}<br>+2 {{St|Brace|noicon=y}}",
+    "Tags": "",
+    "StatusEffects": "Shield",
+    "UpgradeStatusEffects": "Shield, Brace"
+  },
+  {
+    "Name": "Twiddle",
+    "ID": "Twiddle",
+    "Class": "Psychic",
+    "Description": "Your basic attack deals 0 damage, but you can use it 2 additional times each turn.",
+    "UpgradeDescription": "Start each battle with +5 Bonus Attacks. Your basic attack deals 0 damage, but you can use it 2 additional times each turn.",
+    "Tags": "",
+    "StatusEffects": "| UpgradeStatusEffects = Bonus Attack",
+    "UpgradeStatusEffects": "Bonus Attack"
+  },
+  {
+    "Name": "Two",
+    "ID": "Two",
+    "Class": "Mage",
+    "Description": "When you end your turn, if you cast exactly 2 spells, gain +1 Bonus Attack.<br>When you end your turn, if you have exactly 2 mana, gain +1 Bonus Attack.",
+    "UpgradeDescription": "When you end your turn, if you cast exactly 2 spells, gain +1 Bonus Attack and Movement.<br>When you end your turn, if you have exactly 2 mana, gain +1 Bonus Attack and Movement.",
+    "Tags": "Basic Attack Effect",
+    "StatusEffects": "Bonus Attack",
+    "UpgradeStatusEffects": "Bonus Attack, Bonus Move"
+  },
+  {
+    "Name": "Unburdened Motion",
+    "ID": "UnburdenedMotion",
+    "Class": "Monk",
+    "Description": "{{Stat|SPD|+1|nolabel=y}} and +10% dodge chance for each empty armor slot. If all of your armor slots are empty, you can use your movement action an extra time.",
+    "UpgradeDescription": "{{Stat|SPD|+2|nolabel=y}} and +15% dodge chance for each empty armor slot. If all of your armor slots are empty, you gain {{St|Flying|flying|noicon=y}} and can use your movement action an extra time.",
+    "Tags": "Evasion, Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Unburdened Strikes",
+    "ID": "UnburdenedStrikes",
+    "Class": "Monk",
+    "Description": "+10% {{st|Crit Chance Up|critical hit chance|noicon=y}} and +25% critical hit damage for each empty armor slot. If all of your armor slots are empty, counter-attack whenever you get hit.",
+    "UpgradeDescription": "+10% {{st|Crit Chance Up|critical hit chance|noicon=y}} and +25% critical hit damage for each empty armor slot. If all of your armor slots are empty your critical hits inflict {{St|Bruise|noicon=y}}, and counter-attack whenever you get hit.",
+    "Tags": "",
+    "StatusEffects": "Crit Chance Up",
+    "UpgradeStatusEffects": "Crit Chance Up, Bruise"
+  },
+  {
+    "Name": "Unburdened Thoughts",
+    "ID": "UnburdenedThoughts",
+    "Class": "Monk",
+    "Description": "{{Stat|INT|+1|nolabel=y}} and {{Stat|CHA|+1|nolabel=y}} for each empty armor slot. If all of your armor slots are empty, your spells cost 1 less mana.",
+    "UpgradeDescription": "{{Stat|INT|+1|nolabel=y}}, {{Stat|CHA|+1|nolabel=y}}, and +1 {{St|Kinetic Spikes|noicon=y}} for each empty armor slot. If all of your armor slots are empty, you have +2 Magic Damage and your spells cost 1 less mana.",
+    "Tags": "Mana Gain, Cost Discount",
+    "StatusEffects": "| UpgradeStatusEffects = Kinetic Spikes",
+    "UpgradeStatusEffects": "Kinetic Spikes"
+  },
+  {
+    "Name": "Undeath",
+    "ID": "Undeath",
+    "Class": "Necromancer",
+    "Description": "When you're downed, reanimate each ally to 33% HP. (Once per battle.)",
+    "UpgradeDescription": "When you're downed, reanimate each ally to max HP. (Once per battle.)",
+    "Tags": "",
+    "StatusEffects": "Zombie",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Underdog",
+    "ID": "FightMe",
+    "Class": "Fighter",
+    "Description": "You have {{Stat|STR|+2|nolabel=y}} and +1 {{St|Brace|noicon=y}} for each enemy adjacent to you.",
+    "UpgradeDescription": "You have {{Stat|STR|+3|nolabel=y}} and +2 {{St|Brace|noicon=y}} for each enemy adjacent to you.",
+    "Tags": "",
+    "StatusEffects": "Brace",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Unrestricted",
+    "ID": "Unrestricted}}",
+    "Class": "Collarless",
+    "Description": "Actions with a once per battle restriction can be cast once per turn instead.",
+    "UpgradeDescription": "Actions with a once per battle restriction can be cast once per turn instead.<br>Actions with a once per turn restriction have a 50% chance to be castable again.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Unscarred",
+    "ID": "Untouched",
+    "Class": "Collarless",
+    "Description": "While at full hp you have 100% critical hit chance.",
+    "UpgradeDescription": "While at full hp you have 100% critical hit chance, +5 Mana Regeneration  and +1 All Stats Up.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Unstoppable!",
+    "ID": "Unstoppable",
+    "Class": "Monk",
+    "Description": "You're immune to knockback, {{St|Stun|noicon=y}}, {{St|Slow|noicon=y}}, and other mobility debuffs.",
+    "UpgradeDescription": "You're immune to knockback and debuffs.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "V2.0",
+    "ID": "VersionTwo",
+    "Class": "Tinkerer",
+    "Description": "Start with 1 Tech.<br>Your Tech can't drop below 1.",
+    "UpgradeDescription": "Start with 1 Tech.<br>Your Tech can't drop below 1.<br>Your Tech isn't removed when you craft.",
+    "Tags": "",
+    "StatusEffects": "Tech",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Vampirism",
+    "ID": "Vampirism",
+    "Class": "Necromancer",
+    "Description": "Your basic attack has Lifesteal.",
+    "UpgradeDescription": "Your basic attack has Lifesteal.<br>Your spells have 50% Lifesteal.",
+    "Tags": "Basic Attack Modifer",
+    "StatusEffects": "Lifesteal",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Venerated Touch",
+    "ID": "VeneratedTouch",
+    "Class": "Cleric",
+    "Description": "Your basic attack inflicts Confusion 2 on enemies and gives +2 {{icon|Shield|nolabel=y}} to allies.",
+    "UpgradeDescription": "Your basic attack inflicts Confusion 3 on enemies and has a 50% chance to Stun. It also gives +3 {{icon|Shield|nolabel=y}} to allies and a 50% chance for All Stats Up.",
+    "Tags": "Basic Attack Modifer",
+    "StatusEffects": "Confusion, Shield",
+    "UpgradeStatusEffects": "Confusion, Stun, Shield"
+  },
+  {
+    "Name": "Vengeful",
+    "ID": "Vengeful",
+    "Class": "Fighter",
+    "Description": "Your basic attack is always critical on enemies that have damaged you.",
+    "UpgradeDescription": "Your basic attack is always critical on enemies units that have damaged you.<br>Inflict {{St|Marked|noicon=y}} on units that contact or attack you.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "| UpgradeStatusEffects = Marked",
+    "UpgradeStatusEffects": "Marked"
+  },
+  {
+    "Name": "Versatile Vocalist",
+    "ID": "VersatileVocalist",
+    "Class": "Druid",
+    "Description": "Your basic action deals 1 damage to enemies, and inflicts temporary -1 Damage. Your basic attack wont apply debuffs to allies or buffs to enemies.<br>",
+    "UpgradeDescription": "Your basic action has +1 area, deals 1 damage to enemies, and inflicts temporary -1 Damage. Your basic attack wont apply debuffs to allies or buffs to enemies.<br>",
+    "Tags": "Basic attack Effect",
+    "StatusEffects": "Damage Up, Damage Down <!--Shows in-game-->",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Void Soul",
+    "ID": "VoidSoul",
+    "Class": "Collarless",
+    "Description": "Only upgraded Collarless abilities are offered when you level up",
+    "UpgradeDescription": "Only upgraded Collarless abilities are offered when you level up. Collarless spells cost 1 less mana.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Weak Spot",
+    "ID": "WeakSpot",
+    "Class": "Thief",
+    "Description": "Your basic attack ignores shield and inflicts [[Weakness]] 1.",
+    "UpgradeDescription": "All of your damaging abilities ignore shield and inflict [[Weakness]] 2. +25% crit chance.",
+    "Tags": "Basic Attack Modifier",
+    "StatusEffects": "Weakness",
+    "UpgradeStatusEffects": "Weakness, Crit Chance Up"
+  },
+  {
+    "Name": "Weapon Master",
+    "ID": "WeaponMaster",
+    "Class": "Fighter",
+    "Description": "Your weapon and item abilities deal +2 Damage and get +25% critical chance. A pipe is added to your inventory.",
+    "UpgradeDescription": "Your weapon and item abilities deal +3 Damage and get +50% critical chance.<br>If you don't have a weapon, gain a random temporary weapon at the beginning of the battle.",
+    "Tags": "Weapon Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": "Temporary Item"
+  },
+  {
+    "Name": "Weapon Proficiency",
+    "ID": "WeaponProficiency}}",
+    "Class": "Tinkerer",
+    "Description": "Your weapon damage scales with your stats and counts as a basic attack.",
+    "UpgradeDescription": "Your weapon damage scales with your stats and counts as a basic attack.<br>You can use your weapon an extra time each turn.",
+    "Tags": "Weapon Modifier",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Whipcracker",
+    "ID": "WhipCracker",
+    "Class": "Collarless",
+    "Description": "When you damage an ally they gain +1 Damage.",
+    "UpgradeDescription": "When you damage an ally they gain +1 Damage and {{Stat|SPD|+1|nolabel=y}}.",
+    "Tags": "",
+    "StatusEffects": "Damage Up",
+    "UpgradeStatusEffects": "Damage Up, Speed Up"
+  },
+  {
+    "Name": "Wide Load",
+    "ID": "WideLoad",
+    "Class": "Tank",
+    "Description": "{{stat|con|+1|nolabel=y}}<br>When an adjacent ally is targeted by an enemy, swap places with the ally.",
+    "UpgradeDescription": "{{stat|con|+1|nolabel=y}}<br>When an adjacent ally is targeted by an enemy, gain +1 temp {{St|Thorns|noicon=y}} and temp {{St|Brace|noicon=y}}, then swap places with the ally.",
+    "Tags": "Evasion",
+    "StatusEffects": "| UpgradeStatusEffects = Thorns, Brace",
+    "UpgradeStatusEffects": "Thorns, Brace"
+  },
+  {
+    "Name": "Wiggly",
+    "ID": "Wiggly",
+    "Class": "Collarless",
+    "Description": "+25% dodge chance.",
+    "UpgradeDescription": "+25% dodge chance and +25% critical hit chance.",
+    "Tags": "Evasion",
+    "StatusEffects": "| UpgradeStatusEffects = Crit Chance Up",
+    "UpgradeStatusEffects": "Crit Chance Up"
+  },
+  {
+    "Name": "Wild Animals",
+    "ID": "WildAnimals}}",
+    "Class": "Druid",
+    "Description": "Familiars you spawn attack a random enemy within their range when they are spawned.",
+    "UpgradeDescription": "Familiars you spawn attack a random enemy within their range when they're spawned, then they take an extra turn.",
+    "Tags": "",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Wild Style",
+    "ID": "WildStyle",
+    "Class": "Druid",
+    "Description": "The first time you shapeshift each turn, gain an extra turn.",
+    "UpgradeDescription": "The first time you shapeshift each turn, gain {{St|All Stats Up|noicon=y}} and an extra turn.",
+    "Tags": "Extra Turn",
+    "StatusEffects": "| UpgradeStatusEffects = All Stats Up",
+    "UpgradeStatusEffects": "All Stats Up"
+  },
+  {
+    "Name": "Wither",
+    "ID": "Wither",
+    "Class": "Psychic",
+    "Description": "Gravity element abilities inflict a random negative status effect when used on enemies.",
+    "UpgradeDescription": "Gravity element abilities inflict a random negative status effect when used on enemies. When you inflict a negative status effect, inflict +1 of that status effect.",
+    "Tags": "",
+    "StatusEffects": "Poison, Burn, Bleed, Blind, Bruise, Stun, Immobile, Freeze, Weakness, Petrify, Magic Weakness, Marked, Sleep, Charmed, Slow, Madness, Fear, Confusion, Tarred,",
+    "UpgradeStatusEffects": "Poison, Burn, Bleed, Blind, Bruise, Stun, Immobile, Freeze, Weakness, Petrify, Magic Weakness, Marked, Sleep, Charmed, Slow, Madness, Fear, Confusion, Tarred, All Stats Down"
+  },
+  {
+    "Name": "Worm Lord",
+    "ID": "WormLord}}",
+    "Class": "Necromancer",
+    "Description": "When you take damage, spawn a leech familiar.",
+    "UpgradeDescription": "When you take damage, spawn a leech familiar.<br>Your basic attack spawns leech familiars.",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Worms",
+    "ID": "Worms}}",
+    "Class": "Collarless",
+    "Description": "50% chance to spawn a maggot familiar when you end your turn.",
+    "UpgradeDescription": "50% chance to spawn a mutated maggot familiar when you end your turn",
+    "Tags": "Summon",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Wrestlemaniac",
+    "ID": "Wrestlemaniac",
+    "Class": "Tank",
+    "Description": "{{stat|spd|+2|nolabel=y}}<br>Your basic attack becomes [[Suplex]] when adjacent to enemies.<br>You gain the ability [[Toss]].",
+    "UpgradeDescription": "{{stat|spd|+2|nolabel=y}}<br>Your basic attack is [[Suplex]] while you're next to a unit that can be suplexed and Your basic attack becomes Suplex when adjacent to enemies. +1 Bonus Move.<br>You gain the ability [[Toss|Toss+]].",
+    "Tags": "Basic Attack Modifier, Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "Zenkai Boost",
+    "ID": "ZenkaiBoost",
+    "Class": "Collarless",
+    "Description": "If you end battle with 1 HP, gain +1 to a random stat permanently and start the next battle at full HP with All Stats Up 3.",
+    "UpgradeDescription": "If you end battle with 1 HP, gain +1 to 3 random stats permanently and start the next battle at full HP with All Stats Up 3.",
+    "Tags": "",
+    "StatusEffects": "All Stats Up",
+    "UpgradeStatusEffects": ""
+  },
+  {
+    "Name": "ZIP!",
+    "ID": "Zip}}",
+    "Class": "Thief",
+    "Description": "Your movement action is Shadowstep.",
+    "UpgradeDescription": "Your movement action is Shadowstep.<br>You can use your movement action an extra time each turn.",
+    "Tags": "Mobility",
+    "StatusEffects": "",
+    "UpgradeStatusEffects": ""
+  }
+]

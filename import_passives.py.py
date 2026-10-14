@@ -2,7 +2,7 @@ import json
 import sqlite3
 
 DB = "cat_tracker.db"
-JSON_FILE = "clean_passives.json"
+JSON_FILE = "mewgenics_clean_passives.json"
 
 conn = sqlite3.connect(DB)
 cursor = conn.cursor()

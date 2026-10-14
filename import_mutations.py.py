@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
-JSON_FILE = BASE_DIR / "mewgenics_mutations_cleaned.json"
+JSON_FILE = BASE_DIR / "mewgenics_clean_mutations.json"
 DB_FILE = BASE_DIR / "cat_tracker.db"
 
 conn = sqlite3.connect(DB_FILE)

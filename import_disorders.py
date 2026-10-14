@@ -1,8 +1,8 @@
 import sqlite3
 import json
 
-db_path = "your_database.db"
-json_path = "mewgenics_disorders_cleaned.json"
+db_path = "cat_tracker.db"
+json_path = "mewgenics_clean_disorders.json"
 
 # Read JSON
 with open(json_path, "r", encoding="utf-8") as f:

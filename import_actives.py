@@ -3,7 +3,7 @@ import json
 
 # Database and JSON paths
 db_path = "cat_tracker.db"
-json_path = "mewgenics_active_abilities.json"
+json_path = "mewgenics_clean_actives.json"
 
 # Read JSON
 with open(json_path, "r", encoding="utf-8") as f:

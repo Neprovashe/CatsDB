@@ -6,7 +6,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 
 INPUT_FILE = BASE_DIR / "mewgenics_active_abilities.json"
-OUTPUT_FILE = BASE_DIR / "mewgenics_active_abilities_cleaned.json"
+OUTPUT_FILE = BASE_DIR / "mewgenics_clean_actives.json"
 
 
 def clean_text(text):

@@ -6,52 +6,114 @@ BASE_DIR = Path(__file__).resolve().parent
 
 
 def run_script(script):
+    script_path = BASE_DIR / script
+
+    if not script_path.exists():
+        raise FileNotFoundError(f"Script not found: {script}")
+
     print(f"\n{'=' * 40}")
     print(f"Running {script}...")
     print("=" * 40)
 
     subprocess.run(
-        [sys.executable, str(BASE_DIR / script)],
+        [sys.executable, str(script_path)],
         cwd=BASE_DIR,
         check=True
     )
 
 
-def run_if_missing(json_file, script):
-    path = BASE_DIR / json_file
+def process_data(name, original_file, cleaned_file, get_script, clean_script, import_script):
+    original_path = BASE_DIR / original_file
+    cleaned_path = BASE_DIR / cleaned_file
 
-    if path.exists():
-        print(f"Skipping {script}: {json_file} already exists")
+    print(f"\n\n{'#' * 50}")
+    print(f"Processing {name}")
+    print("#" * 50)
+
+    # If cleaned data exists, use it directly.
+    if cleaned_path.exists():
+        print(f"Cleaned file exists: {cleaned_file}")
+
     else:
-        run_script(script)
+        # If original data does not exist, download it first.
+        if not original_path.exists():
+            print(f"Original file missing: {original_file}")
+            run_script(get_script)
 
-        if not path.exists():
+            if not original_path.exists():
+                raise FileNotFoundError(
+                    f"{get_script} did not create {original_file}"
+                )
+
+        # Clean the original data.
+        run_script(clean_script)
+
+        if not cleaned_path.exists():
             raise FileNotFoundError(
-                f"{script} finished but {json_file} was not created"
+                f"{clean_script} did not create {cleaned_file}"
             )
 
+    # Import cleaned data into the database.
+    run_script(import_script)
 
 
-file = "cat_tracker.db"
-path = BASE_DIR / file
+def main():
+    db_path = BASE_DIR / "cat_tracker.db"
+
+    # Create the database if it does not exist.
+    if db_path.exists():
+        print("Database exists.")
+    else:
+        print("Database missing. Creating it...")
+        run_script("create_db.py")
+
+        if not db_path.exists():
+            raise FileNotFoundError("create_db.py did not create cat_tracker.db")
+
+    # Process all data types.
+    process_data(
+        name="Mutations",
+        original_file="mewgenics_mutations.json",
+        cleaned_file="mewgenics_clean_mutations.json",
+        get_script="get_mutations.py",
+        clean_script="clean_mutations.py",
+        import_script="import_mutations.py.py"
+    )
+
+    process_data(
+        name="Active abilities",
+        original_file="mewgenics_active_abilities.json",
+        cleaned_file="mewgenics_clean_actives.json",
+        get_script="get_actives.py",
+        clean_script="clean_actives.py",
+        import_script="import_actives.py"
+    )
+
+    process_data(
+        name="Passive abilities",
+        original_file="mewgenics_passive_abilities.json",
+        cleaned_file="mewgenics_clean_passives.json",
+        get_script="get_passives.py",
+        clean_script="clean_passives.py",
+        import_script="import_passives.py.py"
+    )
+
+    process_data(
+        name="Disorders",
+        original_file="mewgenics_disorders.json",
+        cleaned_file="mewgenics_clean_disorders.json",
+        get_script="get_disorders.py",
+        clean_script="clean_disorders.py",
+        import_script="import_disorders.py"
+    )
+
+    # Populate BodyParts after mutations are imported.
+    run_script("body_parts.py")
+
+    print(f"\n{'=' * 40}")
+    print("All data processed successfully!")
+    print("=" * 40)
 
 
-if path.exists():
-    print("DB exists")
-else:
-    run_script("create_db.py")
-    print("db_created")
-
-
-file = "mutations_clean.json"
-path = BASE_DIR / file
-
-
-if path.exists():
-    print(...)
-else:
-    file = "mewgenics_mutations.json"
-    path = BASE_DIR / file
-    if not path.exists():
-        run_script("getmutations.py")
-
+if __name__ == "__main__":
+    main()

@@ -6,7 +6,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 
 INPUT_FILE = BASE_DIR / "mewgenics_mutations.json"
-OUTPUT_FILE = BASE_DIR / "mewgenics_mutations_cleaned.json"
+OUTPUT_FILE = BASE_DIR / "mewgenics_clean_mutations.json"
 
 
 def clean_wikitext(text):

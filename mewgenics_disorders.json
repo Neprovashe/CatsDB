@@ -1,0 +1,506 @@
+[
+  {
+    "Name": "Acid Reflux",
+    "Description": "Your basic attack becomes a lobbed shot with splash damage but deals 2 damage to you."
+  },
+  {
+    "Name": "Acute Stress Reaction: Fight",
+    "Description": "-2 {{stat|spd|nolabel=y}}<br>Gain +6 {{stat|str|nolabel=y}} while you have 5 or fewer HP."
+  },
+  {
+    "Name": "Acute Stress Reaction: Flight",
+    "Description": "-2 {{stat|str|nolabel=y}}<br>Gain +6 {{stat|spd|nolabel=y}} while you have 5 or fewer HP."
+  },
+  {
+    "Name": "Addict",
+    "Description": "Start each battle with {{st|All Stats Down}} 2.<br>Gain {{st|All Stats Up}} 3 whenever you eat a pill.<br>You have a 50% chance to find a pill at the end of each battle."
+  },
+  {
+    "Name": "ADHD",
+    "Description": "+2 {{stat|spd|nolabel=y}}, +2 {{stat|int|nolabel=y}}. You have 5 seconds to make decisions, or else this cat acts on its own."
+  },
+  {
+    "Name": "Albinism",
+    "Description": "Fire damage you take inflicts +3 {{st|Burn}}.<br>Your basic attack has a 25% chance to inflict {{st|Fear}}."
+  },
+  {
+    "Name": "Anemia",
+    "Description": "When you take damage, you have a 10% chance to gain {{st|Bleed}} 1.<br>Gain 2 Charge for each damage you take from {{st|Bleed}}."
+  },
+  {
+    "Name": "Anxiety",
+    "Description": "+10% {{st|Dodge Chance}}. When you take damage, run away from the source."
+  },
+  {
+    "Name": "Autism",
+    "Description": "+2 {{stat|int|nolabel=y}}, -2 {{stat|cha|nolabel=y}}<br>The abilities you were born with cost 2 less mana. Your other spells cost 1 more mana."
+  },
+  {
+    "Name": "Bad Gas (Disorder)",
+    "Description": "On the first round, take your turn last. At the start of that turn, do a Mega Fart attack that inflicts {{st|Poison}} 2."
+  },
+  {
+    "Name": "Bipolar Disorder",
+    "Description": "Start each battle with either +2 {{stat|int|nolabel=y}}, +2 {{stat|cha|nolabel=y}} and +2 {{stat|spd|nolabel=y}} or {{st|All Stats Down}} 2."
+  },
+  {
+    "Name": "Bird Flu",
+    "Description": "Start each battle in Mockingbird Form.<br>You have a 20% chance to recover at the end of each battle.<br>Contagious."
+  },
+  {
+    "Name": "Black Fetin",
+    "Description": "You have a 10% chance to be AI controlled each turn.<br>When an ally cat is downed, restore all your mana."
+  },
+  {
+    "Name": "Blessing of Glorg",
+    "Description": "-2 {{stat|con|nolabel=y}}<br>You can unequip cursed items."
+  },
+  {
+    "Name": "Blood Frenzy",
+    "Description": "When you kill any unit, gain a Bonus Turn with {{st|Madness}}."
+  },
+  {
+    "Name": "Boils",
+    "Description": "-2 {{stat|cha|nolabel=y}}<br>+1 {{st|Brace}}.<br>You spawn a puddle of creep whenever you get hit. You can't equip face armor."
+  },
+  {
+    "Name": "Borrowed Time",
+    "Description": "+50% {{st|Dodge Chance}}. {{st|Doomed}} 3."
+  },
+  {
+    "Name": "Brain Damage",
+    "Description": "You can't use item actions. +2 {{st|Brace}}."
+  },
+  {
+    "Name": "Brain Dead",
+    "Description": "-10 {{stat|int|nolabel=y}}, -5 {{stat|cha|nolabel=y}}<br>Gain twice as many stats when you level up. +1 Reroll when leveling up."
+  },
+  {
+    "Name": "Brave",
+    "Description": "Take your turn earlier.<br>Immune to {{st|Fear}} and {{st|Madness}}.<br>Attacks against you never miss."
+  },
+  {
+    "Name": "Broken Limb",
+    "Description": "-2 {{stat|spd|nolabel=y}}<br>You can't equip trinkets or consumables. +2 {{st|Thorns}}."
+  },
+  {
+    "Name": "Cancer (disorder)",
+    "Description": "At the end of each battle, lose 3 random stats permanently and gain a random mutation."
+  },
+  {
+    "Name": "Charred",
+    "Description": "4 {{Icon|Shield}}<br>{{st|Bruise}} 1. You cannot be {{st|Burn|Burned}}."
+  },
+  {
+    "Name": "Chungus",
+    "Description": "+4 {{stat|con|nolabel=y}}."
+  },
+  {
+    "Name": "Covid",
+    "Description": "Start each battle with {{st|All Stats Down}}, {{st|Poison}} 1, and {{st|Weakness}} 1.<br>Your basic attack inflicts {{st|Poison}} 1 and {{st|Weakness}} 1.<br>15% chance of recovering at the end of each round. Contagious."
+  },
+  {
+    "Name": "Crohn's Disease",
+    "Description": "At the end of your turn, you have a 20% chance to poop all over the place!"
+  },
+  {
+    "Name": "Dark One",
+    "Description": "At end of your turn, deal 1 damage to all units and heal for the damage dealt. Whenever you down an ally gain {{st|All Stats Up}}."
+  },
+  {
+    "Name": "Declawed",
+    "Description": "-3 {{stat|str|nolabel=y}}, +2 {{stat|cha|nolabel=y}}<br>You can't equip weapons."
+  },
+  {
+    "Name": "Deep Cut",
+    "Description": "-2 {{stat|con|nolabel=y}}<br>{{st|Bleed}} 1.<br>You can't equip trinkets or consumables. <br>Bonus ability: Bloodzerk."
+  },
+  {
+    "Name": "Deja Vu",
+    "Description": "10% chance to cancel actions. <br> Deja Vu will go away when this cat returns to the house."
+  },
+  {
+    "Name": "Depression",
+    "Description": "-1 {{stat|str|nolabel=y}}, -1 {{stat|dex|nolabel=y}}, -1 {{stat|con|nolabel=y}}, -1 {{stat|int|nolabel=y}}, -1 {{stat|spd|nolabel=y}}, -1 {{stat|cha|nolabel=y}}, -1 {{stat|lck|nolabel=y}}<br>Adjacent units get {{st|All Stats Down}} 2."
+  },
+  {
+    "Name": "Diabetes",
+    "Description": "When you end your turn, if you haven't eaten food, gain {{st|All Stats Down}} and Confusion 1. Each time you eat food, cleanse all your debuffs and gain +1 {{stat|int|nolabel=y}}."
+  },
+  {
+    "Name": "Distemper",
+    "Description": "At the end of each battle gain +10% crit chance, +25% crit damage, and +5% miss chance. Permanently.<br>You can't equip face armor."
+  },
+  {
+    "Name": "Down's Syndrome",
+    "Description": "+3 {{stat|con|nolabel=y}}, -8 {{stat|int|nolabel=y}}, +7 {{stat|cha|nolabel=y}}."
+  },
+  {
+    "Name": "Dwarfism",
+    "Description": "-2 {{stat|str|nolabel=y}}, +2 {{stat|dex|nolabel=y}}, -2 {{stat|con|nolabel=y}}, +2 {{stat|spd|nolabel=y}}, +2 {{stat|lck|nolabel=y}}<br>+10% {{st|Dodge Chance}}."
+  },
+  {
+    "Name": "Dysentery",
+    "Description": "50% chance to make a burning poop directly behind you when you end your turn."
+  },
+  {
+    "Name": "Dyskinesia",
+    "Description": "When you end your movement, knockback all adjacent units 1 tile."
+  },
+  {
+    "Name": "Dyslexia",
+    "Description": "Swap 3's and 5's in the mana costs and damage values of your spells while in a battle. 6's and 9's are also swapped."
+  },
+  {
+    "Name": "Eating Disorder",
+    "Description": "Double the effects of your consumables but you are confused on how to eat them."
+  },
+  {
+    "Name": "Ebola",
+    "Description": "Start each battle with {{st|Bleed}} 3. Your basic attack inflicts {{st|Bleed}} 2.<br>5% chance of recovering at the end of each round. Contagious."
+  },
+  {
+    "Name": "Elephantiasis",
+    "Description": "At the end of each battle, gain -1 {{stat|spd|nolabel=y}} and +2 starting {{Icon|Shield}} permanently. After 8 battles, gain Trample."
+  },
+  {
+    "Name": "Empath",
+    "Description": "Take 1 damage when you deal damage.<br>Your heals heal for 1 extra."
+  },
+  {
+    "Name": "Eternal Youth",
+    "Description": "You are a kitten... forever!<br>{{HouseStat|nolabel=y|Comfort|+1}}, {{HouseStat|nolabel=y|Stimulation|+1}}, {{HouseStat|nolabel=y|Appeal|+1}}"
+  },
+  {
+    "Name": "Fatty Liver",
+    "Description": "+8 {{stat|con|nolabel=y}}<br>Whenever you lose HP, you permanently lose 1 {{stat|con|nolabel=y}}."
+  },
+  {
+    "Name": "Feline Aids",
+    "Description": "Your basic attack inflicts {{st|Poison}} 3 and {{st|Weakness}} 1.<br>Inflict {{st|Poison}} 3 and {{st|Weakness}} 1 on units that contact you.<br>Gain -1 {{stat|con|nolabel=y}} and -1 {{stat|spd|nolabel=y}} at the end of each battle permanently."
+  },
+  {
+    "Name": "Fidgety",
+    "Description": "When you end your turn, automatically use your weapon on a random unit in range, for free."
+  },
+  {
+    "Name": "Flaming Fists",
+    "Description": "Your basic attacks inflict {{st|Burn}} 1. Start with {{st|Burn}} 1."
+  },
+  {
+    "Name": "Fossilized",
+    "Description": "+2 {{st|Brace}}. Slide like a rock whenever you get hit."
+  },
+  {
+    "Name": "Gambling Addiction",
+    "Description": "+33% miss chance.<br>100% critical hit chance."
+  },
+  {
+    "Name": "Gargantuan",
+    "Description": "+10 {{stat|str|nolabel=y}}, +5 {{stat|con|nolabel=y}}, -10 {{stat|spd|nolabel=y}}<br>You are permanently immobile."
+  },
+  {
+    "Name": "Gastritis",
+    "Description": "At the end of your turn, fart and {{st|Poison}} all adjacent units."
+  },
+  {
+    "Name": "GIGACHAD",
+    "Description": "-5 {{stat|INT|nolabel=y}}, +5 {{stat|CHA|nolabel=y}}."
+  },
+  {
+    "Name": "Gigantism",
+    "Description": "+2 {{stat|str|nolabel=y}}, -2 {{stat|dex|nolabel=y}}, +2 {{stat|con|nolabel=y}}, -2 {{stat|spd|nolabel=y}}, -2 {{stat|lck|nolabel=y}}<br>Trample."
+  },
+  {
+    "Name": "Head Trauma",
+    "Description": "-3 {{stat|int|nolabel=y}}<br>You can't equip head armor. Your Collarless spells cost -2 mana."
+  },
+  {
+    "Name": "Hypersomnia",
+    "Description": "Start each battle asleep and with full health."
+  },
+  {
+    "Name": "Hypomania",
+    "Description": "Start each battle with 3 bonus turns, then never take a turn."
+  },
+  {
+    "Name": "Immortal",
+    "Description": "All damage you take is reduced to 1.<br>When you take damage, suffer a random injury."
+  },
+  {
+    "Name": "Impostor Syndrome",
+    "Description": "You're quite suspicious…"
+  },
+  {
+    "Name": "Incontinence",
+    "Description": "When you take damage, pee yourself."
+  },
+  {
+    "Name": "Infestation",
+    "Description": "At the start of your turn, you have a 50% chance to spawn a Maggot Familiar and 15% chance to spawn an enemy Flea."
+  },
+  {
+    "Name": "Insomnia",
+    "Description": "You can't fall asleep.<br>You can move an extra time each turn. {{st|Exhaustion}} sets in on round 3."
+  },
+  {
+    "Name": "Intestinal Prolapse",
+    "Description": "You receive double damage from behind."
+  },
+  {
+    "Name": "Irritable Bowel Syndrome",
+    "Description": "When you take damage, poop."
+  },
+  {
+    "Name": "Kamikaze",
+    "Description": "You explode when you are downed."
+  },
+  {
+    "Name": "Kidney Stone",
+    "Description": "When you end your turn take 1 damage and pass a kidney stone."
+  },
+  {
+    "Name": "Leprosy",
+    "Description": "{{st|Bruise}} 2. When you get hit, spawn a food pickup."
+  },
+  {
+    "Name": "Lycanthropy",
+    "Description": "33% chance to enter Wolf Form at the start of your turn."
+  },
+  {
+    "Name": "Munchausen by Proxy",
+    "Description": "If you have a 2nd disorder, all other cats in your party gain it at the start of each battle."
+  },
+  {
+    "Name": "Narcolepsy",
+    "Description": "At the end of your turn, fall asleep, heal 10 HP and gain 7 mana."
+  },
+  {
+    "Name": "Necrophage",
+    "Description": "At the start of your turn, if there's a dead body near you, move towards it and eat it to gain {{st|All Stats Up}} and heal 4 HP."
+  },
+  {
+    "Name": "Necrosis",
+    "Description": "+2 {{stat|str|nolabel=y}}, +2 {{stat|con|nolabel=y}}<br>When you take damage, you get -1 {{stat|con|nolabel=y}}, -1 {{stat|str|nolabel=y}}, and spawn poisoned food."
+  },
+  {
+    "Name": "Nudist",
+    "Description": "+5 {{stat|spd|nolabel=y}}<br>+50% {{st|Dodge Chance}}.<br>You can't wear armor."
+  },
+  {
+    "Name": "Obsessive Compulsive Disorder",
+    "Description": "Bonus Ability: Groom<br>At the end of your turn, if you didn't use Groom, take 2 damage."
+  },
+  {
+    "Name": "Orange Fetin",
+    "Description": "You have a 10% to be AI controlled each turn.<br>When you kill an enemy, gain 3 mana and heal 2 hp."
+  },
+  {
+    "Name": "Osteogenesis Imperfecta",
+    "Description": "+2 {{st|Bruise}}, +2 {{st|Bleed Thorns}}, and +2 {{st|Thorns}}.<br>When you're downed, you get injured an extra time."
+  },
+  {
+    "Name": "Pacifist",
+    "Description": "You can't kill units. If you end your turn without using your basic attack gain 7 mana."
+  },
+  {
+    "Name": "Paranoia",
+    "Description": "When a unit ends its movement directly behind you, attack it and gain {{st|Fear}}."
+  },
+  {
+    "Name": "Paraplegic",
+    "Description": "+2 {{stat|int|nolabel=y}}<br>The range of all your movement, dash, and jump abilities are capped at 1 unless they teleport.<br>Enemies won't prioritize attacking you."
+  },
+  {
+    "Name": "Phony",
+    "Description": "+2 {{stat|cha|nolabel=y}}<br>Start each battle with full mana.<br>You can't regenerate mana."
+  },
+  {
+    "Name": "Pica",
+    "Description": "When you collect a coin or scrap pickup, heal instead of gaining the pickup's normal effect."
+  },
+  {
+    "Name": "Post-Traumatic Stress Disorder",
+    "Description": "When you take damage, gain {{st|Fear}} and +2 Damage."
+  },
+  {
+    "Name": "Pox",
+    "Description": "10% chance to skip your turn to scratch yourself. Your basic attack has a 50% chance to inflict {{st|Poison}} 1. 5% chance of recovering at the end of each round. Contagious."
+  },
+  {
+    "Name": "Primordial Dwarf",
+    "Description": "-2 {{stat|str|nolabel=y}}, -2 {{stat|dex|nolabel=y}}, -2 {{stat|con|nolabel=y}}, -2 {{stat|int|nolabel=y}}, -2 {{stat|spd|nolabel=y}}, -2 {{stat|cha|nolabel=y}}, +12 {{stat|lck|nolabel=y}}."
+  },
+  {
+    "Name": "Psychosis",
+    "Description": "+1 {{stat|str|nolabel=y}}, +1 {{stat|dex|nolabel=y}}, +1 {{stat|con|nolabel=y}}, +1 {{stat|int|nolabel=y}}, +1 {{stat|spd|nolabel=y}}, +1 {{stat|cha|nolabel=y}}, +1 {{stat|lck|nolabel=y}}<br>+ 1 to All Stats, Gain {{st|Madness}} for the rest of the battle after this unit ends their first turn."
+  },
+  {
+    "Name": "Punctured Eye",
+    "Description": "+10% miss chance.<br>You can't equip face armor. Gain an eyeball trinket."
+  },
+  {
+    "Name": "Purple Fetin",
+    "Description": "You have a 10% to be AI controlled each turn.<br>You can reroll your level up options 3 times."
+  },
+  {
+    "Name": "Rabies",
+    "Description": "Your basic attack is a melee attack. You can't equip face armor.<br>After each battle, gain +2 {{stat|str|nolabel=y}} and -1 {{stat|int|nolabel=y}}.<br>If your {{stat|int|nolabel=y}} is 0 or less, you have {{st|Madness}}."
+  },
+  {
+    "Name": "Savant Syndrome",
+    "Description": "+12 {{stat|int|nolabel=y}} , -2 {{stat|str|nolabel=y}}, -2 {{stat|dex|nolabel=y}}, -2 {{stat|con|nolabel=y}}, -2 {{stat|spd|nolabel=y}}, -2 {{stat|cha|nolabel=y}}, -2 {{stat|lck|nolabel=y}}."
+  },
+  {
+    "Name": "Scaly Scabs",
+    "Description": "8 {{Icon|Shield}}, -2 {{stat|con|nolabel=y}}."
+  },
+  {
+    "Name": "Scatological",
+    "Description": "Heal 5 HP when you Damage Poop. At the start of your turn, if you're near Poop, you Automatically Move toward it and eat it."
+  },
+  {
+    "Name": "Schizophrenia",
+    "Description": "At the end of each of your turns, summon a random illusionary enemy with {{st|Madness}}. The illusion takes its turn immediately and vanishes, attacking anything in its range."
+  },
+  {
+    "Name": "Schrödinger's Syndrome",
+    "Description": "50% chance to start each battle dead, or alive with max hp and {{st|All Stats Up}}."
+  },
+  {
+    "Name": "Scleroderma",
+    "Description": "At the start of each battle, you lose all but 1 HP, but gain that much {{Icon|Shield}}."
+  },
+  {
+    "Name": "Sensory Overload Face",
+    "Description": "All but your face slot is locked. Your face item's effects are tripled!"
+  },
+  {
+    "Name": "Sensory Overload Head",
+    "Description": "All but your head slot is locked. Your head item's effects are tripled!"
+  },
+  {
+    "Name": "Sensory Overload Neck",
+    "Description": "All but your neck slot is locked. Your neck item's effects are tripled!"
+  },
+  {
+    "Name": "Sensory Overload Trinket",
+    "Description": "All but your trinket slot is locked. Your trinket's effects are tripled!"
+  },
+  {
+    "Name": "Sensory Overload Weapon",
+    "Description": "All but your weapon slot is locked. Your weapon's effects are tripled!"
+  },
+  {
+    "Name": "Severe Deja Vu",
+    "Description": "Steven has control of you now.<br>Deja Vu will go away when this cat returns to the house."
+  },
+  {
+    "Name": "Severed Thumb",
+    "Description": "You can't equip weapons. Spawn a Food pickup at the start of each battle."
+  },
+  {
+    "Name": "Shunned",
+    "Description": "Take your turn last.<br>Your heals heal for 2 less. +15% {{st|Dodge Chance}}."
+  },
+  {
+    "Name": "Singleton",
+    "Description": "Your max HP and mana are reduced to 1.<br>Damage you take is reduced to 1.<br>Your spells cost 1 mana."
+  },
+  {
+    "Name": "Sleep Paralysis",
+    "Description": "When you are Asleep, summon your Sleep Paralysis Demon. When it dies, this cat wakes up."
+  },
+  {
+    "Name": "Sociopathy",
+    "Description": "+10 {{stat|cha|nolabel=y}}<br>You have {{st|Madness}} on your first turn."
+  },
+  {
+    "Name": "Soulless",
+    "Description": "You are immune to buffs and debuffs. When you die, you don't leave a corpse."
+  },
+  {
+    "Name": "Spina Bifida",
+    "Description": "+5 {{stat|dex|nolabel=y}}, -5 {{stat|spd|nolabel=y}}."
+  },
+  {
+    "Name": "Spontaneous Combustion",
+    "Description": "When you take damage from an ability, you have a 15% chance to inflict {{st|Burn}} 5 on yourself and adjacent units."
+  },
+  {
+    "Name": "Stinky",
+    "Description": "Adjacent units move away from you at the start of their turns."
+  },
+  {
+    "Name": "Stockholm Syndrome",
+    "Description": "Whenever you take damage, move toward the source."
+  },
+  {
+    "Name": "Tachysensia",
+    "Description": "-3 {{stat|str|nolabel=y}}, -3 {{stat|dex|nolabel=y}}, +8 {{stat|spd|nolabel=y}}."
+  },
+  {
+    "Name": "Tainted Genes",
+    "Description": "At the end of each battle gain a random mutation. When you're downed, your corpse is destroyed."
+  },
+  {
+    "Name": "The Common Cold",
+    "Description": "Start each battle with {{st|All Stats Down}}. 30% chance of recovering at the end of each round. Contagious."
+  },
+  {
+    "Name": "The Flu",
+    "Description": "Start each battle with Slow 5 and {{st|Weakness}} 5.<br>Your basic attack inflicts Slow 1 and {{st|Weakness}} 1.<br>20% chance of recovering at the end of each round. Contagious.<br>"
+  },
+  {
+    "Name": "The Hunger",
+    "Description": "Your basic attack has lifesteal.<br>If you don't deal damage to a unit on your turn, gain {{st|Madness}} 1."
+  },
+  {
+    "Name": "The Shining",
+    "Description": "Your attacks can't miss.<br>+15% {{st|Dodge Chance}} and +15% chance to gain {{st|Fear}} at the start of each turn."
+  },
+  {
+    "Name": "The Zoomies",
+    "Description": "Your movement action is a dash attack."
+  },
+  {
+    "Name": "Touched",
+    "Description": "+3 {{stat|str|nolabel=y}}, +3 {{stat|dex|nolabel=y}}, +3 {{stat|con|nolabel=y}}, +3 {{stat|int|nolabel=y}}, +3 {{stat|spd|nolabel=y}}, +3 {{stat|cha|nolabel=y}}, +3 {{stat|lck|nolabel=y}}<br>You can no longer heal HP."
+  },
+  {
+    "Name": "Tourette's Syndrome",
+    "Description": "At the start of your turn, you have a 33% Chance to cast one of your spells at a random target for free."
+  },
+  {
+    "Name": "Toxoplasmosis",
+    "Description": "-1 {{stat|con|nolabel=y}}, -1 {{stat|int|nolabel=y}}<br>Start each battle with a Rat Familiar. Your basic attack {{st|Charmed|Charms}} Rat enemies."
+  },
+  {
+    "Name": "Traumatophobia",
+    "Description": "Whenever you take damage, move 1 tile away from the source."
+  },
+  {
+    "Name": "Triskaidekaphobia",
+    "Description": "Your spells cost no mana. When/if you cast your 13th spell (across all fights), you die, and your body is destroyed."
+  },
+  {
+    "Name": "Vegan",
+    "Description": "You don't eat meat."
+  },
+  {
+    "Name": "Violent Outbursts",
+    "Description": "When you end your turn, dash forward 2 tiles, attack with Knockback, and take 1 damage."
+  },
+  {
+    "Name": "Williams Syndrome",
+    "Description": "-5 {{stat|int|nolabel=y}}, +10 {{stat|cha|nolabel=y}}<br>Your attacks may {{st|Charmed|Charm}}."
+  },
+  {
+    "Name": "Wobbly Cat Syndrome",
+    "Description": "-3 {{stat|dex|nolabel=y}}<br>25% chance to block attacks and get knocked back 10 tiles instead."
+  },
+  {
+    "Name": "Wrenched Neck",
+    "Description": "-1 {{stat|dex|nolabel=y}}, -1 {{stat|con|nolabel=y}}<br>You can't equip neck armor. Double the effects of your head armor."
+  }
+]

@@ -2,7 +2,7 @@ import json
 import re
 
 INPUT = "mewgenics_passive_abilities.json"
-OUTPUT = "clean_passives.json"
+OUTPUT = "mewgenics_clean_passives.json"
 
 
 def clean_text(text):
