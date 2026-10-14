@@ -48,10 +48,18 @@ CREATE TABLE IF NOT EXISTS CatStats (
     Lck INTEGER
 );
 
+DROP TABLE IF EXISTS Skills;
+
 CREATE TABLE IF NOT EXISTS Skills (
     SkillID INTEGER PRIMARY KEY AUTOINCREMENT,
-    Name TEXT,
-    Description TEXT
+    Name TEXT NOT NULL,
+    ID TEXT UNIQUE,
+    Class TEXT,
+    Description TEXT,
+    UpgradeDescription TEXT,
+    Tags TEXT,
+    StatusEffects TEXT,
+    UpgradeStatusEffects TEXT
 );
 
 CREATE TABLE IF NOT EXISTS CatSkills (
