@@ -13,10 +13,10 @@ BoPa = [
     ("Mouth", 0),
     ("Tail", 0),
     ("Fur", 0)
-    
 ]
+
 cursor.executemany("""
-    INSERT INTO BodyParts (BodyPart, Paired )
+    INSERT OR IGNORE INTO BodyParts (BodyPart, Paired)
     VALUES (?, ?)
 """, BoPa)
 
