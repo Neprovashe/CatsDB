@@ -1,4 +1,8 @@
 cat_tracker.db
 *.json
 *.db
-*.txt
+__pycache_*
+*.backup*
+*before*
+users.db
+user_dbs/
