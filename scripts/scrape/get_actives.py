@@ -189,7 +189,9 @@ for i, row in enumerate(all_rows, 1):
 # 3. Сохраняем JSON
 # =========================================================
 
-output_file = "mewgenics_active_abilities.json"
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[2]
+output_file = ROOT / "data" / "raw" / "mewgenics_active_abilities.json"
 
 with open(
     output_file,

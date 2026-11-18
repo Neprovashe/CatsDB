@@ -3,10 +3,10 @@ import re
 import html
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parents[2]
 
-INPUT_FILE = BASE_DIR / "mewgenics_active_abilities.json"
-OUTPUT_FILE = BASE_DIR / "mewgenics_clean_actives.json"
+INPUT_FILE = BASE_DIR / "data" / "raw" / "mewgenics_active_abilities.json"
+OUTPUT_FILE = BASE_DIR / "data" / "clean" / "mewgenics_clean_actives.json"
 
 
 def clean_text(text):

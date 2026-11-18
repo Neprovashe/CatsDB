@@ -1,3 +1,5 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[2]
 import json
 import re
 import html
@@ -51,7 +53,7 @@ def clean_text(text):
 
 
 # Load JSON
-with open("mewgenics_disorders.json", "r", encoding="utf-8") as f:
+with open(ROOT / "data" / "raw" / "mewgenics_disorders.json", "r", encoding="utf-8") as f:
     disorders = json.load(f)
 
 # Clean fields
@@ -62,8 +64,8 @@ for disorder in disorders:
     )
 
 # Save cleaned JSON separately
-with open("mewgenics_clean_disorders.json", "w", encoding="utf-8") as f:
+with open(ROOT / "data" / "clean" / "mewgenics_clean_disorders.json", "w", encoding="utf-8") as f:
     json.dump(disorders, f, ensure_ascii=False, indent=2)
 
 print(f"Cleaned {len(disorders)} disorders")
-print("Saved to mewgenics_disorders_cleaned.json")
+print("Saved to mewgenics_clean_disorders.json")

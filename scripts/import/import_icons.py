@@ -3,7 +3,7 @@ import json
 import shutil
 from pathlib import Path
 
-BASE = Path(__file__).parent
+BASE = Path(__file__).resolve().parents[2]
 SOURCE = Path.home() / "ability_test"
 MAPPING = Path.home() / "icon_mapping"
 DEST = BASE / "static" / "icons"

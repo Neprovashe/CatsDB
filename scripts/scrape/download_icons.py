@@ -11,7 +11,7 @@ from urllib.parse import urljoin
 import requests
 from bs4 import BeautifulSoup
 
-BASE_DIR=Path(__file__).resolve().parent
+BASE_DIR=Path(__file__).resolve().parents[2]
 DB_PATH=BASE_DIR/'cat_tracker.db'
 API_URL='https://mewgenics.wiki.gg/api.php'
 PAGE='Passive_Abilities'

@@ -2,8 +2,8 @@ import sqlite3
 import json
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
-JSON_FILE = BASE_DIR / "mewgenics_clean_mutations.json"
+BASE_DIR = Path(__file__).resolve().parents[2]
+JSON_FILE = BASE_DIR / "data" / "clean" / "mewgenics_clean_mutations.json"
 DB_FILE = BASE_DIR / "cat_tracker.db"
 
 conn = sqlite3.connect(DB_FILE)

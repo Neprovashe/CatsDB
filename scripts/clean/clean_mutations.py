@@ -3,10 +3,10 @@ import re
 import html
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parents[2]
 
-INPUT_FILE = BASE_DIR / "mewgenics_mutations.json"
-OUTPUT_FILE = BASE_DIR / "mewgenics_clean_mutations.json"
+INPUT_FILE = BASE_DIR / "data" / "raw" / "mewgenics_mutations.json"
+OUTPUT_FILE = BASE_DIR / "data" / "clean" / "mewgenics_clean_mutations.json"
 
 
 def clean_wikitext(text):

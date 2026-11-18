@@ -73,42 +73,42 @@ def main():
     # Process all data types.
     process_data(
         name="Mutations",
-        original_file="mewgenics_mutations.json",
-        cleaned_file="mewgenics_clean_mutations.json",
-        get_script="get_mutations.py",
-        clean_script="clean_mutations.py",
-        import_script="import_mutations.py.py"
+        original_file="data/raw/mewgenics_mutations.json",
+        cleaned_file="data/clean/mewgenics_clean_mutations.json",
+        get_script="scripts/scrape/get_mutations.py",
+        clean_script="scripts/clean/clean_mutations.py",
+        import_script="scripts/import/import_mutations.py"
     )
 
     process_data(
         name="Active abilities",
-        original_file="mewgenics_active_abilities.json",
-        cleaned_file="mewgenics_clean_actives.json",
-        get_script="get_actives.py",
-        clean_script="clean_actives.py",
-        import_script="import_actives.py"
+        original_file="data/raw/mewgenics_active_abilities.json",
+        cleaned_file="data/clean/mewgenics_clean_actives.json",
+        get_script="scripts/scrape/get_actives.py",
+        clean_script="scripts/clean/clean_actives.py",
+        import_script="scripts/import/import_actives.py"
     )
 
     process_data(
         name="Passive abilities",
-        original_file="mewgenics_passive_abilities.json",
-        cleaned_file="mewgenics_clean_passives.json",
-        get_script="get_passives.py",
-        clean_script="clean_passives.py",
-        import_script="import_passives.py.py"
+        original_file="data/raw/mewgenics_passive_abilities.json",
+        cleaned_file="data/clean/mewgenics_clean_passives.json",
+        get_script="scripts/scrape/get_passives.py",
+        clean_script="scripts/clean/clean_passives.py",
+        import_script="scripts/import/import_passives.py"
     )
 
     process_data(
         name="Disorders",
-        original_file="mewgenics_disorders.json",
-        cleaned_file="mewgenics_clean_disorders.json",
-        get_script="get_disorders.py",
-        clean_script="clean_disorders.py",
-        import_script="import_disorders.py"
+        original_file="data/raw/mewgenics_disorders.json",
+        cleaned_file="data/clean/mewgenics_clean_disorders.json",
+        get_script="scripts/scrape/get_disorders.py",
+        clean_script="scripts/clean/clean_disorders.py",
+        import_script="scripts/import/import_disorders.py"
     )
 
     # Populate BodyParts after mutations are imported.
-    run_script("body_parts.py")
+    run_script("scripts/import/body_parts.py")
 
     print(f"\n{'=' * 40}")
     print("All data processed successfully!")

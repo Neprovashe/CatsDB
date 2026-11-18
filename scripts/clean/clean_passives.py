@@ -1,8 +1,10 @@
 import json
 import re
 
-INPUT = "mewgenics_passive_abilities.json"
-OUTPUT = "mewgenics_clean_passives.json"
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[2]
+INPUT = ROOT / "data" / "raw" / "mewgenics_passive_abilities.json"
+OUTPUT = ROOT / "data" / "clean" / "mewgenics_clean_passives.json"
 
 
 def clean_text(text):

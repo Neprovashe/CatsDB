@@ -1,6 +1,8 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[2]
 import sqlite3
 
-conn = sqlite3.connect("cat_tracker.db")
+conn = sqlite3.connect(ROOT / "cat_tracker.db")
 cursor = conn.cursor()
 BoPa = [
     ("Body", 0),

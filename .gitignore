@@ -1,8 +1,15 @@
-cat_tracker.db
-*.json
-*.db
-__pycache_*
-*.backup*
-*before*
+__pycache__/
+*.pyc
+venv/
+.env
+
+# user data and password hashes
 users.db
 user_dbs/
+
+# personal notes
+todo.txt
+
+# local backups
+*.backup*
+*before*

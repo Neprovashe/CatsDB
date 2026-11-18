@@ -1,3 +1,4 @@
+from pathlib import Path
 import requests
 import json
 import re
@@ -151,7 +152,7 @@ for i, row in enumerate(all_rows, 1):
 # =========================================================
 
 with open(
-    "mewgenics_passive_abilities.json",
+    Path(__file__).resolve().parents[2] / "data" / "raw" / "mewgenics_passive_abilities.json",
     "w",
     encoding="utf-8"
 ) as f:

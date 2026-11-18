@@ -98,7 +98,8 @@ disorders = list(unique_disorders.values())
 # 3. Save JSON
 # =========================================================
 
-output_file = "mewgenics_disorders.json"
+from pathlib import Path
+output_file = Path(__file__).resolve().parents[2] / "data" / "raw" / "mewgenics_disorders.json"
 
 with open(output_file, "w", encoding="utf-8") as f:
     json.dump(disorders, f, ensure_ascii=False, indent=2)

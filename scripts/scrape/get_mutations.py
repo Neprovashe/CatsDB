@@ -1,3 +1,4 @@
+from pathlib import Path
 import requests
 import json
 import time
@@ -102,7 +103,7 @@ for part, count in sorted(body_parts.items()):
 # Save JSON
 # =========================================================
 
-with open("mewgenics_mutations.json", "w", encoding="utf-8") as f:
+with open(Path(__file__).resolve().parents[2] / "data" / "raw" / "mewgenics_mutations.json", "w", encoding="utf-8") as f:
     json.dump(all_mutations, f, ensure_ascii=False, indent=2)
 
 print(f"\nTotal unique mutations: {len(all_mutations)}")

@@ -183,6 +183,28 @@ th { color: #bfc6dc; font-size: .88rem; }
     object-fit: contain;
 }
 
+.catalog-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+}
+
+.catalog-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.catalog-name .game-icon {
+    margin-right: 0;
+}
+
+.catalog-icon-wide {
+    width: 200px;
+    height: 96px;
+    min-width: 200px;
+}
+
 .ability-heading strong {
     line-height: 1.4;
 }
@@ -798,51 +820,134 @@ def edit_relationships(cat_id):
 def assignments(cat_id):
     with get_db() as conn:
         cat = cat_or_404(conn, cat_id)
+
         if request.method == "POST":
             kind = request.form.get("kind")
-            slot = int(request.form.get("slot", "1"))
+
+            if kind == "mutation":
+                body_part = request.form.get("body_part", "").strip()
+                side = request.form.get("side", "").strip()
+                try:
+                    item_id = int(request.form["item_id"])
+                except (KeyError, ValueError):
+                    flash("Please choose a mutation.")
+                    return redirect(url_for("assignments", cat_id=cat_id))
+
+                mutation = conn.execute(
+                    "SELECT BodyPart FROM Mutations WHERE MutationID=?", (item_id,)
+                ).fetchone()
+                part = conn.execute(
+                    "SELECT Paired FROM BodyParts WHERE BodyPart=?", (body_part,)
+                ).fetchone()
+
+                if mutation is None or part is None or mutation["BodyPart"] != body_part:
+                    flash("That mutation does not belong to the selected body part.")
+                    return redirect(url_for("assignments", cat_id=cat_id))
+
+                if not part["Paired"]:
+                    side = ""
+                elif side not in ("Left", "Right"):
+                    flash("Please choose Left or Right for a paired body part.")
+                    return redirect(url_for("assignments", cat_id=cat_id))
+
+                conn.execute(
+                    "INSERT INTO CatMutations (CatID, BodyPart, Side, MutationID) VALUES (?, ?, ?, ?) "
+                    "ON CONFLICT(CatID, BodyPart, Side) DO UPDATE SET MutationID=excluded.MutationID",
+                    (cat_id, body_part, side, item_id),
+                )
+                flash("Assignment saved.")
+                return redirect(url_for("assignments", cat_id=cat_id))
+
+            # skill / passive / disorder
+            try:
+                slot = int(request.form.get("slot", "1"))
+                item_id = int(request.form["item_id"])
+            except (KeyError, ValueError):
+                flash("Invalid form data.")
+                return redirect(url_for("assignments", cat_id=cat_id))
+
             if slot < 1 or slot > 4:
                 flash("Slot must be between 1 and 4.")
                 return redirect(url_for("assignments", cat_id=cat_id))
+
             if kind == "skill":
-                item_id = int(request.form["item_id"])
-                conn.execute("INSERT INTO CatSkills (CatID, Slot, SkillID) VALUES (?, ?, ?) ON CONFLICT(CatID, Slot) DO UPDATE SET SkillID=excluded.SkillID", (cat_id, slot, item_id))
+                conn.execute(
+                    "INSERT INTO CatSkills (CatID, Slot, SkillID) VALUES (?, ?, ?) "
+                    "ON CONFLICT(CatID, Slot) DO UPDATE SET SkillID=excluded.SkillID",
+                    (cat_id, slot, item_id),
+                )
             elif kind == "passive":
-                item_id = int(request.form["item_id"])
-                conn.execute("INSERT INTO CatPassives (CatID, Slot, PassiveID) VALUES (?, ?, ?) ON CONFLICT(CatID, Slot) DO UPDATE SET PassiveID=excluded.PassiveID", (cat_id, slot, item_id))
+                conn.execute(
+                    "INSERT INTO CatPassives (CatID, Slot, PassiveID) VALUES (?, ?, ?) "
+                    "ON CONFLICT(CatID, Slot) DO UPDATE SET PassiveID=excluded.PassiveID",
+                    (cat_id, slot, item_id),
+                )
             elif kind == "disorder":
-                item_id = int(request.form["item_id"])
-                conn.execute("INSERT INTO CatDisorders (CatID, Slot, DisorderID) VALUES (?, ?, ?) ON CONFLICT(CatID, Slot) DO UPDATE SET DisorderID=excluded.DisorderID", (cat_id, slot, item_id))
-            elif kind == "mutation":
-                body_part = request.form["body_part"]
-                side = request.form.get("side", "")
-                item_id = int(request.form["item_id"])
-                conn.execute("INSERT INTO CatMutations (CatID, BodyPart, Side, MutationID) VALUES (?, ?, ?, ?) ON CONFLICT(CatID, BodyPart, Side) DO UPDATE SET MutationID=excluded.MutationID", (cat_id, body_part, side, item_id))
+                conn.execute(
+                    "INSERT INTO CatDisorders (CatID, Slot, DisorderID) VALUES (?, ?, ?) "
+                    "ON CONFLICT(CatID, Slot) DO UPDATE SET DisorderID=excluded.DisorderID",
+                    (cat_id, slot, item_id),
+                )
             else:
                 abort(400, description="Unknown assignment type")
+
             flash("Assignment saved.")
             return redirect(url_for("assignments", cat_id=cat_id))
+
+        # ---------- GET ----------
         skills = conn.execute("SELECT SkillID AS id, Name AS label, Description FROM Skills ORDER BY Name COLLATE NOCASE").fetchall()
         passives = conn.execute("SELECT PassiveID AS id, Name AS label, Description FROM Passives ORDER BY Name COLLATE NOCASE").fetchall()
         disorders = conn.execute("SELECT DisorderID AS id, Name AS label, Description FROM Disorders ORDER BY Name COLLATE NOCASE").fetchall()
-        mutations = conn.execute("""
-        SELECT MutationID, Name
-        FROM Mutations
-        WHERE BodyPart = ?
-        ORDER BY Name
-        """, (body_part,)).fetchall()
+        mutations = conn.execute(
+            "SELECT MutationID AS id, Name AS label, Description, BodyPart "
+            "FROM Mutations ORDER BY Name COLLATE NOCASE"
+        ).fetchall()
         body_parts = conn.execute("SELECT BodyPart, Paired FROM BodyParts ORDER BY BodyPart").fetchall()
         assigned_skills = conn.execute("SELECT cs.Slot, s.Name, s.Description FROM CatSkills cs JOIN Skills s USING(SkillID) WHERE cs.CatID=? ORDER BY cs.Slot", (cat_id,)).fetchall()
         assigned_passives = conn.execute("SELECT cp.Slot, p.Name, p.Description FROM CatPassives cp JOIN Passives p USING(PassiveID) WHERE cp.CatID=? ORDER BY cp.Slot", (cat_id,)).fetchall()
         assigned_disorders = conn.execute("SELECT cd.Slot, d.Name, d.Description FROM CatDisorders cd JOIN Disorders d USING(DisorderID) WHERE cd.CatID=? ORDER BY cd.Slot", (cat_id,)).fetchall()
         assigned_mutations = conn.execute("SELECT cm.BodyPart, cm.Side, m.Name, m.Description FROM CatMutations cm JOIN Mutations m USING(MutationID) WHERE cm.CatID=? ORDER BY cm.BodyPart, cm.Side", (cat_id,)).fetchall()
+
     body = """<section class="panel"><h1>Abilities & mutations · {{ cat.Name }}</h1><p class="muted">Choose an item and slot. Saving an occupied slot replaces its current item.</p><div class="grid">
       {% for kind, title, items in [('skill','Add skill',skills),('passive','Add passive',passives),('disorder','Add disorder',disorders)] %}<form class="panel" method="post"><h2>{{ title }}</h2><input type="hidden" name="kind" value="{{ kind }}"><label>Item</label><select name="item_id" required>{% for x in items %}<option value="{{ x.id }}">{{ x.label }}{% if x.Description %} — {{ x.Description }}{% endif %}</option>{% endfor %}</select><label>Slot (1–4)</label><input type="number" name="slot" min="1" max="4" value="1" required><p><button {% if not items %}disabled{% endif %}>Assign</button></p>{% if not items %}<p class="muted small">No imported data found for this category.</p>{% endif %}</form>{% endfor %}
-      <form class="panel" method="post"><h2>Add mutation</h2><input type="hidden" name="kind" value="mutation"><label>Mutation</label><select name="item_id" required>{% for x in mutations %}<option value="{{ x.id }}">{{ x.label }}{% if x.Description %} — {{ x.Description }}{% endif %}</option>{% endfor %}</select><label>Body part</label><select name="body_part" required>{% for x in body_parts %}<option value="{{ x.BodyPart }}">{{ x.BodyPart }}{% if x.Paired %} (paired){% endif %}</option>{% endfor %}</select><label>Side</label><select name="side"><option value="">Unspecified / unpaired</option><option value="Left">Left</option><option value="Right">Right</option></select><p><button {% if not mutations or not body_parts %}disabled{% endif %}>Assign mutation</button></p></form></div>
+
+      <form class="panel" method="post"><h2>Add mutation</h2><input type="hidden" name="kind" value="mutation">
+        <label>Body part</label>
+        <select name="body_part" id="mut-part" required>{% for x in body_parts %}<option value="{{ x.BodyPart }}" data-paired="{{ 1 if x.Paired else 0 }}">{{ x.BodyPart }}{% if x.Paired %} (paired){% endif %}</option>{% endfor %}</select>
+        <label>Mutation</label>
+        <select name="item_id" id="mut-item" required>{% for x in mutations %}<option value="{{ x.id }}" data-part="{{ x.BodyPart }}">{{ x.label }}{% if x.Description %} — {{ x.Description }}{% endif %}</option>{% endfor %}</select>
+        <label>Side</label>
+        <select name="side" id="mut-side"><option value="">Unspecified / unpaired</option><option value="Left">Left</option><option value="Right">Right</option></select>
+        <p><button {% if not mutations or not body_parts %}disabled{% endif %}>Assign mutation</button></p>
+      </form></div>
+
+      <script>
+      (function () {
+        var part = document.getElementById('mut-part');
+        var item = document.getElementById('mut-item');
+        var side = document.getElementById('mut-side');
+        if (!part || !item || !side) return;
+        function refresh() {
+          var first = null;
+          Array.prototype.forEach.call(item.options, function (o) {
+            var show = o.getAttribute('data-part') === part.value;
+            o.hidden = !show;
+            o.disabled = !show;
+            if (show && !first) first = o;
+          });
+          var sel = item.options[item.selectedIndex];
+          if (!sel || sel.disabled) item.value = first ? first.value : '';
+          var paired = part.options[part.selectedIndex].getAttribute('data-paired') === '1';
+          side.disabled = !paired;
+          if (!paired) side.value = '';
+        }
+        part.addEventListener('change', refresh);
+        refresh();
+      })();
+      </script>
+
       <h2>Assigned skills</h2>{% for x in assigned_skills %}<div class="panel" style="padding:10px 12px; margin:8px 0;"><strong>Slot {{ x.Slot }}: {{ x.Name }}</strong>{% if x.Description %}<div class="small" style="margin-top:6px; color:#d8def2;">{{ x.Description }}</div>{% endif %}</div>{% else %}<p class="muted">None.</p>{% endfor %}<h2>Assigned passives</h2>{% for x in assigned_passives %}<div class="panel" style="padding:10px 12px; margin:8px 0;"><strong>Slot {{ x.Slot }}: {{ x.Name }}</strong>{% if x.Description %}<div class="small" style="margin-top:6px; color:#d8def2;">{{ x.Description }}</div>{% endif %}</div>{% else %}<p class="muted">None.</p>{% endfor %}<h2>Assigned disorders</h2>{% for x in assigned_disorders %}<div class="panel" style="padding:10px 12px; margin:8px 0;"><strong>Slot {{ x.Slot }}: {{ x.Name }}</strong>{% if x.Description %}<div class="small" style="margin-top:6px; color:#d8def2;">{{ x.Description }}</div>{% endif %}</div>{% else %}<p class="muted">None.</p>{% endfor %}<h2>Assigned mutations</h2>{% for x in assigned_mutations %}<div class="panel" style="padding:10px 12px; margin:8px 0;"><strong>{{ x.BodyPart }}{% if x.Side %} ({{ x.Side }}){% endif %}: {{ x.Name }}</strong>{% if x.Description %}<div class="small" style="margin-top:6px; color:#d8def2;">{{ x.Description }}</div>{% endif %}</div>{% else %}<p class="muted">None.</p>{% endfor %}<p><a class="button secondary" href="{{ url_for('cat_detail', cat_id=cat.CatID) }}">Back to profile</a></p></section>"""
     return page("Assignments", body, cat=cat, skills=skills, passives=passives, disorders=disorders, mutations=mutations, body_parts=body_parts, assigned_skills=assigned_skills, assigned_passives=assigned_passives, assigned_disorders=assigned_disorders, assigned_mutations=assigned_mutations)
-
-
 
 @app.route("/breeding", methods=["GET", "POST"])
 def breeding():
@@ -1017,7 +1122,7 @@ def catalog():
       <form method="get" class="grid"><div><label for="q">Search imported data</label><input id="q" name="q" value="{{ q or '' }}" placeholder="Search by name, description, type, class..."></div><div style="align-self:end"><button>Search</button> <a class="button secondary" href="{{ url_for('catalog') }}">Reset</a></div></form>
 
       <div class="grid">{% for table, count in counts.items() %}<div class="panel"><p class="muted">{{ table }}</p><h2>{{ count }}</h2><span class="small">records</span></div>{% endfor %}</div></section>
-      {% for title, rows, headers in [('Skills', skills, ['Name','Class','ID','Description']),('Passives', passives, ['Name','Class','ID','Description']),('Birth defects', disorders, ['Name','Description']),('Mutations', mutations, ['Name','Type','Body part','Description'])] %}<section class="panel"><button type="button" class="foldable-toggle" aria-expanded="true"><span>{{ title }}</span><span class="chevron">▼</span></button><div class="foldable-content open"><h2 class="muted small" style="margin: 10px 0 12px;">{{ rows|length }} matches</h2>{% if rows %}<table><thead><tr>{% for h in headers %}<th>{{ h }}</th>{% endfor %}</tr></thead><tbody>{% for row in rows %}<tr>{% for value in row %}<td>{{ value or '—' }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>{% else %}<p class="muted">No records match this search.</p>{% endif %}</div></section>{% endfor %}<script>
+      {% for title, rows, headers, icon_category in [('Skills', skills, ['Name','Class','ID','Description'], 'abilities'),('Passives', passives, ['Name','Class','ID','Description'], 'passives'),('Birth defects', disorders, ['Name','Description'], 'disorders'),('Mutations', mutations, ['Name','Type','Body part','Description'], None)] %}<section class="panel"><button type="button" class="foldable-toggle" aria-expanded="true"><span>{{ title }}</span><span class="chevron">▼</span></button><div class="foldable-content open"><h2 class="muted small" style="margin: 10px 0 12px;">{{ rows|length }} matches</h2>{% if rows %}<table><thead><tr>{% for h in headers %}<th>{{ h }}</th>{% endfor %}</tr></thead><tbody>{% for row in rows %}<tr>{% for value in row %}<td>{% if loop.first and icon_category %}<div class="catalog-name">{% set icon = icon_for(row[0], icon_category, row[2] if icon_category != 'disorders' else None) %}{% if icon %}<img class="game-icon catalog-icon{% if icon_category != 'abilities' %} catalog-icon-wide{% endif %}" src="{{ url_for('static', filename='icons/' ~ icon) }}" alt="">{% endif %}<span>{{ value or '—' }}</span></div>{% else %}{{ value or '—' }}{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody></table>{% else %}<p class="muted">No records match this search.</p>{% endif %}</div></section>{% endfor %}<script>
       document.querySelectorAll('.foldable-toggle').forEach(function (button) {
         button.addEventListener('click', function () {
           const content = button.nextElementSibling;
@@ -1026,7 +1131,7 @@ def catalog():
         });
       });
     </script>"""
-    return page("Game data", body, counts=counts, skills=skills, passives=passives, disorders=disorders, mutations=mutations, q=search)
+    return page("Game data", body, counts=counts, skills=skills, passives=passives, disorders=disorders, mutations=mutations, q=search, icon_for=icon_for)
 
 
 @app.errorhandler(401)

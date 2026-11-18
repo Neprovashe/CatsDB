@@ -1,8 +1,10 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[2]
 import json
 import sqlite3
 
-DB = "cat_tracker.db"
-JSON_FILE = "mewgenics_clean_passives.json"
+DB = ROOT / "cat_tracker.db"
+JSON_FILE = ROOT / "data" / "clean" / "mewgenics_clean_passives.json"
 
 conn = sqlite3.connect(DB)
 cursor = conn.cursor()

@@ -1,12 +1,14 @@
 """Copy the cats stored in the template cat_tracker.db into one user's database.
 
-Usage: python import_cats_to_user.py <username>
+Usage: python scripts/import/import_cats_to_user.py <username>
 The user must already be registered. Refuses if the user already has cats.
 """
 import os
 import sqlite3
 import sys
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import app as tracker
 
 
